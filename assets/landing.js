@@ -50,6 +50,7 @@
     setText("stat-capital", U.money(stats.stated_capital));
     setText("stat-emerging", U.num(stats.emerging_managers));
     setText("stat-median", U.money(stats.median_offering));
+    setText("sample-total", U.num(stats.filings_total || stats.new_filings));
 
     const preview = meta.preview || [];
     const latest = meta.latest || preview;

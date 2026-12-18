@@ -693,6 +693,16 @@ def write_outputs(payload: dict) -> None:
     (DATA_DIR / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     size_kb = (DATA_DIR / "data.json").stat().st_size / 1024
     print(f"      wrote data/data.json ({size_kb:.0f} KB) and data/meta.json")
+    # Free lead magnet: the 100 newest new Form D filings in 10 columns.
+    # A failure here must never block the feed itself.
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from make_sample_csv import write_sample_csv
+
+        sample = write_sample_csv(payload)
+        print(f"      wrote {sample.relative_to(ROOT)} (free sample, 100 rows)")
+    except Exception as exc:  # noqa: BLE001 - keep the feed job alive
+        print(f"      could not write data/sample-100.csv: {exc}")
 
 
 def main() -> None:

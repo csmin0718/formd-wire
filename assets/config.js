@@ -31,7 +31,6 @@ window.FDW = {
   brand: "FormD Wire",
   contact: "csmin0718@gmail.com",
   demoMode: false,
-  trialDays: 7,
   licenseApi: "https://api.polar.sh/v1/customer-portal/license-keys/validate",
   checkoutProvider: "polar",
   polar: {
@@ -54,6 +53,10 @@ window.FDW = {
       name: "Studio",
       monthly: 249,
       annual: 2490,
+      // Studio is not on sale yet: the API, webhooks, seats and history are
+      // still planned. The card is labelled "Coming soon" and the checkout
+      // links below stay unused until those features ship.
+      comingSoon: true,
       checkout: {
         monthly: "https://buy.polar.sh/polar_cl_W7yBl6vejxLnaq8nf6u8oMWMfkyxUJjgMJ8Mk0oW2Ta",
         annual: "https://buy.polar.sh/polar_cl_LHCp4O7V2s55agjsJ7B73aXXqyAjR14XeezBp3cu7sh",

@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261218i">
+<link rel="stylesheet" href="assets/styles.css?v=20261218k">
 </head>
 <body>
 
@@ -38,6 +38,7 @@
       <a href="#drivers" data-i18n="nav.drivers">Data notes</a>
       <a href="#institutional" data-i18n="nav.smart">PE &amp; VC data</a>
       <a href="#tape" data-i18n="nav.tape">SEC Form D</a>
+      <a href="#sample" data-i18n="nav.sample">Free sample</a>
       <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
     </nav>
     <div class="topbar-actions">
@@ -65,6 +66,7 @@
         <div class="hero-cta">
           <a class="btn accent" href="#report" data-i18n="hero.cta1">Read the market data snapshot →</a>
           <a class="btn ghost" href="#tape" data-i18n="hero.cta2">See the live SEC Form D feed</a>
+          <a class="btn ghost" href="data/sample-100.csv" download data-i18n="hero.cta3">Free Sample CSV (100 rows)</a>
         </div>
         <p class="hero-note" data-i18n="hero.note">Free tier needs no card · Public SEC EDGAR data only · Not investment advice.</p>
       </div>
@@ -207,6 +209,44 @@
     </div>
   </section>
 
+  <!-- FREE SAMPLE CSV -->
+  <section class="section" id="sample">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" data-i18n="sample.eyebrow">Free data sample · no card</div>
+          <h2 data-i18n="sample.title">Free sample CSV — the latest 100 new Form D filings</h2>
+        </div>
+        <p data-i18n="sample.lead">A real slice of this week's SEC EDGAR feed: the 100 most recent new Form D filings, parsed into 10 columns you can open in Excel or Google Sheets. Download it straight from this page — no card and no sign-up.</p>
+      </div>
+      <div class="sample-grid">
+        <div class="plan">
+          <h3>sample-100.csv</h3>
+          <p class="tagline" data-i18n="sample.card1.tag">100 newest new filings · 10 columns · this week's window</p>
+          <ul data-i18n="sample.card1.list">
+            <li>entity_name, filed, form, is_pooled, strategy</li>
+            <li>state, offering, sold, exemptions, edgar_url</li>
+            <li>Amounts as filed (self-reported); every row links to the original EDGAR filing</li>
+          </ul>
+          <a class="btn accent" href="data/sample-100.csv" download data-i18n="sample.card1.btn">Download Free Sample CSV (100 rows)</a>
+        </div>
+        <div class="plan featured">
+          <h3 data-i18n="sample.card2.title">Need the whole week?</h3>
+          <p class="tagline" data-i18n="sample.card2.tag">Pro opens the full feed behind the free sample.</p>
+          <ul data-i18n="sample.card2.list">
+            <li>All <span id="sample-total">1,547</span> filings in the 7-day window — new filings and amendments</li>
+            <li>19 parsed columns: CIK, investors, minimum investment, related persons, first-time flag, filing score and tier</li>
+            <li>Filter and search the full feed — sector, state, size, 506(c), filing flags</li>
+            <li>CSV export of any filtered view · saved filings kept in your browser</li>
+            <li>License key unlocks Pro in the feed as soon as you paste it</li>
+          </ul>
+          <button class="btn accent" type="button" data-checkout="pro" data-i18n="sample.card2.btn">Get Pro — $79/mo</button>
+          <p class="hero-note" style="margin-top:10px" data-i18n="sample.card2.note">Cancel anytime. Already paid? Enter your license key in the feed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- PRICING -->
   <section class="section" id="pricing">
     <div class="wrap">
@@ -216,7 +256,7 @@
           <h2 data-i18n="pricing.title">Tool-like pricing,<br>subscribe only when you need it.</h2>
         </div>
         <div>
-          <p data-i18n="pricing.lead">The Monday digest is free. Cancel in two clicks; files you exported stay yours.</p>
+          <p data-i18n="pricing.lead">The Free tier is free and needs no card. Pro is $79/month, billed through Polar; cancel anytime from your Polar receipt. Files you exported stay yours.</p>
           <div class="pricing-toggle" role="group" aria-label="Billing period" style="margin-top:16px">
             <button type="button" data-period="monthly" class="active" data-i18n="pricing.monthly">Monthly</button>
             <button type="button" data-period="annual" data-i18n="pricing.annual">Annual · 2 months free</button>
@@ -231,12 +271,12 @@
           <div class="price" data-price="free">$0</div>
           <div class="price-note" data-i18n="pricing.free.note">No card required</div>
           <ul data-i18n="pricing.free.list">
-            <li>Monday digest: this week's top 10 capital raises</li>
-            <li>Weekly totals and sector mix</li>
-            <li>7-day delayed feed, 12 rows per day</li>
+            <li>Free sample CSV — the latest 100 new Form D filings (10 columns)</li>
+            <li>This week's Form D feed: totals, sector mix and the 12 most recent rows</li>
+            <li>Search and filters in your browser — the free tier shows up to 12 rows at a time</li>
             <li>A link to the SEC source for every row</li>
           </ul>
-          <a class="btn ghost" href="#signup" data-plan="free" data-i18n="pricing.free.btn">Start free</a>
+          <a class="btn ghost" href="app.html" data-plan="free" data-i18n="pricing.free.btn">Open the free feed</a>
         </div>
 
         <div class="plan featured">
@@ -245,33 +285,38 @@
           <div class="price" data-price="pro"><span data-amount>$79</span><span data-suffix>/mo</span></div>
           <div class="price-note" data-note="pro">Billed monthly, cancel anytime</div>
           <ul data-i18n="pricing.pro.list">
-            <li>Full feed — every new filing and amendment</li>
-            <li>Filters by sector, state, size, 506(c) and filing score</li>
-            <li>Saved filters with email alerts on new filings</li>
-            <li>Parsed fields for every filing — offering, sold, CIK, exemptions, related persons</li>
-            <li>CSV export of any view · two seats</li>
+            <li>Full week's feed — every new filing and amendment in the 7-day window, refreshed every weekday</li>
+            <li>Filter and search the whole feed — sector, state, offering size, 506(c), first-time manager, filing tier</li>
+            <li>CSV export of any filtered view — 19 parsed columns for Excel or Google Sheets</li>
+            <li>Parsed fields for every filing — offering, sold, CIK, exemptions, related persons, filing score</li>
+            <li>Saved filings shortlist kept in your browser</li>
+            <li>License key unlocks Pro in the feed as soon as you paste it</li>
           </ul>
-          <button class="btn accent" data-checkout="pro" data-i18n="pricing.pro.btn">Start 7-day trial</button>
+          <button class="btn accent" data-checkout="pro" data-i18n="pricing.pro.btn">Get Pro</button>
         </div>
 
-        <div class="plan">
-          <h3>Studio</h3>
-          <p class="tagline" data-i18n="pricing.studio.tag">For teams and power users who plug data into their own tools.</p>
-          <div class="price" data-price="studio"><span data-amount>$249</span><span data-suffix>/mo</span></div>
-          <div class="price-note" data-note="studio">Billed monthly, cancel anytime</div>
+        <div class="plan soon">
+          <h3>Studio <span class="badge flag warm" data-i18n="pricing.studio.badge">Coming soon</span></h3>
+          <p class="tagline" data-i18n="pricing.studio.tag">For teams that want the feed inside their own tools. Not on sale yet.</p>
+          <div class="soon-price" data-i18n="pricing.studio.price">Coming soon — not on sale yet</div>
+          <div class="price-note" data-i18n="pricing.studio.note">Planned at $249/mo ($2,490/yr)</div>
           <ul data-i18n="pricing.studio.list">
-            <li>Everything in Pro</li>
+            <li>Everything in Pro — the Pro plan is on sale now</li>
+          </ul>
+          <div class="soon-title" data-i18n="pricing.studio.soonTitle">Coming soon</div>
+          <ul data-i18n="pricing.studio.soonList">
             <li>Read-only JSON API + webhook on new filings</li>
             <li>Five seats, unlimited saved filters</li>
             <li>36 months of historical backfill</li>
             <li>Commercial data licence for internal use</li>
           </ul>
-          <button class="btn ghost" data-checkout="studio" data-i18n="pricing.studio.btn">Start 7-day trial</button>
+          <button class="btn ghost" type="button" disabled data-i18n="pricing.studio.btn">Coming soon</button>
         </div>
       </div>
       <p class="hero-note" style="margin-top:16px" data-i18n="pricing.note">
         Prices are in U.S. dollars (USD); VAT may apply. Checkout is processed by Polar (merchant of record) in USD — clicking a plan opens
         the secure Polar checkout page. After payment, enter the license key shown on your Polar receipt in the feed to unlock your plan. Cancel anytime.
+        Studio is not on sale yet; its listed features are planned (coming soon).
       </p>
     </div>
   </section>
@@ -310,7 +355,7 @@
         </details>
         <details data-i18n="faq.q6">
           <summary>How can I get the data in CSV or JSON?</summary>
-          <p>The feed page exports the current filtered view as CSV on Pro. Studio adds a read-only JSON API, webhooks on new filings and 36 months of history. The public weekly summary files are <code>data/meta.json</code> and <code>data/data.json</code>.</p>
+          <p>On Pro, the feed page exports the current filtered view as CSV — 19 parsed columns. A free sample of the latest 100 new filings (10 columns) is at <code>data/sample-100.csv</code>. The public weekly summary files are <code>data/meta.json</code> and <code>data/data.json</code>. A read-only JSON API, webhooks and 36 months of history are planned for Studio (coming soon).</p>
         </details>
         <details data-i18n="faq.q7">
           <summary>Do you sell emails or phone numbers?</summary>
@@ -366,6 +411,7 @@
       <div>
         <h4 data-i18n="footer.data">Data</h4>
         <ul>
+          <li><a href="data/sample-100.csv" download data-i18n="footer.sample">Free sample CSV (100 rows)</a></li>
           <li><a href="data/market-report.json" data-i18n="footer.report">Today's snapshot (JSON)</a></li>
           <li><a href="data/meta.json" data-i18n="footer.meta">Feed metadata (JSON)</a></li>
           <li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">EDGAR full-text search</a></li>
@@ -390,12 +436,12 @@
 
 <div id="modal-root"></div>
 
-<script src="assets/config.js?v=20261218j"></script>
+<script src="assets/config.js?v=20261218k"></script>
 <script src="assets/util.js?v=20261218i"></script>
-<script src="assets/i18n-ko.js?v=20261218j"></script>
-<script src="assets/i18n.js?v=20261218j"></script>
-<script src="assets/billing.js?v=20261218i"></script>
-<script src="assets/landing.js?v=20261218i"></script>
+<script src="assets/i18n-ko.js?v=20261218k"></script>
+<script src="assets/i18n.js?v=20261218k"></script>
+<script src="assets/billing.js?v=20261218k"></script>
+<script src="assets/landing.js?v=20261218k"></script>
 <script src="assets/report.js?v=20261218i"></script>
 </body>
 </html>

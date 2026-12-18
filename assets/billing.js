@@ -76,6 +76,11 @@
       window.location.href = "app.html";
       return;
     }
+    // Plans still marked comingSoon cannot be bought, even if a button slips in.
+    if (plan.comingSoon) {
+      window.location.href = "index.html#pricing";
+      return;
+    }
     const url = plan.checkout && plan.checkout[billingPeriod];
     if (url) {
       const link = new URL(url, window.location.href);
