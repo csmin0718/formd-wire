@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FormD Wire — 미국 큰손 자금이 어느 산업으로 몰리는지 읽는 주식·경제 레이더</title>
-<meta name="description" content="미국 SEC에 매일 올라오는 사모 자금조달 공시(Form D)를 쉬운 한국어로 정리해, VC·기관 큰손 자금이 AI·테크·바이오·인프라·부동산 등 어느 분야로 몰리는지 보여 주는 주식·경제 자금 흐름 레이더. 투자 추천이 아닙니다.">
+<title data-i18n="meta.title">FormD Wire — Track where big U.S. money is moving, and learn how to invest</title>
+<meta name="description" content="Track where U.S. institutions and VCs are moving money through SEC Form D filings, plus plain-English 2026 guides on top investors, BlackRock's 13F, quant favourites, AI stock picking, options, portfolio sizing and risk." data-i18n="meta.desc" data-i18n-attr="content">
 <meta name="theme-color" content="#f4f1e9">
 <link rel="canonical" href="https://csmin0718.github.io/formd-wire/">
 <meta property="og:site_name" content="FormD Wire">
-<meta property="og:title" content="FormD Wire — 미국 큰손 자금이 어느 산업으로 몰리는지 읽는 주식·경제 레이더">
-<meta property="og:description" content="미국 SEC에 매일 올라오는 Form D 공시를 쉬운 한국어로 읽어, 기관·VC 자금이 어느 산업과 기업으로 움직이는지 보여 주는 주식·경제 자금 흐름 레이더.">
+<meta property="og:title" content="FormD Wire — Track where big U.S. money is moving, and learn how to invest" data-i18n="meta.title" data-i18n-attr="content">
+<meta property="og:description" content="Plain-English 2026 guides for everyday investors: top-performing investors, BlackRock 13F holdings, quant and AI stock picking, options explained, portfolio sizing by volatility, risk habits and a monthly momentum/win-rate radar." data-i18n="meta.desc" data-i18n-attr="content">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://csmin0718.github.io/formd-wire/">
 <meta property="og:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="FormD Wire — 미국 SEC Form D 공시로 읽는 주식·경제 자금 흐름 레이더">
+<meta property="og:image:alt" content="FormD Wire — SEC Form D money-flow radar and plain-English investing guides" data-i18n="meta.ogAlt" data-i18n-attr="content">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="FormD Wire — 미국 큰손 자금이 어느 산업으로 몰리는지 읽는 주식·경제 레이더">
-<meta name="twitter:description" content="미국 SEC에 매일 올라오는 Form D 공시를 쉬운 한국어로 읽어, 기관·VC 자금이 어느 산업과 기업으로 움직이는지 보여 주는 주식·경제 자금 흐름 레이더.">
+<meta name="twitter:title" content="FormD Wire — Track where big U.S. money is moving, and learn how to invest" data-i18n="meta.title" data-i18n-attr="content">
+<meta name="twitter:description" content="Plain-English 2026 guides for everyday investors: top-performing investors, BlackRock 13F holdings, quant and AI stock picking, options explained, portfolio sizing by volatility, risk habits and a monthly momentum/win-rate radar." data-i18n="meta.desc" data-i18n-attr="content">
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
@@ -34,14 +34,18 @@
       <span class="brand-name">FormD Wire</span>
     </a>
     <nav class="nav">
-      <a href="#product">제품 소개</a>
-      <a href="#tape">이번 주 흐름</a>
-      <a href="#pricing">요금제</a>
-      <a href="#faq">자주 묻는 질문</a>
+      <a href="#guide" data-i18n="nav.guide">Investor Guide</a>
+      <a href="#radar" data-i18n="nav.radar">Momentum Radar</a>
+      <a href="#tape" data-i18n="nav.tape">Live Feed</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
     </nav>
     <div class="topbar-actions">
-      <a class="btn ghost small hide-xs" href="app.html">자금 흐름 보기</a>
-      <a class="btn small" href="#pricing">무료로 시작</a>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language between English and Korean">
+        <span data-lang-opt="en">EN</span><span class="sep">/</span><span data-lang-opt="ko">한국어</span>
+      </button>
+      <a class="btn ghost small hide-xs" href="app.html" data-i18n="nav.openFeed">Open the feed</a>
+      <a class="btn small" href="#pricing" data-i18n="nav.startFree">Start free</a>
     </div>
   </div>
 </header>
@@ -51,25 +55,25 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow"><span class="dot"></span>미국 SEC 공시(Form D) 기반 · <span id="hero-updated">매 평일 업데이트</span></div>
-        <h1>미국 큰손 자금이 어디로 몰리는지,<br><em>매일</em> 한눈에.</h1>
-        <p class="hero-sub">
-          미국 증권거래위원회(SEC)에 매일 올라오는 사모 자금조달 공시, Form D(폼 D).
-          이 공시를 읽으면 벤처캐피털(VC)과 기관 투자자가 지금 어느 산업과 기업에 돈을 넣고 있는지
-          뉴스가 되기 전에 알 수 있습니다. AI·테크·바이오·인프라·부동산까지 —
-          어렵게 느껴졌던 자금 흐름을 쉬운 한국어로 정리해 드립니다.
+        <div class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">SEC EDGAR · Form D money-flow radar</span> · <span id="hero-updated">updated every weekday</span></div>
+        <h1 data-i18n="hero.title">See where the big U.S. money is moving,<br>and learn how to <em>invest</em>.</h1>
+        <p class="hero-sub" data-i18n="hero.sub">
+          FormD Wire reads the private-fundraising notices that institutions and VCs file with the U.S. SEC every day (Form D),
+          so you can see where the big money is flowing before it makes the news. Alongside the live feed, our 2026 plain-English
+          guide covers top-performing investors, BlackRock's latest 13F portfolio, quant and AI stock picks, options, portfolio
+          sizing by volatility and the mistakes that cost beginners the most.
         </p>
         <div class="hero-cta">
-          <a class="btn accent" href="app.html">이번 주 자금 흐름 보기 →</a>
-          <a class="btn ghost" href="#pricing">무료로 시작하기</a>
+          <a class="btn accent" href="#guide" data-i18n="hero.cta1">Read the investor guide →</a>
+          <a class="btn ghost" href="#tape" data-i18n="hero.cta2">See this week's money flow</a>
         </div>
-        <p class="hero-note">무료 요금제는 카드 정보가 필요 없습니다 · 미국 SEC 공개 자료만 사용 · 투자 추천이 아닙니다.</p>
+        <p class="hero-note" data-i18n="hero.note">Free tier needs no card · Public SEC data only · Not investment advice.</p>
       </div>
 
-      <aside class="tape" aria-label="최신 자금조달 공시">
-        <div class="tape-head"><span><span class="dot"></span>최신 자금조달 공시</span><span id="tape-window">—</span></div>
+      <aside class="tape" aria-label="Latest filings">
+        <div class="tape-head"><span><span class="dot"></span><span data-i18n="hero.tapeHead">Latest capital raises</span></span><span id="tape-window">—</span></div>
         <div id="tape-rows">
-          <div class="tape-row"><div class="tape-name">최신 공시를 불러오는 중…</div><div class="tape-amt">—</div></div>
+          <div class="tape-row"><div class="tape-name" data-i18n="hero.tapeLoading">Loading the latest filings…</div><div class="tape-amt">—</div></div>
         </div>
       </aside>
     </div>
@@ -79,57 +83,1060 @@
   <section class="wrap">
     <div class="stats" id="stats">
       <div class="stat">
-        <div class="stat-label">이번 주 새 펀드</div>
+        <div class="stat-label" data-i18n="stats.funds">New funds this week</div>
         <div class="stat-value" id="stat-funds">—</div>
-        <div class="stat-sub" id="stat-funds-sub">일반 기업·정정 공시 제외</div>
+        <div class="stat-sub" id="stat-funds-sub">Operating companies and amendments excluded</div>
       </div>
       <div class="stat">
-        <div class="stat-label">신고된 조달 목표액</div>
+        <div class="stat-label" data-i18n="stats.capital">Stated fundraising target</div>
         <div class="stat-value" id="stat-capital">—</div>
-        <div class="stat-sub">공시에 적힌 목표 투자금 합계</div>
+        <div class="stat-sub" data-i18n="stats.capitalSub">Sum of offering amounts as filed</div>
       </div>
       <div class="stat">
-        <div class="stat-label">처음 등장한 운용사</div>
+        <div class="stat-label" data-i18n="stats.emerging">First-time managers</div>
         <div class="stat-value" id="stat-emerging">—</div>
-        <div class="stat-sub">이전 Form D 공시 이력이 없는 곳</div>
+        <div class="stat-sub" data-i18n="stats.emergingSub">No earlier Form D on record</div>
       </div>
       <div class="stat">
-        <div class="stat-label">조달 규모 중간값</div>
+        <div class="stat-label" data-i18n="stats.median">Median offering</div>
         <div class="stat-value" id="stat-median">—</div>
-        <div class="stat-sub">펀드 공시 기준</div>
+        <div class="stat-sub" data-i18n="stats.medianSub">Pooled funds, stated size</div>
       </div>
     </div>
   </section>
 
-  <!-- PROBLEM -->
+  <!-- GUIDE HUB -->
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" data-i18n="hub.eyebrow">2026 U.S. stock guide · data checked Dec 18, 2026</div>
+          <h2 data-i18n="hub.title">Where the money goes,<br>and how to build your own mix.</h2>
+        </div>
+        <p data-i18n="hub.lead">
+          Everything here is written for everyday investors. Each guide explains the jargon in plain words, shows the actual
+          tickers and numbers behind the story, and separates what is known from what is only a forecast. All market data is
+          verified as of December 18, 2026 (Korea time) from public filings and market sources.
+        </p>
+      </div>
+
+      <div class="guide-grid">
+        <a class="guide-card" href="#guide-returns">
+          <div class="n">01 / TOP PERFORMERS</div>
+          <h3 data-i18n="hub.c1.t">2026's best-performing investors</h3>
+          <p data-i18n="hub.c1.d">Tepper, Jane Street, Coatue, ARK and more: what they own, why it worked, and their 2027 playbook.</p>
+          <span class="go" data-i18n="hub.go">Read guide →</span>
+        </a>
+        <a class="guide-card" href="#guide-scalping">
+          <div class="n">02 / SCALPING</div>
+          <h3 data-i18n="hub.c2.t">Scalping: pros, cons and the stocks used</h3>
+          <p data-i18n="hub.c2.d">Seconds-to-minutes trading: where the edge is, where costs and emotions eat it, and which names traders watch.</p>
+          <span class="go" data-i18n="hub.go">Read guide →</span>
+        </a>
+        <a class="guide-card" href="#guide-quant">
+          <div class="n">03 / QUANT FAVOURITES</div>
+          <h3 data-i18n="hub.c3.t">What quant investors actually hold</h3>
+          <p data-i18n="hub.c3.d">AQR, Renaissance, Two Sigma, D.E. Shaw and Bridgewater: their top Q3 2026 13F positions and latest rotations.</p>
+          <span class="go" data-i18n="hub.go">Read guide →</span>
+        </a>
+        <a class="guide-card" href="#blackrock">
+          <div class="n">04 / AI + BLACKROCK</div>
+          <h3 data-i18n="hub.c4.t">AI stock picking and BlackRock's 13F</h3>
+          <p data-i18n="hub.c4.d">What happened when AI models managed real portfolios, plus BlackRock's top 15 U.S. holdings at Sep 30, 2026.</p>
+          <span class="go" data-i18n="hub.go">Read guide →</span>
+        </a>
+        <a class="guide-card" href="#guide-options">
+          <div class="n">05 / WAR · FUTURES · OPTIONS</div>
+          <h3 data-i18n="hub.c5.t">War, futures, calls and puts made simple</h3>
+          <p data-i18n="hub.c5.d">How the 2026 Iran war split the market, and what call and put options are — with charts and a $100 example.</p>
+          <span class="go" data-i18n="hub.go">Read guide →</span>
+        </a>
+        <a class="guide-card" href="#guide-allocation">
+          <div class="n">06 / PORTFOLIO SIZING</div>
+          <h3 data-i18n="hub.c6.t">How to size stocks when markets get bumpy</h3>
+          <p data-i18n="hub.c6.d">VIX-based asset-mix tables, core-and-satellite examples and simple rebalancing rules you can actually follow.</p>
+          <span class="go" data-i18n="hub.go">Read guide →</span>
+        </a>
+        <a class="guide-card" href="#guide-risk">
+          <div class="n">07 / RISK CHECKLIST</div>
+          <h3 data-i18n="hub.c7.t">What to watch out for before you buy</h3>
+          <p data-i18n="hub.c7.d">Leverage, chasing rallies, stop-losses, concentrated themes, fake tips and the limits of 13F and Form D data.</p>
+          <span class="go" data-i18n="hub.go">Read guide →</span>
+        </a>
+        <a class="guide-card" href="#radar">
+          <div class="n">08 / MONTHLY RADAR</div>
+          <h3 data-i18n="hub.c8.t">Monthly Top-Momentum / Win-Rate Radar</h3>
+          <p data-i18n="hub.c8.d">A plain-English momentum and win-rate screen (30%+ momentum trigger), auto-refresh status and the Pro watchlist.</p>
+          <span class="go" data-i18n="hub.go">Read guide →</span>
+        </a>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat">
+          <div class="l" data-i18n="hub.m1.l">S&P 500 in 2026 (Dec 17)</div>
+          <div class="v">+5.1%</div>
+          <div class="s" data-i18n="hub.m1.s">Year to date, price return</div>
+        </div>
+        <div class="mini-stat">
+          <div class="l" data-i18n="hub.m2.l">VIX (Dec 16 close)</div>
+          <div class="v">23.77</div>
+          <div class="s" data-i18n="hub.m2.s">2026 average 18.8 · high 35.9</div>
+        </div>
+        <div class="mini-stat">
+          <div class="l" data-i18n="hub.m3.l">Best S&amp;P 500 sector</div>
+          <div class="v">Energy +32.9%</div>
+          <div class="s" data-i18n="hub.m3.s">Worst: Communication Services −7.6%</div>
+        </div>
+        <div class="mini-stat">
+          <div class="l" data-i18n="hub.m4.l">BlackRock 13F (Q3 2026)</div>
+          <div class="v">$6.79T</div>
+          <div class="s" data-i18n="hub.m4.s">Top 10 holdings ≈ 31% of the book</div>
+        </div>
+      </div>
+
+      <div class="note-box" data-i18n="hub.disclaimer">
+        <strong>Read this first:</strong> this page is educational reference material compiled on December 18, 2026 from public SEC
+        filings, company disclosures, market statistics and news reports. It is not investment, legal or tax advice, and nothing
+        here is a recommendation to buy or sell any security. Form 13F filings are quarter-end snapshots published up to 45 days
+        later and show only long U.S.-listed positions, so a manager's current holdings may differ.
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 TOP INVESTORS -->
+  <section class="section" id="guide-returns">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="basis-badge" data-i18n="returns.badge">Data as of Dec 17–18, 2026 · 13F-basket estimates</div>
+          <div class="eyebrow" data-i18n="returns.eyebrow">01 / 2026's best-performing investors</div>
+          <h2 data-i18n="returns.title">Who made the most money in 2026,<br>and what they owned.</h2>
+        </div>
+        <p data-i18n="returns.lead">
+          The returns below are estimates that track each manager's disclosed 13F stock basket. They are not the fund's official
+          returns: short positions, bonds, cash, private assets and intra-quarter trading are invisible in a 13F. Over the same
+          period (Jan 1 – Dec 17, 2026) the S&amp;P 500 returned +5.1% and the Nasdaq-100 ETF (QQQ) +8.4%.
+        </p>
+      </div>
+
+      <div class="table-shell">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="returns.thead">
+                <th>#</th>
+                <th>Investor / manager</th>
+                <th class="right">2026 YTD*</th>
+                <th>Top Q3 2026 holdings</th>
+                <th>Why it worked</th>
+                <th>Outlook / playbook</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="returns.r1">
+                <td>1</td>
+                <td><strong>David Tepper</strong><span class="tick">Appaloosa Management</span></td>
+                <td class="right up">+40.4%</td>
+                <td><strong>MU</strong> 17.6% · <strong>AMZN</strong> 14.8% · <strong>TSM</strong> 9.5%</td>
+                <td class="small">AI memory (HBM) shortage, AWS cloud growth and TSMC's foundry near-monopoly.</td>
+                <td class="small">Stays concentrated in AI infrastructure; added MU on the Q3 dip while trimming AMZN and TSM. Memory is cyclical — a turn would hit hard.</td>
+              </tr>
+              <tr data-i18n="returns.r2">
+                <td>2</td>
+                <td><strong>Jane Street Group</strong><span class="tick">Quant / market maker</span></td>
+                <td class="right up">+39.2%</td>
+                <td><strong>SPY</strong> 14.3% · <strong>NVDA</strong> 5.1% · <strong>GOOG</strong> 2.7% · SOXX, AMZN, MSFT</td>
+                <td class="small">Makes money from liquidity, spreads and volatility, not from long-term stock calls.</td>
+                <td class="small">The hardest model for retail to copy: high turnover, options and hedges that a 13F does not show.</td>
+              </tr>
+              <tr data-i18n="returns.r3">
+                <td>3</td>
+                <td><strong>Philippe Laffont</strong><span class="tick">Coatue Management</span></td>
+                <td class="right up">+37.7%</td>
+                <td><strong>TSM</strong> 7.9% · <strong>MU</strong> 6.4% · <strong>MSFT</strong> 6.1% · <strong>META</strong> 6.0% · LRCX 6.0%</td>
+                <td class="small">Full-stack AI infrastructure: foundry, memory, equipment and cloud. Added 120% to MSFT and 79% to META in Q3.</td>
+                <td class="small">Betting AI capital spending runs into 2027. Watch chip-cycle data and hyperscaler capex.</td>
+              </tr>
+              <tr data-i18n="returns.r4">
+                <td>4</td>
+                <td><strong>Renaissance Technologies</strong><span class="tick">Systematic quant</span></td>
+                <td class="right up">+33.2%</td>
+                <td><strong>MU</strong> 12.0% · AMD · UTHR · INTC · GOOGL</td>
+                <td class="small">Statistical models trade thousands of names; in 2026 the book rotated hard into memory and semis.</td>
+                <td class="small">Cut NVDA by 99.7% and META by 99.9%, boosted MU by 618.7% and AMD by 140.5% in Q3. Quants don't marry a stock.</td>
+              </tr>
+              <tr data-i18n="returns.r5">
+                <td>5</td>
+                <td><strong>Cathie Wood</strong><span class="tick">ARK Invest</span></td>
+                <td class="right up">+29.5%</td>
+                <td><strong>TSLA</strong> 11.1% (ARKK) · <strong>SPCX</strong> 9.3% · TEM (Tempus AI)</td>
+                <td class="small">Long-duration innovation: robotaxis, space/Starlink and AI genomics.</td>
+                <td class="small">ARK models Tesla at $4,400/share by 2031, with robotaxis 80% of value. Huge upside, huge concentration risk.</td>
+              </tr>
+              <tr data-i18n="returns.r6">
+                <td>6</td>
+                <td><strong>D. E. Shaw</strong><span class="tick">Systematic quant</span></td>
+                <td class="right up">+24.3%</td>
+                <td><strong>SPY</strong> · <strong>NVDA</strong> · INTC · GOOGL · MSFT</td>
+                <td class="small">Broad, data-driven book across liquid mega-caps and index ETFs.</td>
+                <td class="small">Q3 added INTC, PLTR, CAT and MU while trimming SPY, AMD, META and AMZN. Signals change fast.</td>
+              </tr>
+              <tr data-i18n="returns.r7">
+                <td>7</td>
+                <td><strong>Stanley Druckenmiller</strong><span class="tick">Duquesne Family Office</span></td>
+                <td class="right up">+23.9%</td>
+                <td><strong>NTRA</strong> 29% · <strong>STX</strong> 7.1% · <strong>AMZN</strong> 4.3%</td>
+                <td class="small">Let winner Natera run, tripled Seagate (AI data storage) and added Amazon (AWS).</td>
+                <td class="small">In Nov 2026 he said he is "basically staying away" from stocks to preserve capital, prefers AI use cases over infrastructure, and warned about 2H 2027.</td>
+              </tr>
+              <tr data-i18n="returns.r8">
+                <td>8</td>
+                <td><strong>Ray Dalio</strong><span class="tick">Bridgewater Associates</span></td>
+                <td class="right up">+23.5%</td>
+                <td><strong>SPY</strong> 11.3% · <strong>IVV</strong> 5.0% · <strong>NVDA</strong> 2.7% · AVGO 2.0% · NEM 1.1%</td>
+                <td class="small">Diversified, all-weather thinking; Q3 cut index ETFs and NVDA, added MU (+103%), AMAT (+93%) and gold miner Newmont.</td>
+                <td class="small">Designed to survive many regimes rather than win one. The 13F omits most bonds, gold and shorts, so the real book is much broader.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="note-box" data-i18n="returns.method">
+        <strong>*How the numbers were made:</strong> Mavefund's 2026 tracker price-marks each manager's latest disclosed 13F holdings from
+        Jan 1 to Dec 17, 2026 and compares them with the S&amp;P 500 (+5.1%) and QQQ (+8.4%). A second estimate by Big Money Radar
+        (Jan–Sep 2026, 13F weights from prior quarter-ends) also put Tepper first (+31.2%), then Druckenmiller (+30.4%) and Paul
+        Singer (+29.5%), against the S&amp;P 500's +11.8%. Methods differ and a 13F is backward-looking — copying a 13F after it is
+        filed is not the same as owning it before the gain.
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 SCALPING -->
+  <section class="section" id="guide-scalping">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="basis-badge" data-i18n="scalp.badge">Educational guide · not a recommendation</div>
+          <div class="eyebrow" data-i18n="scalp.eyebrow">02 / Scalping trading</div>
+          <h2 data-i18n="scalp.title">Scalping is not "fast money".<br>It is a game of costs and rules.</h2>
+        </div>
+        <p data-i18n="scalp.lead">
+          A scalper holds a stock for seconds to a few minutes and tries to repeat tiny gains of roughly 0.2–0.5%. A fraction of
+          a cent in spread or fees can erase the whole edge, which is why this is one of the hardest styles for beginners.
+        </p>
+      </div>
+
+      <div class="duo">
+        <div class="duo-card good" data-i18n="scalp.pros">
+          <h3>Pros — why traders try it</h3>
+          <ul>
+            <li>Positions close the same day, so there is no overnight gap risk.</li>
+            <li>Small moves repeat many times, giving frequent feedback on your rules.</li>
+            <li>You learn execution, discipline and money management quickly.</li>
+            <li>Highly liquid mega-caps and ETFs let you enter and exit without moving the price.</li>
+          </ul>
+        </div>
+        <div class="duo-card bad" data-i18n="scalp.cons">
+          <h3>Cons — why most lose</h3>
+          <ul>
+            <li>Commissions, spreads and slippage pile up on every round trip.</li>
+            <li>Overtrading, fatigue and emotion break discipline within weeks.</li>
+            <li>Leverage and 0DTE options can wipe out an account in a single session.</li>
+            <li>Market makers and algorithms are faster and see order flow you do not.</li>
+            <li>Taxes and currency costs on overseas accounts are easy to forget.</li>
+            <li>In choppy years like 2026, stop-hunts hit repeatedly: semis fell 30–40% in three months, then rallied 25%+ and sold off again.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="table-shell" style="margin-top:20px">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="scalp.thead">
+                <th>Ticker</th>
+                <th>Stock / ETF</th>
+                <th>Liquidity &amp; range</th>
+                <th>Why scalpers watch it</th>
+                <th>Watch out for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="scalp.r1"><td><strong>TSLA</strong></td><td>Tesla</td><td>80M+ shares/day · ATR 3–5%</td><td class="small">Constant news, delivery reports and CEO posts create big intraday swings.</td><td class="small">Sharp reversals; needs precise stops.</td></tr>
+              <tr data-i18n="scalp.r2"><td><strong>NVDA</strong></td><td>Nvidia</td><td>50M+ shares/day · 2–3% daily range</td><td class="small">The AI leader with tight spreads (often under 1 cent) and huge volume.</td><td class="small">Earnings and AI headlines cause gaps.</td></tr>
+              <tr data-i18n="scalp.r3"><td><strong>AAPL</strong></td><td>Apple</td><td>50M+ shares/day · tightest spreads</td><td class="small">Deep liquidity and reliable fills; the benchmark for low-cost execution.</td><td class="small">Smaller intraday range than TSLA or NVDA.</td></tr>
+              <tr data-i18n="scalp.r4"><td><strong>AMD</strong></td><td>Advanced Micro Devices</td><td>~50M shares/day · ATR ~3%</td><td class="small">Mirrors NVDA's volatility with frequent mean-reversion patterns.</td><td class="small">Very sensitive to sector news.</td></tr>
+              <tr data-i18n="scalp.r5"><td><strong>AVGO</strong></td><td>Broadcom</td><td>30M+ shares/day · ATR ~2%</td><td class="small">Liquid AI-semi heavyweight; clean post-earnings moves.</td><td class="small">Mid-range volatility.</td></tr>
+              <tr data-i18n="scalp.r6"><td><strong>SMCI</strong></td><td>Super Micro Computer</td><td>20M+ shares/day · ATR 5%+</td><td class="small">AI-server theme; big momentum bursts.</td><td class="small">Whipsaws can be brutal.</td></tr>
+              <tr data-i18n="scalp.r7"><td><strong>QQQ / SPY</strong></td><td>Nasdaq-100 / S&amp;P 500 ETF</td><td>30M+ shares/day · ATR ~1.5%</td><td class="small">Diversified index exposure with less single-stock risk; active around Fed events.</td><td class="small">Macro headlines move everything at once.</td></tr>
+              <tr data-i18n="scalp.r8"><td><strong>MSFT</strong></td><td>Microsoft</td><td>Deep liquidity · lower volatility</td><td class="small">Smooth, liquid tape for slower scalps.</td><td class="small">Fewer big intraday opportunities.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="note-box" data-i18n="scalp.note">
+        <strong>Source and limits:</strong> these names are the overlap of 2026 day-trading and scalping guides (TradingBeasts, Gate Learn
+        Aug 2026, TradeAlgo Feb 2026). They are examples for study, not recommendations. HSBC chief multi-asset strategist Max Kettner
+        warned in October 2026 that AI and semiconductor stocks can drop 15–20% quickly, and that active traders now need to take
+        profits often and use very tight stop-losses.
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat"><div class="l" data-i18n="scalp.rule1.l">Risk per trade</div><div class="v">≤ 1%</div><div class="s" data-i18n="scalp.rule1.s">of account equity, set before entry</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="scalp.rule2.l">Daily loss limit</div><div class="v">−3%</div><div class="s" data-i18n="scalp.rule2.s">stop trading when hit</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="scalp.rule3.l">Liquidity</div><div class="v">10M+</div><div class="s" data-i18n="scalp.rule3.s">shares a day; avoid thin small caps</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="scalp.rule4.l">Costs</div><div class="v">Spread</div><div class="s" data-i18n="scalp.rule4.s">zero commission is not zero cost</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 QUANT -->
+  <section class="section" id="guide-quant">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="basis-badge" data-i18n="quant.badge">Q3 2026 13F filings · filed Nov 12–16, 2026</div>
+          <div class="eyebrow" data-i18n="quant.eyebrow">03 / Quant favourites</div>
+          <h2 data-i18n="quant.title">Quant funds own stocks because<br>the model picked them — not out of love.</h2>
+        </div>
+        <p data-i18n="quant.lead">
+          Quants turn data into rules and trade thousands of stocks automatically. Their biggest positions therefore cluster in
+          large, liquid, data-rich names and in whatever sector currently has the strongest trend. Here is what five well-known
+          systematic managers disclosed at the end of Q3 2026.
+        </p>
+      </div>
+
+      <div class="table-shell">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="quant.thead">
+                <th>Firm (manager)</th>
+                <th class="right">13F value</th>
+                <th>Top Q3 2026 holdings</th>
+                <th>Latest moves</th>
+                <th>Style</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="quant.r1"><td><strong>AQR Capital</strong><span class="tick">Cliff Asness</span></td><td class="right">$337.4B</td><td><strong>NVDA</strong> 3.0% · <strong>AAPL</strong> 2.1% · <strong>MSFT</strong> 1.9% · AMZN 1.2% · MU 1.2%</td><td class="small">Added ~$1.5B of NVDA, +72% META, +289% ORCL; opened XOM.</td><td class="small">Value, momentum, quality factors</td></tr>
+              <tr data-i18n="quant.r2"><td><strong>Renaissance Technologies</strong><span class="tick">Systematic</span></td><td class="right">$73.4B</td><td><strong>MU</strong> 12.0% · AMD · UTHR · INTC · GOOGL</td><td class="small">NVDA −99.7%, META −99.9%, MU +618.7%, AMD +140.5%, new SPCX.</td><td class="small">Statistical arbitrage, short-horizon signals</td></tr>
+              <tr data-i18n="quant.r3"><td><strong>Two Sigma</strong><span class="tick">Systematic</span></td><td class="right">$137.7B</td><td><strong>NVDA</strong> 9.0% · MSFT · AAPL · JPM · COST</td><td class="small">Added NVDA, MSFT, KO, CAT, QQQ; trimmed WDC, MRNA, BRK.B, MA.</td><td class="small">Multi-factor, machine-learning models</td></tr>
+              <tr data-i18n="quant.r4"><td><strong>D. E. Shaw</strong><span class="tick">Systematic</span></td><td class="right">$159.1B</td><td><strong>SPY</strong> 17.3% · NVDA · INTC · GOOGL · MSFT</td><td class="small">Added INTC, PLTR, CAT, AZN, MU; cut SPY, AMD, META, AMZN, TSLA.</td><td class="small">Mathematical, algorithmic trading</td></tr>
+              <tr data-i18n="quant.r5"><td><strong>Bridgewater</strong><span class="tick">Ray Dalio</span></td><td class="right">$23.0B</td><td><strong>SPY</strong> 11.3% · IVV 5.0% · NVDA 2.7% · AVGO 2.0% · LRCX 1.5%</td><td class="small">SPY −36%, IVV −50%, NVDA −31%; added MU +103%, AMAT +93%, gold miner NEM.</td><td class="small">Macro, risk parity, all-weather</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="chip-row" data-i18n="quant.chips">
+        <span class="chip"><b>NVDA</b> Nvidia</span>
+        <span class="chip"><b>MSFT</b> Microsoft</span>
+        <span class="chip"><b>AAPL</b> Apple</span>
+        <span class="chip"><b>AMZN</b> Amazon</span>
+        <span class="chip"><b>MU</b> Micron</span>
+        <span class="chip"><b>AMD</b> AMD</span>
+        <span class="chip"><b>INTC</b> Intel</span>
+        <span class="chip"><b>GOOGL</b> Alphabet</span>
+        <span class="chip"><b>META</b> Meta</span>
+        <span class="chip"><b>AVGO</b> Broadcom</span>
+      </div>
+
+      <div class="note-box" data-i18n="quant.note">
+        <strong>How to read a quant 13F:</strong> the top holdings are only the tip. AQR disclosed 4,057 positions and Two Sigma 3,877, so
+        their largest position was about 3% and 9% of the filed book. A 13F also shows only long U.S.-listed stocks and ignores shorts,
+        futures, options and non-U.S. holdings. The common names above — especially the semiconductor and memory group — show where
+        systematic models were leaning in 2026, not a guarantee they still hold them today.
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 AI + BLACKROCK -->
+  <section class="section" id="blackrock">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="basis-badge" data-i18n="br.badge">AI experiments to Nov 30, 2026 · BlackRock 13F filed Nov 13, 2026</div>
+          <div class="eyebrow" data-i18n="br.eyebrow">04 / AI stock picking + BlackRock 13F</div>
+          <h2 data-i18n="br.title">Stocks AI picked, and what<br>BlackRock actually holds.</h2>
+        </div>
+        <p data-i18n="br.lead">
+          Two different questions: can AI choose winning stocks, and where is the world's largest asset manager putting its
+          clients' money? The honest answers are "mixed" and "mostly with the index, with a few telling rotations".
+        </p>
+      </div>
+
+      <div class="subhead">
+        <h3 data-i18n="br.ai.h">A. AI stock picking — the scoreboard and the trap</h3>
+        <span class="sub-note" data-i18n="br.ai.note">BenchmarkAI cohort, Dec 1, 2025 – Nov 30, 2026</span>
+      </div>
+      <p style="color:var(--ink-2);font-size:16px;max-width:72ch" data-i18n="br.ai.p">
+        BenchmarkAI gave ChatGPT, Claude, Gemini and Grok the same three mandates (Max Alpha, Long-Term, Risk-Adjusted) and let each
+        model manage its own portfolio for twelve months. Nine of the twelve portfolios beat the S&amp;P 500 ETF — but they also fell
+        much harder in drawdowns.
+      </p>
+      <div class="mini-stats">
+        <div class="mini-stat"><div class="l" data-i18n="br.ai.m1.l">AI cohort (equal weight)</div><div class="v up">+16.55%</div><div class="s" data-i18n="br.ai.m1.s">vs S&amp;P 500 ETF +8.90%</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="br.ai.m2.l">Portfolios beating S&amp;P</div><div class="v">9 / 12</div><div class="s" data-i18n="br.ai.m2.s">led in 8 of 12 months</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="br.ai.m3.l">Best portfolio</div><div class="v">+31.21%</div><div class="s" data-i18n="br.ai.m3.s">Grok Max Alpha · hypothetical, gross of fees</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="br.ai.m4.l">Max drawdown</div><div class="v down">−18.19%</div><div class="s" data-i18n="br.ai.m4.s">vs −11.46% for the S&amp;P 500 ETF</div></div>
+      </div>
+
+      <div class="note-box warn" data-i18n="br.ai.warn">
+        <strong>The trap (NBER working paper, 2026):</strong> researchers tracked daily AI portfolios for about eight months and found they were
+        heavily concentrated — semiconductors averaged 41% of AI portfolios versus about 20% of the S&amp;P 500; ChatGPT 5.0 held 18–20% in
+        Nvidia alone, and the average stock chosen had a beta of about 1.6. After adjusting for size, value and momentum, the extra
+        returns were mostly statistically insignificant. In plain words: the AI portfolios won in 2026 partly because large growth
+        and chip stocks won. AI is a useful research assistant, not an oracle.
+      </div>
+
+      <div class="table-shell" style="margin-top:20px">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="br.ai.thead">
+                <th>Ticker</th>
+                <th>Role in the AI chain</th>
+                <th>2026 evidence / what analysts say</th>
+                <th>Main risk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="br.ai.r1"><td><strong>NVDA</strong><span class="tick">Nvidia</span></td><td class="small">AI accelerators (GPUs) and CUDA software</td><td class="small">Goldman Sachs (Dec 4, 2026) kept it among top AI buys; ~70% revenue growth guided for FY2027; Wall Street targets around $306–324.</td><td class="small">Valuation, power and debt-funded capex, competition.</td></tr>
+              <tr data-i18n="br.ai.r2"><td><strong>MU</strong><span class="tick">Micron</span></td><td class="small">High-bandwidth memory (HBM), DRAM, NAND</td><td class="small">FY2026 revenue jumped from $37.4B to $133.2B; trades near 5.5–6.5× forward earnings; BofA and Goldman favourites.</td><td class="small">Memory is cyclical; management expects balance only around 2029.</td></tr>
+              <tr data-i18n="br.ai.r3"><td><strong>AVGO</strong><span class="tick">Broadcom</span></td><td class="small">Custom AI chips (ASIC) and networking</td><td class="small">Guides AI semiconductor revenue from $58B in 2026 to $115B in 2027 and $230B in 2028.</td><td class="small">Concentrated in a few hyperscaler customers.</td></tr>
+              <tr data-i18n="br.ai.r4"><td><strong>AMD</strong><span class="tick">AMD</span></td><td class="small">AI accelerators and CPUs (second platform)</td><td class="small">Named a top AI pick by Goldman and BofA; data-centre revenue accelerating.</td><td class="small">Smaller software ecosystem than Nvidia.</td></tr>
+              <tr data-i18n="br.ai.r5"><td><strong>TSM</strong><span class="tick">TSMC</span></td><td class="small">World's leading advanced-chip foundry</td><td class="small">Top holding for Tepper, Coatue and BlackRock; guides ~25% annual revenue growth for 2024–2029; 25× forward earnings.</td><td class="small">Taiwan geopolitical (war) risk.</td></tr>
+              <tr data-i18n="br.ai.r6"><td><strong>PLTR</strong><span class="tick">Palantir</span></td><td class="small">AI analytics for governments and enterprises (AIP)</td><td class="small">Q4 2025 revenue +70% to $1.4B; analysts see growth, but valuation was ~197× earnings in Apr 2026.</td><td class="small">Very high valuation and volatility.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="note-box" data-i18n="br.ai.src">
+        Sources: BenchmarkAI cohort report (Dec 10, 2026); Science of Money summary of Carlin, Israelsen &amp; Wazzan (NBER, 2026); Business
+        Insider / Goldman Sachs (Dec 4, 2026); TipRanks (Dec 16, 2026 and May 26, 2026); The Motley Fool (Apr 8, 2026). Analyst targets are
+        opinions, not promises. All names are examples for study, not recommendations.
+      </div>
+
+      <div class="subhead" id="blackrock-13f">
+        <h3 data-i18n="br.blk.h">B. BlackRock's Q3 2026 13F — the world's largest asset manager</h3>
+        <span class="sub-note" data-i18n="br.blk.note">As of Sep 30, 2026 · filed Nov 13, 2026 · 13F value $6.79T</span>
+      </div>
+      <p style="color:var(--ink-2);font-size:16px;max-width:72ch" data-i18n="br.blk.p">
+        BlackRock's 13F is not one conviction bet: it includes trillions of dollars in client money, much of it in iShares index ETFs.
+        That is why its top holdings look very much like the S&amp;P 500. The useful signal is in the changes at the margin.
+      </p>
+
+      <div class="table-shell">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="br.blk.thead">
+                <th>#</th>
+                <th>Holding</th>
+                <th class="right">Weight</th>
+                <th class="right">Value</th>
+                <th class="right">Shares QoQ</th>
+                <th>Q3 action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="br.blk.r1"><td>1</td><td><strong>NVDA</strong> Nvidia</td><td class="right">6.54%</td><td class="right">$443.3B</td><td class="right down">−0.1%</td><td>Trimmed</td></tr>
+              <tr data-i18n="br.blk.r2"><td>2</td><td><strong>AAPL</strong> Apple</td><td class="right">5.69%</td><td class="right">$385.3B</td><td class="right down">−0.5%</td><td>Trimmed</td></tr>
+              <tr data-i18n="br.blk.r3"><td>3</td><td><strong>MSFT</strong> Microsoft</td><td class="right">4.60%</td><td class="right">$311.4B</td><td class="right flat">−0.04%</td><td>Trimmed slightly</td></tr>
+              <tr data-i18n="br.blk.r4"><td>4</td><td><strong>GOOGL + GOOG</strong> Alphabet A+C</td><td class="right">4.17%</td><td class="right">$282.7B</td><td class="right down">−0.7%</td><td>Trimmed</td></tr>
+              <tr data-i18n="br.blk.r5"><td>5</td><td><strong>AMZN</strong> Amazon</td><td class="right">2.75%</td><td class="right">$186.3B</td><td class="right down">−0.1%</td><td>Trimmed</td></tr>
+              <tr data-i18n="br.blk.r6"><td>6</td><td><strong>AVGO</strong> Broadcom</td><td class="right">2.05%</td><td class="right">$138.9B</td><td class="right down">−0.7%</td><td>Trimmed</td></tr>
+              <tr data-i18n="br.blk.r7"><td>7</td><td><strong>META</strong> Meta Platforms</td><td class="right">1.86%</td><td class="right">$125.9B</td><td class="right up">+0.1%</td><td>Added</td></tr>
+              <tr data-i18n="br.blk.r8"><td>8</td><td><strong>MU</strong> Micron</td><td class="right">1.65%</td><td class="right">$111.7B</td><td class="right up">+0.02%</td><td>Added</td></tr>
+              <tr data-i18n="br.blk.r9"><td>9</td><td><strong>AMD</strong> Advanced Micro Devices</td><td class="right">1.38%</td><td class="right">$93.3B</td><td class="right up">+1.5%</td><td>Added</td></tr>
+              <tr data-i18n="br.blk.r10"><td>10</td><td><strong>LLY</strong> Eli Lilly</td><td class="right">1.16%</td><td class="right">$78.6B</td><td class="right up">+0.6%</td><td>Added</td></tr>
+              <tr data-i18n="br.blk.r11"><td>11</td><td><strong>TSLA</strong> Tesla</td><td class="right">1.12%</td><td class="right">$76.0B</td><td class="right up">+0.04%</td><td>Added</td></tr>
+              <tr data-i18n="br.blk.r12"><td>12</td><td><strong>IVV</strong> iShares Core S&amp;P 500 ETF</td><td class="right">1.00%</td><td class="right">$67.9B</td><td class="right up">+0.8%</td><td>Added</td></tr>
+              <tr data-i18n="br.blk.r13"><td>13</td><td><strong>JPM</strong> JPMorgan Chase</td><td class="right">0.99%</td><td class="right">$67.3B</td><td class="right down">−1.4%</td><td>Trimmed</td></tr>
+              <tr data-i18n="br.blk.r14"><td>14</td><td><strong>BRK.B</strong> Berkshire Hathaway</td><td class="right">0.90%</td><td class="right">$61.2B</td><td class="right up">+1.5%</td><td>Added</td></tr>
+              <tr data-i18n="br.blk.r15"><td>15</td><td><strong>JNJ</strong> Johnson &amp; Johnson</td><td class="right">0.82%</td><td class="right">$55.5B</td><td class="right down">−1.1%</td><td>Trimmed</td></tr>
+              <tr data-i18n="br.blk.r16"><td>16</td><td><strong>INTC</strong> Intel</td><td class="right">0.82%</td><td class="right">$55.4B</td><td class="right up">+8.0%</td><td>Added</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat"><div class="l" data-i18n="br.blk.k1.l">Top 3 weight</div><div class="v">16.8%</div><div class="s" data-i18n="br.blk.k1.s">NVDA + AAPL + MSFT</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="br.blk.k2.l">Top 10 weight</div><div class="v">~31%</div><div class="s" data-i18n="br.blk.k2.s">about a third of reported value</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="br.blk.k3.l">Positions</div><div class="v">5,400+</div><div class="s" data-i18n="br.blk.k3.s">reported securities</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="br.blk.k4.l">Turnover</div><div class="v">1.2%</div><div class="s" data-i18n="br.blk.k4.s">$114.4B bought · $82.8B sold</div></div>
+      </div>
+
+      <div class="note-box" data-i18n="br.blk.read">
+        <strong>Three ways to read this table:</strong> (1) It is a client-money book, not a stock-tip list — the top three are the same
+        mega-caps that dominate the S&amp;P 500. (2) The signal is in the change: BlackRock added shares in AMD (+1.5%), Intel (+8.0%),
+        Berkshire (+1.5%), Micron, Lilly and Meta while trimming Apple, Nvidia, Broadcom, Alphabet and JPMorgan. (3) Limits: it is a
+        Sep 30 snapshot filed Nov 13; it excludes shorts, cash, bonds and most non-U.S. holdings, and does not say what BlackRock holds
+        today. Figures cross-checked across the13f.com, Tormere, Trade Filings, ko.io and FourWeekMBA on Dec 18, 2026.
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 WAR + OPTIONS -->
+  <section class="section" id="guide-options">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="basis-badge" data-i18n="opt.badge">Plain-English explainer · charts &amp; $100 example</div>
+          <div class="eyebrow" data-i18n="opt.eyebrow">05 / War, futures, call and put options</div>
+          <h2 data-i18n="opt.title">What war does to stocks,<br>and what options actually are.</h2>
+        </div>
+        <p data-i18n="opt.lead">
+          When a shock like the 2026 Iran war hits, the market immediately splits into winners and losers. Futures and options are
+          the tools traders use to bet on — or protect against — that turbulence. Here is how they work, without the jargon.
+        </p>
+      </div>
+
+      <div class="subhead">
+        <h3 data-i18n="opt.war.h">A. How war moves stocks — the 2026 Iran war example</h3>
+        <span class="sub-note" data-i18n="opt.war.note">Sources: Morgan Stanley, Reuters, Investing.com (Feb–Jun 2026)</span>
+      </div>
+      <div class="flow-row">
+        <div class="flow-box hot"><h4 data-i18n="opt.war.b1.h">① Shock</h4><p data-i18n="opt.war.b1.p">War, sanctions or a blocked Strait of Hormuz — about one-fifth of the world's oil normally passes through it.</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-box hot"><h4 data-i18n="opt.war.b2.h">② Oil and gas spike</h4><p data-i18n="opt.war.b2.p">In March 2026 crude jumped above $100 a barrel; Qatar briefly halted LNG output. Inflation and rate worries return.</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-box cool"><h4 data-i18n="opt.war.b3.h">③ Winners</h4><p data-i18n="opt.war.b3.p">Energy producers, refiners, defense contractors, gold and oil-tanker freight rates. Energy is the best S&amp;P 500 sector in 2026 (+32.9% YTD).</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-box red"><h4 data-i18n="opt.war.b4.h">④ Losers</h4><p data-i18n="opt.war.b4.p">Airlines, travel, cruise lines, transport and consumer spending suffer from higher fuel and operating costs.</p></div>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat"><div class="l" data-i18n="opt.war.k1.l">Oil move in early 2026</div><div class="v">+70%</div><div class="s" data-i18n="opt.war.k1.s">crude rise by June 2026, on supply disruption</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="opt.war.k2.l">Energy sector 2026 YTD</div><div class="v up">+32.9%</div><div class="s" data-i18n="opt.war.k2.s">best of 11 S&amp;P 500 sectors (Dec 17)</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="opt.war.k3.l">Historic S&amp;P 500 after shocks</div><div class="v">+2 / +6 / +8%</div><div class="s" data-i18n="opt.war.k3.s">average after 1 / 6 / 12 months (Morgan Stanley)</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="opt.war.k4.l">The real risk</div><div class="v">Duration</div><div class="s" data-i18n="opt.war.k4.s">sustained high oil keeps inflation and rates higher for longer</div></div>
+      </div>
+
+      <div class="note-box" data-i18n="opt.war.lesson">
+        <strong>Three lessons:</strong> (1) Historically, sudden war shocks have not caused long-lasting U.S. bear markets by themselves — Morgan
+        Stanley found the S&amp;P 500 averaged +8.4% in the 12 months after past shocks. (2) The longer oil stays high, the more it spreads
+        from energy into inflation, higher bond yields and slower growth. (3) Once a war is already underway, even defense stocks can fall:
+        in September 2026, Lockheed Martin dropped 3.3% and RTX 1.4% when strikes resumed, because the news was already priced in.
+      </div>
+
+      <div class="subhead">
+        <h3 data-i18n="opt.def.h">B. Futures, calls and puts — what they are and how you can lose</h3>
+        <span class="sub-note" data-i18n="opt.def.note">1 U.S. equity option contract usually covers 100 shares</span>
+      </div>
+      <div class="explain">
+        <div class="explain-card">
+          <div class="k">FUTURES</div>
+          <h3 data-i18n="opt.card1.h">Futures: a promise to buy or sell later</h3>
+          <p data-i18n="opt.card1.p">You agree today on a price for a date in the future — and both sides must do the trade. A small deposit (margin) lets you control a large position, so profits and losses are amplified and can exceed your deposit.</p>
+          <div class="eg" data-i18n="opt.card1.eg"><strong>Example:</strong> agree to buy a $100 stock in 3 months at $100. If it is $120, you are +$20/share; at $80, −$20/share. For a 100-share contract that is ±$2,000.</div>
+        </div>
+        <div class="explain-card">
+          <div class="k">CALL OPTION</div>
+          <h3 data-i18n="opt.card2.h">Call option: the right to buy</h3>
+          <p data-i18n="opt.card2.p">You buy the right — not the obligation — to buy the stock at a fixed price (the strike) until an expiry date. If the stock rises above the strike, you can profit; if not, you let the right expire and lose only the premium you paid. Time works against you.</p>
+          <div class="eg" data-i18n="opt.card2.eg"><strong>Example:</strong> buy a $100-strike call for $5/share. One contract costs $500. At expiry with the stock at $120, it is worth $2,000 (+$1,500). At $95, it expires worthless (−$500).</div>
+        </div>
+        <div class="explain-card">
+          <div class="k">PUT OPTION</div>
+          <h3 data-i18n="opt.card3.h">Put option: the right to sell (insurance)</h3>
+          <p data-i18n="opt.card3.p">You buy the right to sell the stock at the strike price until expiry. If the stock falls, the put gains; if it does not, you lose only the premium. Investors use puts like insurance on a portfolio — the premium is the cost of that protection.</p>
+          <div class="eg" data-i18n="opt.card3.eg"><strong>Example:</strong> buy a $100-strike put for $4/share. One contract costs $400. At expiry with the stock at $80, it is worth $2,000 (+$1,600). At $105, it expires worthless (−$400).</div>
+        </div>
+      </div>
+
+      <div class="payoff-grid">
+        <div class="payoff-card">
+          <h4 data-i18n="opt.chart1.h">Call buyer — profit rises with the stock; loss capped at the premium</h4>
+          <svg viewBox="0 0 420 240" role="img" aria-label="Call option payoff diagram">
+            <line x1="40" y1="150" x2="400" y2="150" stroke="#b9b1a0" stroke-width="1"/>
+            <line x1="40" y1="24" x2="40" y2="200" stroke="#b9b1a0" stroke-width="1"/>
+            <line x1="220" y1="24" x2="220" y2="205" stroke="#6d7780" stroke-width="1" stroke-dasharray="4 4"/>
+            <path d="M40,166 L220,166 L400,38" fill="none" stroke="#0b6b4f" stroke-width="3"/>
+            <circle cx="242.5" cy="150" r="4" fill="#0b6b4f"/>
+            <text x="44" y="160" font-size="10" fill="#9c3524">−$5</text>
+            <text x="352" y="34" font-size="10" fill="#0b6b4f">+$35</text>
+            <text x="44" y="145" font-size="10" fill="#6d7780">$0</text>
+            <text x="226" y="218" font-size="10" fill="#6d7780" data-i18n="opt.axis.strike">Strike $100</text>
+            <text x="250" y="176" font-size="10" fill="#6d7780" data-i18n="opt.axis.be105">Break-even $105</text>
+            <text x="44" y="232" font-size="10" fill="#6d7780">$60</text>
+            <text x="392" y="232" font-size="10" fill="#6d7780">$140</text>
+          </svg>
+          <p data-i18n="opt.chart1.p">Maximum loss is the $5 premium per share ($500 per contract). Every dollar above $105 adds $1 of profit per share.</p>
+        </div>
+        <div class="payoff-card">
+          <h4 data-i18n="opt.chart2.h">Put buyer — profit rises as the stock falls; loss capped at the premium</h4>
+          <svg viewBox="0 0 420 240" role="img" aria-label="Put option payoff diagram">
+            <line x1="40" y1="150" x2="400" y2="150" stroke="#b9b1a0" stroke-width="1"/>
+            <line x1="40" y1="24" x2="40" y2="200" stroke="#b9b1a0" stroke-width="1"/>
+            <line x1="220" y1="24" x2="220" y2="205" stroke="#6d7780" stroke-width="1" stroke-dasharray="4 4"/>
+            <path d="M40,35 L202,150 L220,163 L400,163" fill="none" stroke="#0b6b4f" stroke-width="3"/>
+            <circle cx="202" cy="150" r="4" fill="#0b6b4f"/>
+            <text x="44" y="30" font-size="10" fill="#0b6b4f">+$36</text>
+            <text x="360" y="157" font-size="10" fill="#9c3524">−$4</text>
+            <text x="44" y="145" font-size="10" fill="#6d7780">$0</text>
+            <text x="226" y="218" font-size="10" fill="#6d7780" data-i18n="opt.axis.strike">Strike $100</text>
+            <text x="120" y="185" font-size="10" fill="#6d7780" data-i18n="opt.axis.be96">Break-even $96</text>
+            <text x="44" y="232" font-size="10" fill="#6d7780">$60</text>
+            <text x="392" y="232" font-size="10" fill="#6d7780">$140</text>
+          </svg>
+          <p data-i18n="opt.chart2.p">Maximum loss is the $4 premium per share ($400 per contract). Every dollar below $96 adds $1 of profit per share.</p>
+        </div>
+      </div>
+
+      <div class="table-shell" style="margin-top:20px">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="opt.ex.thead">
+                <th>Position (1 contract = 100 shares)</th>
+                <th class="right">Cost</th>
+                <th class="right">At $80</th>
+                <th class="right">At $90</th>
+                <th class="right">At $100</th>
+                <th class="right">At $120</th>
+                <th class="right">At $140</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="opt.ex.r1">
+                <td><strong>Call buyer</strong> · strike $100 · premium $5</td>
+                <td class="right">$500</td>
+                <td class="right down">−$500</td>
+                <td class="right down">−$500</td>
+                <td class="right down">−$500</td>
+                <td class="right up">+$1,500</td>
+                <td class="right up">+$3,500</td>
+              </tr>
+              <tr data-i18n="opt.ex.r2">
+                <td><strong>Put buyer</strong> · strike $100 · premium $4</td>
+                <td class="right">$400</td>
+                <td class="right up">+$1,600</td>
+                <td class="right up">+$600</td>
+                <td class="right down">−$400</td>
+                <td class="right down">−$400</td>
+                <td class="right down">−$400</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="note-box warn" data-i18n="opt.warn">
+        <strong>Selling options is a different animal.</strong> A call seller must sell at the strike even if the stock soars, so losses are
+        theoretically unlimited. A put seller can lose up to the strike price if the stock goes to zero. Zero-day-to-expiry ("0DTE")
+        options look cheap but can lose the whole premium in hours; FINRA warned about their risks in June 2026. For most people, options
+        are best understood first, and if used at all, kept to a tiny slice (often under 5%) of the account.
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 ALLOCATION -->
+  <section class="section" id="guide-allocation">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="basis-badge" data-i18n="alloc.badge">2026 market context · educational examples only</div>
+          <div class="eyebrow" data-i18n="alloc.eyebrow">06 / Position sizing by market regime</div>
+          <h2 data-i18n="alloc.title">When markets get bumpy,<br>how much should you hold?</h2>
+        </div>
+        <p data-i18n="alloc.lead">
+          In 2026 the S&amp;P 500 rose to a record on October 6, then fell as much as 11.8% by December 15. The VIX "fear gauge"
+          averaged 18.8 for the year but spiked to 35.9 on November 20. In a year like that, "how much do I own?" matters more than
+          "what should I buy?".
+        </p>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat"><div class="l" data-i18n="alloc.m1.l">S&amp;P 500 2026 YTD</div><div class="v">+5.1%</div><div class="s" data-i18n="alloc.m1.s">7,196.60 on Dec 17</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="alloc.m2.l">Max drawdown in 2026</div><div class="v down">−11.8%</div><div class="s" data-i18n="alloc.m2.s">Oct 6 peak to Dec 15 low</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="alloc.m3.l">VIX range in 2026</div><div class="v">14.2 – 35.9</div><div class="s" data-i18n="alloc.m3.s">avg 18.8 · 23.77 on Dec 16</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="alloc.m4.l">VIX spikes (one-day +20%)</div><div class="v">7</div><div class="s" data-i18n="alloc.m4.s">vs a normal 4–5 a year</div></div>
+      </div>
+
+      <div class="subhead">
+        <h3 data-i18n="alloc.s1.h">1. The frame: a fixed core plus a small tactical slice</h3>
+      </div>
+      <p style="color:var(--ink-2);font-size:16px;max-width:74ch" data-i18n="alloc.s1.p">
+        Keep 75–85% of the portfolio in a long-term "core" mix that matches your age, income and goals, and let only the remaining
+        15–25% move with market conditions. Keep 3–6 months of living costs in cash outside the investing account. Simple rules beat
+        clever ones: a 2026 re-test of a popular VIX-switching strategy found that, after fixing a data error, switching barely beat
+        simply holding a fixed mix of stocks, bonds, gold and cash.
+      </p>
+
+      <div class="table-shell">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="alloc.regime.thead">
+                <th>Market regime (VIX guide)</th>
+                <th class="right">Stocks</th>
+                <th class="right">Bonds / Treasuries</th>
+                <th class="right">Gold / commodities</th>
+                <th class="right">Cash / T-bills</th>
+                <th>How to hold stocks</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="alloc.regime.r1"><td><strong>Calm uptrend</strong> · VIX &lt; 15, index above 200-day</td><td class="right">70–80%</td><td class="right">10–15%</td><td class="right">5–10%</td><td class="right">5%</td><td class="small">Core index 70% + themes/individual 30%; buy gradually, don't chase.</td></tr>
+              <tr data-i18n="alloc.regime.r2"><td><strong>Normal</strong> · VIX 15–20</td><td class="right">60–70%</td><td class="right">15–20%</td><td class="right">5–10%</td><td class="right">5–10%</td><td class="small">Profitable large caps and broad ETFs; review monthly.</td></tr>
+              <tr data-i18n="alloc.regime.r3"><td><strong>Uneasy / correction</strong> · VIX 20–30</td><td class="right">45–55%</td><td class="right">20–30%</td><td class="right">10–15%</td><td class="right">10–15%</td><td class="small">Split new buys into 3–5 tranches; trim high-volatility themes.</td></tr>
+              <tr data-i18n="alloc.regime.r4"><td><strong>Crisis / panic</strong> · VIX &gt; 30 or +20% in a day</td><td class="right">25–40%</td><td class="right">40–50%</td><td class="right">10–20%</td><td class="right">included in bonds/cash</td><td class="small">Do not sell everything in fear; follow the buy plan written in advance.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="note-box" data-i18n="alloc.vix.note">
+        <strong>What the VIX is:</strong> the options market's expectation of how much the S&amp;P 500 will swing over the next 30 days. Below 15
+        is calm, around 20 is normal, above 30 is crisis territory. In 2026 the VIX closed below 20 on 76% of days, yet still produced
+        seven one-day jumps of 20% or more — including a +69.7% spike on November 5. Bands are a guide, not a timing signal.
+      </div>
+
+      <div class="subhead">
+        <h3 data-i18n="alloc.s2.h">2. Inside the stock sleeve: core-and-satellite examples</h3>
+        <span class="sub-note" data-i18n="alloc.s2.note">Share of total investable assets · examples only</span>
+      </div>
+      <div class="table-shell">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="alloc.ex.thead">
+                <th>Profile</th>
+                <th>Core index ETFs</th>
+                <th>Satellite (sector / theme)</th>
+                <th>Individual stocks</th>
+                <th>Bonds, gold &amp; cash</th>
+                <th>Max per single stock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="alloc.ex.r1"><td><strong>Conservative</strong><span class="tick">near retirement, dislikes swings</span></td><td>50%<span class="tick">S&amp;P 500 / dividend ETF</span></td><td>10%</td><td>0–5%</td><td>35–40%</td><td>3%</td></tr>
+              <tr data-i18n="alloc.ex.r2"><td><strong>Balanced</strong><span class="tick">long-term employee, 10+ years</span></td><td>45%<span class="tick">S&amp;P 500 30% + global 15%</span></td><td>15%<span class="tick">2–3 themes</span></td><td>10%<span class="tick">2–4 stocks</span></td><td>30%</td><td>5%</td></tr>
+              <tr data-i18n="alloc.ex.r3"><td><strong>Growth</strong><span class="tick">20s–40s, can tolerate swings</span></td><td>40%</td><td>20%</td><td>20%<span class="tick">3–5 stocks</span></td><td>20%</td><td>7–8%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="chip-row" data-i18n="alloc.chips">
+        <span class="chip"><b>VOO / SPY / IVV</b> S&amp;P 500 core</span>
+        <span class="chip"><b>QQQ</b> Nasdaq-100 growth</span>
+        <span class="chip"><b>SMH / SOXX</b> semiconductors</span>
+        <span class="chip"><b>TLT / IEF</b> U.S. Treasuries</span>
+        <span class="chip"><b>GLD</b> gold</span>
+        <span class="chip"><b>SGOV / BIL</b> short-term T-bills</span>
+        <span class="chip"><b>VNQ</b> REITs</span>
+      </div>
+
+      <div class="note-box" data-i18n="alloc.rules">
+        <strong>Five rules that do the work:</strong>
+        <ul>
+          <li><strong>Cap concentration:</strong> one stock ≤ 5–10% of total assets; one theme ≤ 20–30%.</li>
+          <li><strong>Avoid fake diversification:</strong> NVDA + AMD + SMH + an AI ETF is still one bet on AI chips.</li>
+          <li><strong>Scale in:</strong> buy in 3–5 tranches instead of all at once; sell the same way.</li>
+          <li><strong>Rebalance on a calendar or band:</strong> check monthly, act when a sleeve drifts ±5 percentage points.</li>
+          <li><strong>Diversify currency too:</strong> split won and dollar assets, and spread conversion timing; ETFs above are examples, not recommendations.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 RISK -->
+  <section class="section" id="guide-risk">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="basis-badge" data-i18n="risk.badge">2026 warnings from regulators, brokers and markets</div>
+          <div class="eyebrow" data-i18n="risk.eyebrow">07 / What to watch out for</div>
+          <h2 data-i18n="risk.title">Most losses don't come from not knowing.<br>They come from being too sure.</h2>
+        </div>
+        <p data-i18n="risk.lead">
+          2026 was a record year for leverage and concentration. Margin debt hit an all-time high, options volume set records and many
+          retail portfolios leaned on the same handful of AI stocks. The calmer the market feels, the quieter risk grows.
+        </p>
+      </div>
+
+      <div class="mini-stats">
+        <div class="mini-stat"><div class="l" data-i18n="risk.m1.l">U.S. margin debt (Jun 2026)</div><div class="v">$1.5T</div><div class="s" data-i18n="risk.m1.s">all-time high, +40% year over year</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="risk.m2.l">Robinhood margin book</div><div class="v">$21.6B</div><div class="s" data-i18n="risk.m2.s">Q2 2026, +127% year over year</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="risk.m3.l">Semis in AI portfolios</div><div class="v">41%</div><div class="s" data-i18n="risk.m3.s">vs about 20% in the S&amp;P 500 (NBER)</div></div>
+        <div class="mini-stat"><div class="l" data-i18n="risk.m4.l">AI portfolio max drawdown</div><div class="v down">−18.2%</div><div class="s" data-i18n="risk.m4.s">vs −11.5% for S&amp;P 500 ETF (BenchmarkAI)</div></div>
+      </div>
+
+      <div class="table-shell" style="margin-top:18px">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="risk.thead">
+                <th>Risk</th>
+                <th>The common mistake</th>
+                <th>The better habit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="risk.r1"><td><strong>Leverage / margin</strong></td><td class="small">Borrowing to "earn more" and getting a margin call in the opposite direction.</td><td class="small">Start without borrowing; use margin only after understanding interest and maintenance rules, and only in small size.</td></tr>
+              <tr data-i18n="risk.r2"><td><strong>Chasing (FOMO)</strong></td><td class="small">Buying after a viral post or a 30% spike, near the top.</td><td class="small">Write one line on why you are buying, plus a target and a stop, before you click. Scale in after big runs.</td></tr>
+              <tr data-i18n="risk.r3"><td><strong>No stop-loss</strong></td><td class="small">Averaging down into a losing position and hoping.</td><td class="small">Set the exit rule first (e.g. −8–10%, or when the thesis breaks) and execute it mechanically.</td></tr>
+              <tr data-i18n="risk.r4"><td><strong>Leveraged ETFs &amp; 0DTE</strong></td><td class="small">2×/3× ETFs lose value to volatility drag; 0DTE options can go to zero in a day.</td><td class="small">Avoid what you cannot explain. If you use them, cap them at ≤5% of the account and plan the exit.</td></tr>
+              <tr data-i18n="risk.r5"><td><strong>One-theme concentration</strong></td><td class="small">Owning NVDA, AMD, SMH and an AI ETF and calling it diversified.</td><td class="small">Cap each theme at 20–30% of assets and each stock at 5–10%.</td></tr>
+              <tr data-i18n="risk.r6"><td><strong>Unverified information</strong></td><td class="small">Trusting screenshots, chat rooms, "readers" and viral clips.</td><td class="small">Check primary sources: SEC EDGAR (13F, 10-K, 8-K, Form D), company IR, and always note the filing date and period.</td></tr>
+              <tr data-i18n="risk.r7"><td><strong>Over-trusting 13F / Form D</strong></td><td class="small">Treating a 45-day-old snapshot or a self-reported offering amount as today's truth.</td><td class="small">Use 13F as a hint about positioning and Form D as an early signal of fundraising — not as a buy signal.</td></tr>
+              <tr data-i18n="risk.r8"><td><strong>Over-trusting AI picks</strong></td><td class="small">Copying an AI portfolio that is concentrated in large tech with beta around 1.6.</td><td class="small">Use AI to generate candidates; verify earnings, valuation and risk yourself, and diversify the output.</td></tr>
+              <tr data-i18n="risk.r9"><td><strong>Money you can't lose</strong></td><td class="small">Investing rent, emergency savings or borrowed money.</td><td class="small">Build 3–6 months of expenses in cash first. Invest only money whose loss would not change your life.</td></tr>
+              <tr data-i18n="risk.r10"><td><strong>Scams and hype</strong></td><td class="small">"Guaranteed returns", paid groups, fake performance screenshots.</td><td class="small">Nobody can guarantee returns. Walk away from anyone who asks for money upfront; report suspicious offers to the Korean FSS or FINRA.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="note-box warn" data-i18n="risk.check">
+        <strong>60-second pre-trade checklist:</strong>
+        <ul>
+          <li>Can I explain in one sentence how this company makes money?</li>
+          <li>Did I write down my target, my stop and the maximum % of my money this can be?</li>
+          <li>If everyone online is saying the same thing, am I actually early — or late?</li>
+          <li>If the market drops 20%, can I hold and sleep?</li>
+          <li>Have I read the original filing or earnings release — not just the summary?</li>
+        </ul>
+      </div>
+      <div class="note-box" data-i18n="risk.src">
+        Sources: CNBC on margin debt (Jul 15 and Oct 9, 2026), FINRA intraday-margin rule (Apr 20, 2026) and 0DTE warning (Jun 4, 2026),
+        Janus Henderson on 2026 risk-taking (Nov 23, 2026), Business Insider on retail trading changes (Dec 14, 2026), BNEF/NBER and
+        BenchmarkAI data cited above. Tax and currency costs on overseas accounts also reduce returns; check the current rules with a
+        qualified tax professional.
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 MONTHLY MOMENTUM / WIN-RATE RADAR -->
+  <section class="section" id="radar">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="basis-badge" data-i18n="radar.badge">Rules-based screen · reference indicator, not guaranteed returns</div>
+          <div class="eyebrow" data-i18n="radar.eyebrow">08 / Monthly Top-Momentum / Win-Rate Radar</div>
+          <h2 data-i18n="radar.title">A monthly radar for stocks<br>with momentum and consistency.</h2>
+        </div>
+        <p data-i18n="radar.lead">
+          The Monthly Top-Momentum / Win-Rate Radar is a simple, transparent screen: find stocks with at least +30% six-month momentum
+          and a consistent record of positive months, rank them, and review the list once a month. It is a watchlist and research
+          framework — not a promise of profit and not an audited track record.
+        </p>
+      </div>
+
+      <div class="explain">
+        <div class="explain-card">
+          <div class="k">STEP 1 · MOMENTUM</div>
+          <h3 data-i18n="radar.s1.h">Momentum filter: +30% trigger</h3>
+          <p data-i18n="radar.s1.p">Keep names whose 6-month total return is +30% or more and whose price is above its 200-day moving average. This avoids stocks that are merely cheap or falling — the radar follows strength, not hope.</p>
+        </div>
+        <div class="explain-card">
+          <div class="k">STEP 2 · WIN RATE</div>
+          <h3 data-i18n="radar.s2.h">Win-rate filter: positive months</h3>
+          <p data-i18n="radar.s2.p">For each stock, count how many of the last 24 monthly returns were positive. The broad watch universe shows names with a win rate from 30%, while the default Pro screen requires 60% or higher. A 30%+ win-rate / +30% momentum combination is the core filter.</p>
+        </div>
+        <div class="explain-card">
+          <div class="k">STEP 3 · RANK</div>
+          <h3 data-i18n="radar.s3.h">Blend and cap</h3>
+          <p data-i18n="radar.s3.p">Score = 60% momentum + 25% win rate + 15% drawdown control. Equal-weight the top 20 names, cap any single stock at 5%, and rebalance once a month after the last trading day.</p>
+        </div>
+        <div class="explain-card">
+          <div class="k">STEP 4 · REVIEW</div>
+          <h3 data-i18n="radar.s4.h">Backtest honestly</h3>
+          <p data-i18n="radar.s4.p">Backtests are hypothetical. Always check whether costs, taxes, slippage and survivorship bias are included, and remember that a strong past year can mean-revert. High momentum is not a guarantee of future returns.</p>
+        </div>
+      </div>
+
+      <div class="note-box" id="radar-status" data-i18n="radar.status">
+        <strong>Auto-refresh status:</strong> loading the latest data timestamp… · Data source: SEC EDGAR Form D feed · Schedule: every weekday
+        06:30 ET · Next monthly ranking: first trading day of January 2027 · Monthly radar: rules active, Pro watchlist ready.
+      </div>
+
+      <div class="subhead">
+        <h3 data-i18n="radar.calc.h">How the screen scores a stock — worked example</h3>
+        <span class="sub-note" data-i18n="radar.calc.note">Illustrative numbers, not real stocks or performance</span>
+      </div>
+      <div class="table-shell">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="radar.calc.thead">
+                <th>Example</th>
+                <th class="right">6-month return</th>
+                <th class="right">Positive months (last 24)</th>
+                <th class="right">Win rate</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="radar.calc.r1"><td><strong>Stock A</strong></td><td class="right up">+42%</td><td class="right">16 / 24</td><td class="right">66.7%</td><td class="small">Passes both filters → enters ranking</td></tr>
+              <tr data-i18n="radar.calc.r2"><td><strong>Stock B</strong></td><td class="right up">+35%</td><td class="right">11 / 24</td><td class="right">45.8%</td><td class="small">Fails win-rate filter (below 60%)</td></tr>
+              <tr data-i18n="radar.calc.r3"><td><strong>Stock C</strong></td><td class="right flat">+12%</td><td class="right">18 / 24</td><td class="right">75.0%</td><td class="small">Fails momentum filter (below +30%)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="subhead">
+        <h3 data-i18n="radar.leaders.h">Real 2026 momentum leaders — for context only</h3>
+        <span class="sub-note" data-i18n="radar.leaders.note">S&amp;P 500 single-stock 2026 YTD price returns, Dec 17, 2026 · not the radar's output</span>
+      </div>
+      <div class="table-shell">
+        <div class="table-scroll">
+          <table class="data-table compact">
+            <thead>
+              <tr data-i18n="radar.leaders.thead">
+                <th>Ticker</th>
+                <th>Company</th>
+                <th>Sector</th>
+                <th class="right">2026 YTD</th>
+                <th>Why it moved</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-i18n="radar.leaders.r1"><td><strong>MRNA</strong></td><td>Moderna</td><td>Health Care</td><td class="right up">+720.8%</td><td class="small">Biotech catalyst; extremely volatile, not a low-risk momentum name.</td></tr>
+              <tr data-i18n="radar.leaders.r2"><td><strong>MU</strong></td><td>Micron</td><td>Information Technology</td><td class="right up">+201.4%</td><td class="small">AI memory (HBM) shortage and record margins.</td></tr>
+              <tr data-i18n="radar.leaders.r3"><td><strong>BE</strong></td><td>Bloom Energy</td><td>Industrials</td><td class="right up">+144.2%</td><td class="small">Power demand for AI data centers.</td></tr>
+              <tr data-i18n="radar.leaders.r4"><td><strong>SN</strong></td><td>SharkNinja</td><td>Consumer Discretionary</td><td class="right up">+122.0%</td><td class="small">Strong consumer-product growth while the sector lagged.</td></tr>
+              <tr data-i18n="radar.leaders.r5"><td><strong>MPC</strong></td><td>Marathon Petroleum</td><td>Energy</td><td class="right up">+119.6%</td><td class="small">Refining margins boosted by the 2026 oil shock.</td></tr>
+              <tr data-i18n="radar.leaders.r6"><td><strong>TGT</strong></td><td>Target</td><td>Consumer Staples</td><td class="right up">+71.5%</td><td class="small">Turnaround year in a defensive sector.</td></tr>
+              <tr data-i18n="radar.leaders.r7"><td><strong>NUE</strong></td><td>Nucor</td><td>Materials</td><td class="right up">+56.5%</td><td class="small">Steel pricing and infrastructure spending.</td></tr>
+              <tr data-i18n="radar.leaders.r8"><td><strong>CPAY</strong></td><td>Corpay</td><td>Financials</td><td class="right up">+53.7%</td><td class="small">Payments volume growth; financials were mixed overall.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="note-box" data-i18n="radar.leaders.note2">
+        These are single-stock year-to-date price returns from public market data (topstocksytd.com, Dec 17, 2026), shown to illustrate
+        how far momentum can run. They are not the Radar screen result, do not show win rates, and are not recommendations. A stock that
+        rose 200% can fall 50% the next year.
+      </div>
+
+      <div class="radar-cta">
+        <div>
+          <div class="eyebrow" data-i18n="radar.cta.eyebrow">Unlock the monthly radar</div>
+          <h3 data-i18n="radar.cta.h">Pro &amp; Studio — global USD subscription</h3>
+          <p data-i18n="radar.cta.p">
+            Pro ($79/mo) includes the full monthly Top-20 watchlist, momentum and win-rate scores, the complete Form D feed, filters,
+            CSV export and watchlist alerts. Studio ($249/mo) adds a read-only JSON API, webhooks and 36 months of history. Billing is
+            ready for a global merchant of record (Paddle recommended; Polar, Creem and Stripe Payment Links also supported) in USD.
+          </p>
+        </div>
+        <div class="radar-cta-actions">
+          <button class="btn accent" type="button" data-checkout="pro" data-i18n="radar.cta.pro">Start 7-day Pro trial — $79/mo</button>
+          <button class="btn ghost" type="button" data-checkout="studio" data-i18n="radar.cta.studio">Studio — $249/mo</button>
+          <p class="hero-note" data-i18n="radar.cta.note">Demo mode: checkout URLs are empty, so clicking opens a preview without charging. A Paddle/Polar account (KYC) is required to go live.</p>
+        </div>
+      </div>
+
+      <div class="note-box warn" data-i18n="radar.legal">
+        <strong>Legal disclaimer:</strong> the Monthly Top-Momentum / Win-Rate Radar is a rules-based reference indicator built from historical
+        price data. It does not guarantee profits or protect against losses; "win rate" and "momentum" describe the past, not the future.
+        Hypothetical backtests do not reflect actual trading and may not include fees, taxes, slippage or survivorship bias. Past
+        performance is not indicative of future results. Nothing on this page is investment advice or a recommendation.
+      </div>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="section" id="sources">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" data-i18n="src.eyebrow">Sources &amp; how to read them</div>
+          <h2 data-i18n="src.title">Every number has a date and a source.</h2>
+        </div>
+        <p data-i18n="src.lead">
+          All sources below were checked on December 18, 2026. 13F aggregator sites re-parse SEC filings and can differ by a few basis
+          points; for decisions that matter, open the original filing on SEC EDGAR.
+        </p>
+      </div>
+
+      <div class="sources-group">
+        <h4 data-i18n="src.g1">SEC filings &amp; 13F data</h4>
+        <ul class="sources-list">
+          <li><a href="https://the13f.com/filings/0002012383/2026-09-30/" target="_blank" rel="noopener">BlackRock Q3 2026 13F — The 13F</a></li>
+          <li><a href="https://tradefilings.com/manager/blackrock-inc" target="_blank" rel="noopener">BlackRock Q3 2026 portfolio — Trade Filings</a></li>
+          <li><a href="https://tormere.com/institutions/2012383" target="_blank" rel="noopener">BlackRock 13F holdings — Tormere</a></li>
+          <li><a href="https://ko.io/institution/blackrock-inc-2012383/" target="_blank" rel="noopener">BlackRock 13F Q3 2026 — ko.io</a></li>
+          <li><a href="https://fourweekmba.com/ai-blackrock-ranks-nvidia-1st-of-4465-stocks-a-443b-stake/" target="_blank" rel="noopener">BlackRock ranks Nvidia 1st — FourWeekMBA (Dec 13, 2026)</a></li>
+          <li><a href="https://the13f.com/filings/0001791786/2026-09-30/" target="_blank" rel="noopener">Elliott Management Q3 2026 13F — The 13F</a></li>
+          <li><a href="https://whalepaper.com/fund/aqr" target="_blank" rel="noopener">AQR Capital Q3 2026 13F — Whalepaper</a></li>
+          <li><a href="https://whalepaper.com/fund/bridgewater" target="_blank" rel="noopener">Bridgewater Q3 2026 13F — Whalepaper</a></li>
+          <li><a href="https://whalepaper.com/fund/coatue" target="_blank" rel="noopener">Coatue Q3 2026 13F — Whalepaper</a></li>
+          <li><a href="https://tormere.com/institutions/1595888" target="_blank" rel="noopener">Jane Street Q3 2026 13F — Tormere</a></li>
+        </ul>
+      </div>
+      <div class="sources-group">
+        <h4 data-i18n="src.g2">Investors, quant &amp; AI studies</h4>
+        <ul class="sources-list">
+          <li><a href="https://mavefund.com/investor-strategy-tracker" target="_blank" rel="noopener">2026 investor tracker — Mavefund (Dec 17, 2026)</a></li>
+          <li><a href="https://bigmoneyradar.net/en/column/big-money-2026-year-review/" target="_blank" rel="noopener">Big investors' 2026 in review — Big Money Radar (Dec 9, 2026)</a></li>
+          <li><a href="https://www.fool.com/investing/2026/12/07/billionaire-david-tepper-has-nearly-50-of-his-portfolio-in-4-ai-stocks-but-he-s-only-been-adding-to-2/" target="_blank" rel="noopener">David Tepper's AI stocks — The Motley Fool (Dec 7, 2026)</a></li>
+          <li><a href="https://www.fool.com/investing/2026/11/17/billionaire-stanley-druckenmiller-says-he-s-staying-away-from-stocks-here-s-what-he-bought-and-sold-last-quarter/" target="_blank" rel="noopener">Druckenmiller's Q3 moves — The Motley Fool (Nov 17, 2026)</a></li>
+          <li><a href="https://www.fool.com/investing/2026/12/16/cathie-wood-has-20-of-the-ark-innovation-etf-portfolio-in-2-elon-musk-ai-stocks/" target="_blank" rel="noopener">Cathie Wood's two Musk stocks — The Motley Fool (Dec 16, 2026)</a></li>
+          <li><a href="https://quantellect.ai/us/super-investors" target="_blank" rel="noopener">Superinvestor 13F tracker — Quantellect (Q3 2026)</a></li>
+          <li><a href="https://longbridge.com/events/3448366" target="_blank" rel="noopener">Renaissance Q3 2026 rotation — Longbridge (Nov 13, 2026)</a></li>
+          <li><a href="https://www.benchmarkai.app/research/reports/cohort-1" target="_blank" rel="noopener">AI portfolio cohort results — BenchmarkAI (Dec 10, 2026)</a></li>
+          <li><a href="https://www.scienceofmoney.org/when-chatbots-play-stock-picker-what-ai-actually-recommends-for-your-portfolio-559/" target="_blank" rel="noopener">NBER AI stock-picking study summary — Science of Money (Jun 5, 2026)</a></li>
+          <li><a href="https://www.businessinsider.com/goldman-sachs-ai-stocks-to-buy-nvda-mu-adi-2026-12" target="_blank" rel="noopener">Goldman's 6 AI stocks — Business Insider (Dec 4, 2026)</a></li>
+        </ul>
+      </div>
+      <div class="sources-group">
+        <h4 data-i18n="src.g3">Scalping, war, options, volatility &amp; risk</h4>
+        <ul class="sources-list">
+          <li><a href="https://tradingbeasts.com/best-stocks-for-scalping/" target="_blank" rel="noopener">Best stocks for scalping 2026 — TradingBeasts</a></li>
+          <li><a href="https://www.gate.com/learn/articles/7-best-high-liquidity-stocks-for-active-traders-august-2026" target="_blank" rel="noopener">High-liquidity stocks for active traders — Gate Learn (Aug 4, 2026)</a></li>
+          <li><a href="https://longbridge.com/en/news/302663348" target="_blank" rel="noopener">HSBC strategist's warning to retail investors — MarketWatch via Longbridge (Oct 22, 2026)</a></li>
+          <li><a href="https://www.morganstanley.com/insights/articles/iran-war-oil-shock-stock-market-impacts" target="_blank" rel="noopener">Iran war oil shock and markets — Morgan Stanley (Mar 18, 2026)</a></li>
+          <li><a href="https://www.investing.com/news/stock-market-news/from-oil-spikes-to-equity-swings-how-the-mideast-conflict-is-driving-markets-4535501" target="_blank" rel="noopener">How the Mideast conflict drives markets — Reuters (Mar 2, 2026)</a></li>
+          <li><a href="https://www.investing.com/analysis/iran-oil-shock-what-100-days-of-war--mean-for-investors-200681670" target="_blank" rel="noopener">100 days of war: what it means for investors — Investing.com (Jun 8, 2026)</a></li>
+          <li><a href="https://www.finra.org/investors/insights/zeroing-in-options-trading-strategy" target="_blank" rel="noopener">0DTE options risk — FINRA (Jun 4, 2026)</a></li>
+          <li><a href="https://historyofmarket.com/sp500/years/2026/" target="_blank" rel="noopener">S&amp;P 500 in 2026 — History of Market (Dec 17, 2026)</a></li>
+          <li><a href="https://www.theoptionpremium.com/p/2026-in-volatility-year-in-numbers" target="_blank" rel="noopener">2026 in volatility — The Option Premium (Dec 13, 2026)</a></li>
+          <li><a href="https://tradingat50.com/strategies/vix-regime-switching/" target="_blank" rel="noopener">VIX regime switching re-test — TradingAt50 (Oct 11, 2026)</a></li>
+          <li><a href="https://www.cnbc.com/2026/10/09/margin-debt-stock-market-risk.html" target="_blank" rel="noopener">What rising margin debt means — CNBC (Oct 9, 2026)</a></li>
+          <li><a href="https://www.janushenderson.com/social-retail/article/quick-gains-forgotten-growth/" target="_blank" rel="noopener">Quick gains, forgotten growth — Janus Henderson (Nov 23, 2026)</a></li>
+          <li><a href="https://www.finra.org/investors/insights/intraday-margin-requirements" target="_blank" rel="noopener">New intraday margin requirements — FINRA (Apr 20, 2026)</a></li>
+          <li><a href="https://topstocksytd.com/sectors/" target="_blank" rel="noopener">S&amp;P 500 sectors and top stocks YTD 2026 — TopStocksYTD (Dec 17, 2026)</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT / FORM D -->
   <section class="section" id="product">
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">왜 필요한가요?</div>
-          <h2>큰손들의 돈은 공개됩니다.<br>다만, 읽기 어려울 뿐이죠.</h2>
+          <div class="eyebrow" data-i18n="product.eyebrow">Why the Form D feed matters</div>
+          <h2 data-i18n="product.title">Big money's moves are public.<br>They are just hard to read.</h2>
         </div>
-        <p>
-          새 펀드나 비상장 기업이 자금을 모으기 시작하면 미국 SEC에 Form D라는 신고서를 냅니다.
-          문제는 매주 1,000건이 넘는 원시 XML 파일이라는 점입니다. 일반 투자자가 직접 열어 보고
-          해석하기는 거의 불가능하죠.
+        <p data-i18n="product.lead">
+          When a new fund or private company starts raising money, it files a Form D notice with the U.S. SEC. The problem is that
+          there are more than 1,000 raw XML filings a week — almost impossible for an ordinary investor to open, read and compare.
+          FormD Wire turns those filings into a clean, daily money-flow radar.
         </p>
       </div>
       <div class="problem">
         <div class="problem-item">
-          <div class="k">01 / 쏟아지는 양</div>
-          <h3>매주 1,200건 넘는 공시</h3>
-          <p>Form D와 정정 공시가 매주 쏟아집니다. “새 자금조달만 보기”, “산업별로 묶어 보기” 같은 화면은 없고, 그냥 검색 결과 목록일 뿐입니다.</p>
+          <div class="k" data-i18n="product.p1.k">01 / VOLUME</div>
+          <h3 data-i18n="product.p1.h">1,200+ filings a week</h3>
+          <p data-i18n="product.p1.p">Form D and amendments pour in every week. Raw EDGAR search gives you a flat list — no "new fundraising only" view and no grouping by industry or manager.</p>
         </div>
         <div class="problem-item">
-          <div class="k">02 / 노이즈</div>
-          <h3>정정 공시가 진짜 소식을 가립니다</h3>
-          <p>전체 공시의 4분의 1 이상이 앞서 낸 공시를 고친 정정 공시(D/A)입니다. 처음 등장한 운용사가 새 펀드를 시작했다거나, 3천억 원이 넘는 목표에 아직 한 푼도 안 팔렸다는 핵심 사실이 그 사이에 묻힙니다.</p>
+          <div class="k" data-i18n="product.p2.k">02 / NOISE</div>
+          <h3 data-i18n="product.p2.h">Amendments hide the real news</h3>
+          <p data-i18n="product.p2.p">More than a quarter of all filings are amendments (D/A). A first-time manager launching a fund, or a huge target with zero sold so far, gets buried between them.</p>
         </div>
         <div class="problem-item">
-          <div class="k">03 / 타이밍</div>
-          <h3>시장이 반응하기 전에</h3>
-          <p>큰 자금이 움직이기 시작한 직후가 가장 중요한 시점입니다. 분기마다 늦게 갱신되는 데이터베이스가 아니라, 매일 새로 올라오는 공시를 바로 읽어야 흐름을 놓치지 않습니다.</p>
+          <div class="k" data-i18n="product.p3.k">03 / TIMING</div>
+          <h3 data-i18n="product.p3.h">Before the market reacts</h3>
+          <p data-i18n="product.p3.p">The earliest moment of a big capital move is the most valuable. A quarterly database is too late; a daily read of the tape shows the direction while it is forming.</p>
         </div>
       </div>
     </div>
@@ -140,41 +1147,41 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">FormD Wire가 보여 주는 것</div>
-          <h2>단순한 목록이 아니라,<br>자금 흐름을 읽는 렌즈.</h2>
+          <div class="eyebrow" data-i18n="features.eyebrow">What FormD Wire shows you</div>
+          <h2 data-i18n="features.title">Not another directory —<br>a lens on capital flows.</h2>
         </div>
-        <p>모든 항목은 실제 SEC 공시에서 계산한 값입니다. 추정치나 긁어모은 연락처 목록은 없습니다.</p>
+        <p data-i18n="features.lead">Every row is computed from the actual SEC filing. No estimates, no scraped contact lists.</p>
       </div>
       <div class="features">
         <div class="feature">
           <div class="idx">01</div>
-          <h3>처음 등장한 운용사 표시</h3>
-          <p>발행사의 고유번호(CIK)로 과거 공시 이력을 대조합니다. 이전 Form D가 없으면 ‘첫 공시’로 표시 — 새 자금이 움직이기 시작하는 가장 이른 신호입니다.</p>
+          <h3 data-i18n="features.f1.h">First-time manager flag</h3>
+          <p data-i18n="features.f1.p">We check the issuer's CIK against its filing history. If there is no prior Form D, the row is marked — the earliest signal that new money is starting to move.</p>
         </div>
         <div class="feature">
           <div class="idx">02</div>
-          <h3>기회 점수 A / B / C</h3>
-          <p>목표 금액, 첫 공시 여부, 공개 모집 여부, 첫 판매 시점, 외부 모집인, 설립 연차로 계산한 0~100점 점수입니다. 계산 공식은 앱에 그대로 공개되어 있습니다.</p>
+          <h3 data-i18n="features.f2.h">Opportunity score A / B / C</h3>
+          <p data-i18n="features.f2.p">A transparent 0–100 score built from offering size, first-time status, 506(c) status, first-sale timing, external marketer and entity age. The formula is published in the app.</p>
         </div>
         <div class="feature">
           <div class="idx">03</div>
-          <h3>아직 남은 투자 여력</h3>
-          <p>목표 투자금(Offering), 이미 모인 금액(Sold), 남은 금액(Remaining)을 나란히 보여 줍니다. 지난주에 막 문을 연 펀드인지, 이미 80%가 찬 펀드인지 바로 구분할 수 있습니다.</p>
+          <h3 data-i18n="features.f3.h">Capital still to raise</h3>
+          <p data-i18n="features.f3.p">Offering, sold and remaining amounts side by side, so you can tell a fund that just opened from one that is already 80% closed.</p>
         </div>
         <div class="feature">
           <div class="idx">04</div>
-          <h3>506(c) 공개 모집 신호</h3>
-          <p>506(c) 제도를 이용하는 곳은 외부에 공개적으로 투자자를 찾고 있다는 뜻입니다. 데이터 전체에서 가장 분명한 ‘지금 돈을 구하고 있다’는 신호로 따로 표시합니다.</p>
+          <h3 data-i18n="features.f4.h">506(c) public-marketing signal</h3>
+          <p data-i18n="features.f4.p">Funds using 506(c) are openly looking for outside investors. It is flagged separately — the clearest "we are raising now" signal in the data set.</p>
         </div>
         <div class="feature">
           <div class="idx">05</div>
-          <h3>공시에 오른 사람들</h3>
-          <p>공시에 적힌 대표자·운용역과 직함을 그대로 보여 줍니다. 추측한 이메일이나 구매한 연락처 목록은 없습니다.</p>
+          <h3 data-i18n="features.f5.h">People on the filing</h3>
+          <p data-i18n="features.f5.p">Related persons and their roles exactly as reported — the executive officer, general partner and signer's title. No guessed emails, no bought lists.</p>
         </div>
         <div class="feature">
           <div class="idx">06</div>
-          <h3>매일 새로고침, 주간 요약</h3>
-          <p>매 평일 아침 자동으로 새 공시를 읽어 갱신합니다. Pro는 전체 목록과 관심 목록 알림을, 무료 요금제는 이번 주 주요 항목 요약을 받습니다.</p>
+          <h3 data-i18n="features.f6.h">Daily refresh, weekly digest</h3>
+          <p data-i18n="features.f6.p">The pipeline re-reads EDGAR every weekday morning. Pro gets the full feed and watchlist alerts; the free tier gets a Monday digest of the week's top ten.</p>
         </div>
       </div>
     </div>
@@ -185,41 +1192,41 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">용어 풀이</div>
-          <h2>어려운 용어,<br>3분이면 충분합니다.</h2>
+          <div class="eyebrow" data-i18n="gloss.eyebrow">Plain-English glossary</div>
+          <h2 data-i18n="gloss.title">Tricky terms,<br>explained in three minutes.</h2>
         </div>
-        <p>공시에 자주 나오는 말을 일반 투자자 눈높이로 풀었습니다. 앱에서도 같은 용어를 씁니다.</p>
+        <p data-i18n="gloss.lead">The words that appear most often in Form D filings, translated for everyday investors. The app uses the same terms.</p>
       </div>
       <div class="features">
         <div class="feature">
-          <div class="idx">01 / Form D</div>
-          <h3>Form D(폼 D)란?</h3>
-          <p>미국 비상장 기업이나 펀드가 사적인 투자자를 모집할 때 SEC에 내는 신고서입니다. 첫 판매일부터 15일 안에 제출하며, “자금을 모으기 시작했다”는 사실을 알려 주는 공시입니다. 수익률이나 펀드 청산을 뜻하는 문서는 아닙니다.</p>
+          <div class="idx">01 / FORM D</div>
+          <h3 data-i18n="gloss.g1.h">What is Form D?</h3>
+          <p data-i18n="gloss.g1.p">A notice a private company or fund files with the U.S. SEC when it sells securities in a private offering under Regulation D. It must be filed within 15 days of the first sale. It signals "we have started raising money" — it is not a performance record or a closing.</p>
         </div>
         <div class="feature">
-          <div class="idx">02 / 금액 3종</div>
-          <h3>목표 투자금 · 이미 모인 금액 · 남은 여력</h3>
-          <p>Offering(목표 투자금)은 모으려는 총액, Sold(이미 모인 금액)는 지금까지 팔린 금액, Remaining(남은 여력)은 그 차이입니다. 목표가 큰데 판매가 0이면 막 시작한 펀드, 80%가 찼으면 마감이 가까운 펀드입니다.</p>
+          <div class="idx">02 / THREE AMOUNTS</div>
+          <h3 data-i18n="gloss.g2.h">Offering · Sold · Remaining</h3>
+          <p data-i18n="gloss.g2.p">Offering is the total target, Sold is what has been sold so far, and Remaining is the difference. A big target with zero sold means a fund that just started; 80% sold means it is nearing its close.</p>
         </div>
         <div class="feature">
           <div class="idx">03 / 506(c)</div>
-          <h3>506(c) 공개 모집</h3>
-          <p>미국 증권법의 사적 모집 예외 조항 중 하나로, 투자자를 공개적으로 광고·모집할 수 있는 제도입니다. 506(c) 표시가 있으면 외부를 향해 적극적으로 자금을 구하고 있다는 뜻이라 ‘자금이 급하다’는 신호로 읽을 수 있습니다.</p>
+          <h3 data-i18n="gloss.g3.h">506(c) general solicitation</h3>
+          <p data-i18n="gloss.g3.p">A U.S. securities-law exemption that lets a fund advertise and solicit investors publicly. A 506(c) flag means the manager is actively looking for outside money — often read as a "raising now" signal.</p>
         </div>
         <div class="feature">
-          <div class="idx">04 / First-time filer</div>
-          <h3>처음 등장한 운용사</h3>
-          <p>예전에 Form D를 낸 적이 없는 운용사입니다. 새 자금이 막 움직이기 시작하는 가장 이른 신호로, 기회 점수에서도 높게 평가합니다. 경험 많은 운용사가 새 법인을 세운 경우도 포함되므로 과거 공시 건수를 함께 보여 줍니다.</p>
+          <div class="idx">04 / FIRST-TIME FILER</div>
+          <h3 data-i18n="gloss.g4.h">First-time manager</h3>
+          <p data-i18n="gloss.g4.p">An issuer with no earlier Form D or D/A in its filing history. It is the earliest signal of new capital moving. Because the test is per legal entity, an experienced manager using a new entity also counts — so the detail view shows the prior filing count.</p>
         </div>
         <div class="feature">
-          <div class="idx">05 / Amendments</div>
-          <h3>정정 공시(D/A)</h3>
-          <p>이미 낸 공시의 금액이나 내용을 고쳐 다시 내는 문서입니다. 전체 공시의 4분의 1 이상을 차지해서, 정정 공시를 걸러야 진짜 새 소식이 보입니다. 점수 계산에서는 감점으로 반영합니다.</p>
+          <div class="idx">05 / AMENDMENTS</div>
+          <h3 data-i18n="gloss.g5.h">Amendments (D/A)</h3>
+          <p data-i18n="gloss.g5.p">A filing that updates an earlier Form D. More than a quarter of all filings are amendments, so filtering them out is how you see genuinely new news. They subtract points in the score.</p>
         </div>
         <div class="feature">
-          <div class="idx">06 / Pooled vs Operating</div>
-          <h3>펀드 vs 일반 기업</h3>
-          <p>펀드(Pooled Fund)는 VC·사모펀드처럼 여러 투자자의 돈을 모아 운용하는 간접투자 상품이고, 일반 기업(Operating Company)은 스타트업·제조사처럼 사업 자체에 투자금을 넣는 회사입니다. 앱에서 ‘펀드/기업’으로 나누어 볼 수 있습니다.</p>
+          <div class="idx">06 / POOLED VS OPERATING</div>
+          <h3 data-i18n="gloss.g6.h">Pooled fund vs operating company</h3>
+          <p data-i18n="gloss.g6.p">A pooled fund (VC, private equity, hedge fund) pools many investors' money to invest in other assets. An operating company is a business raising money for itself. The app lets you switch between the two.</p>
         </div>
       </div>
     </div>
@@ -230,31 +1237,31 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">SEC 공시에서 실시간으로</div>
-          <h2>이번 주 자금조달 공시.</h2>
+          <div class="eyebrow" data-i18n="live.eyebrow">Live from SEC EDGAR</div>
+          <h2 data-i18n="live.title">This week's capital raises.</h2>
         </div>
-        <p id="tape-caption">앱과 같은 데이터에서 가져온 값입니다. 금액은 공시에 적힌 자기신고 값이며, ‘—’는 운용사가 금액을 비워 둔 경우입니다.</p>
+        <p id="tape-caption" data-i18n="live.caption">Pulled from the same feed the app runs on. Amounts are as filed and self-reported; "—" means the manager left the amount blank.</p>
       </div>
       <div class="table-shell">
         <table class="data-table">
           <thead>
-            <tr>
-              <th>발행사 (기업·펀드)</th>
-              <th>투자 분야</th>
-              <th>공시일</th>
-              <th class="right">목표 투자금</th>
-              <th class="right">이미 모인 금액</th>
-              <th>신호</th>
+            <tr data-i18n="live.thead">
+              <th>Issuer (company / fund)</th>
+              <th>Sector</th>
+              <th>Filed</th>
+              <th class="right">Offering</th>
+              <th class="right">Sold</th>
+              <th>Signal</th>
             </tr>
           </thead>
           <tbody id="tape-table">
-            <tr><td colspan="6" class="empty">최신 공시를 불러오는 중…</td></tr>
+            <tr><td colspan="6" class="empty" data-i18n="live.loading">Loading the latest filings…</td></tr>
           </tbody>
         </table>
       </div>
       <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;flex-wrap:wrap">
         <p class="hero-note" id="tape-count">—</p>
-        <a class="btn ghost small" href="app.html">전체 목록 살펴보기 →</a>
+        <a class="btn ghost small" href="app.html" data-i18n="live.cta">Explore the full feed →</a>
       </div>
     </div>
   </section>
@@ -264,23 +1271,23 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">어떻게 만드나요?</div>
-          <h2>세 단계, 손으로 고치는 값은 없습니다.</h2>
+          <div class="eyebrow" data-i18n="how.eyebrow">How it works</div>
+          <h2 data-i18n="how.title">Three steps, no values typed by hand.</h2>
         </div>
-        <p>매일 자동으로 도는 수집 파이프라인이 위 표와 앱의 모든 수치를 만듭니다. 같은 코드에서 나오며, 별도 API 키도 필요 없습니다.</p>
+        <p data-i18n="how.lead">A scheduled Python collector builds the table above and every number in the app. It is the same code, and it needs no API key.</p>
       </div>
       <div class="how">
         <div class="how-step">
-          <h3>수집</h3>
-          <p>평일마다 SEC EDGAR 전체 검색에서 최근 7일 동안 올라온 Form D와 D/A 공시를 끝 페이지까지 모두 가져옵니다.</p>
+          <h3 data-i18n="how.s1.h">Collect</h3>
+          <p data-i18n="how.s1.p">Every weekday the collector queries EDGAR's full-text index for Form D and D/A filings over a rolling seven-day window, following pagination to the last page.</p>
         </div>
         <div class="how-step">
-          <h3>해석</h3>
-          <p>각 문서를 내려받아 항목별로 읽고, 운용사별로 묶은 뒤, 발행사의 과거 공시 이력과 비교하고 기회 점수를 계산합니다.</p>
+          <h3 data-i18n="how.s2.h">Parse &amp; decode</h3>
+          <p data-i18n="how.s2.p">Each document is downloaded, parsed field by field, grouped by manager, checked against the issuer's filing history and scored for opportunity fit.</p>
         </div>
         <div class="how-step">
-          <h3>게시</h3>
-          <p>결과를 정적 JSON 파일로 저장해 사이트와 함께 배포합니다. 데이터베이스도, 켜 두어야 하는 서버도 없습니다.</p>
+          <h3 data-i18n="how.s3.h">Publish</h3>
+          <p data-i18n="how.s3.p">The feed is written to a static JSON file and deployed with the site. No database, no server to keep alive.</p>
         </div>
       </div>
     </div>
@@ -291,14 +1298,14 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">요금제</div>
-          <h2>도구처럼 합리적인 가격,<br>필요할 때만 구독.</h2>
+          <div class="eyebrow" data-i18n="pricing.eyebrow">Pricing</div>
+          <h2 data-i18n="pricing.title">Tool-like pricing,<br>subscribe only when you need it.</h2>
         </div>
         <div>
-          <p>월요일 요약은 무료입니다. 언제든 두 번 클릭으로 해지할 수 있고, 내려받은 파일은 그대로 남습니다.</p>
-          <div class="pricing-toggle" role="group" aria-label="결제 주기" style="margin-top:16px">
-            <button type="button" data-period="monthly" class="active">월간</button>
-            <button type="button" data-period="annual">연간 · 2개월 무료</button>
+          <p data-i18n="pricing.lead">The Monday digest is free. Cancel in two clicks; files you exported stay yours.</p>
+          <div class="pricing-toggle" role="group" aria-label="Billing period" style="margin-top:16px">
+            <button type="button" data-period="monthly" class="active" data-i18n="pricing.monthly">Monthly</button>
+            <button type="button" data-period="annual" data-i18n="pricing.annual">Annual · 2 months free</button>
           </div>
         </div>
       </div>
@@ -306,51 +1313,52 @@
       <div class="plans">
         <div class="plan">
           <h3>Free</h3>
-          <p class="tagline">일주일에 한 번, 흐름을 확인하는 분께.</p>
+          <p class="tagline" data-i18n="pricing.free.tag">For a once-a-week check-in.</p>
           <div class="price" data-price="free">$0</div>
-          <div class="price-note">카드 정보 필요 없음</div>
-          <ul>
-            <li>월요일 요약: 이번 주 눈에 띄는 자금조달 10건</li>
-            <li>주간 합계와 분야별 비중</li>
-            <li>7일 지연된 목록, 하루 12건까지</li>
-            <li>모든 항목에 SEC 원문 링크</li>
+          <div class="price-note" data-i18n="pricing.free.note">No card required</div>
+          <ul data-i18n="pricing.free.list">
+            <li>Monday digest: this week's top 10 capital raises</li>
+            <li>Weekly totals and sector mix</li>
+            <li>7-day delayed feed, 12 rows per day</li>
+            <li>A link to the SEC source for every row</li>
           </ul>
-          <a class="btn ghost" href="#signup" data-plan="free">무료로 시작</a>
+          <a class="btn ghost" href="#signup" data-plan="free" data-i18n="pricing.free.btn">Start free</a>
         </div>
 
         <div class="plan featured">
           <h3>Pro</h3>
-          <p class="tagline">매일 자금 흐름을 챙겨 보는 개인 투자자·리서처에게.</p>
-          <div class="price" data-price="pro"><span data-amount>$79</span><span data-suffix>/월</span></div>
-          <div class="price-note" data-note="pro">월 결제, 언제든 해지</div>
-          <ul>
-            <li>전체 목록 — 모든 신규 공시와 정정 공시</li>
-            <li>분야·지역·규모·506(c)·점수별 필터</li>
-            <li>관심 목록과 새 공시 이메일 알림</li>
-            <li>지금 보는 화면 그대로 CSV 내려받기</li>
-            <li>좌석 2개, 관심 목록 공유</li>
+          <p class="tagline" data-i18n="pricing.pro.tag">For everyday investors and researchers who track money flow daily.</p>
+          <div class="price" data-price="pro"><span data-amount>$79</span><span data-suffix>/mo</span></div>
+          <div class="price-note" data-note="pro">Billed monthly, cancel anytime</div>
+          <ul data-i18n="pricing.pro.list">
+            <li>Full feed — every new filing and amendment</li>
+            <li>Filters by sector, state, size, 506(c) and score</li>
+            <li>Watchlist with email alerts on new filings</li>
+            <li>Monthly Top-Momentum / Win-Rate Radar watchlist</li>
+            <li>CSV export of any view · two seats</li>
           </ul>
-          <button class="btn accent" data-checkout="pro">7일 무료 체험 시작</button>
+          <button class="btn accent" data-checkout="pro" data-i18n="pricing.pro.btn">Start 7-day trial</button>
         </div>
 
         <div class="plan">
           <h3>Studio</h3>
-          <p class="tagline">데이터를 직접 활용하는 팀과 개인에게.</p>
-          <div class="price" data-price="studio"><span data-amount>$249</span><span data-suffix>/월</span></div>
-          <div class="price-note" data-note="studio">월 결제, 언제든 해지</div>
-          <ul>
-            <li>Pro의 모든 기능</li>
-            <li>읽기 전용 JSON API + 새 공시 웹훅</li>
-            <li>좌석 5개, 저장 화면 무제한</li>
-            <li>과거 36개월 데이터 제공</li>
-            <li>내부 사용을 위한 상업적 데이터 라이선스</li>
+          <p class="tagline" data-i18n="pricing.studio.tag">For teams and power users who plug data into their own tools.</p>
+          <div class="price" data-price="studio"><span data-amount>$249</span><span data-suffix>/mo</span></div>
+          <div class="price-note" data-note="studio">Billed monthly, cancel anytime</div>
+          <ul data-i18n="pricing.studio.list">
+            <li>Everything in Pro</li>
+            <li>Read-only JSON API + webhook on new filings</li>
+            <li>Five seats, unlimited saved views</li>
+            <li>36 months of historical backfill</li>
+            <li>Commercial data licence for internal use</li>
           </ul>
-          <button class="btn ghost" data-checkout="studio">7일 무료 체험 시작</button>
+          <button class="btn ghost" data-checkout="studio" data-i18n="pricing.studio.btn">Start 7-day trial</button>
         </div>
       </div>
-      <p class="hero-note" style="margin-top:16px">
-        가격은 미국 달러(USD) 기준이며 부가세는 별도일 수 있습니다. 지금은 결제 연동 전 시연 버전이라 실제로 청구되지 않고,
-        버튼을 누르면 결제 없이 Pro 화면 미리보기를 열 수 있습니다. 결제 연동 설정은 <code>assets/config.js</code>에 있습니다.
+      <p class="hero-note" style="margin-top:16px" data-i18n="pricing.note">
+        Prices are in U.S. dollars (USD); VAT may apply. This is a demo build with no live payment links, so nothing is charged — clicking a
+        plan opens a preview of the Pro view. Global USD billing is ready for Paddle (recommended), Polar, Creem or Stripe Payment Links;
+        checkout URLs are configured in assets/config.js.
       </p>
     </div>
   </section>
@@ -360,27 +1368,27 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">이런 분께 맞아요</div>
-          <h2>주식과 경제 흐름을<br>조금 더 일찍 읽고 싶은 분.</h2>
+          <div class="eyebrow" data-i18n="who.eyebrow">Who it's for</div>
+          <h2 data-i18n="who.title">For anyone who wants to read<br>the market a little earlier.</h2>
         </div>
-        <p>투자 판단의 ‘한 조각’으로, 큰 자금이 어디로 움직이는지 확인하고 싶은 개인 투자자를 위한 도구입니다.</p>
+        <p data-i18n="who.lead">A tool for everyday investors who want one more piece of evidence about where big money is moving.</p>
       </div>
       <div class="who">
         <div class="who-item">
-          <h3>미국 주식 개인 투자자</h3>
-          <p>AI·반도체·바이오·인프라 같은 테마에 큰 자금이 실제로 몰리는지 확인해 보고 싶을 때 참고할 수 있습니다.</p>
+          <h3 data-i18n="who.w1.h">U.S. stock individual investors</h3>
+          <p data-i18n="who.w1.p">Check whether real institutional money is flowing into themes like AI, semiconductors, biotech or infrastructure.</p>
         </div>
         <div class="who-item">
-          <h3>테마·업종 흐름을 추적하는 분</h3>
-          <p>이번 주에 어느 산업의 자금조달이 늘었는지, 어떤 분야에 큰 펀드가 만들어졌는지 한눈에 비교합니다.</p>
+          <h3 data-i18n="who.w2.h">Theme and sector watchers</h3>
+          <p data-i18n="who.w2.p">Compare which industries raised more capital this week and where large new funds are being formed.</p>
         </div>
         <div class="who-item">
-          <h3>스타트업·비상장 시장이 궁금한 분</h3>
-          <p>뉴스로 알려지기 전에 새 펀드와 첫 공시 운용사가 어느 분야에서 움직이는지 살펴볼 수 있습니다.</p>
+          <h3 data-i18n="who.w3.h">Startup and private-market fans</h3>
+          <p data-i18n="who.w3.p">See new funds and first-time managers before the story reaches the news.</p>
         </div>
         <div class="who-item">
-          <h3>경제·재테크 공부를 시작한 분</h3>
-          <p>거시 경제 뉴스와 함께 ‘실제 자금은 어디로 가고 있나’를 쉬운 말로 확인하는 학습 도구로 활용할 수 있습니다.</p>
+          <h3 data-i18n="who.w4.h">Beginners in economics and investing</h3>
+          <p data-i18n="who.w4.p">Use the plain-English guides and live data as a learning tool alongside macro news.</p>
         </div>
       </div>
     </div>
@@ -391,47 +1399,51 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">자주 묻는 질문</div>
-          <h2>이 서비스는 무엇이고,<br>무엇이 아닌가요.</h2>
+          <div class="eyebrow" data-i18n="faq.eyebrow">FAQ</div>
+          <h2 data-i18n="faq.title">What this is —<br>and what it isn't.</h2>
         </div>
-        <p>짧고 솔직하게 답합니다. 궁금한 내용은 앱에서 원문 공시를 한 번에 확인할 수 있습니다.</p>
+        <p data-i18n="faq.lead">Short, honest answers. If something is unclear, the original filing is one click away in the app.</p>
       </div>
       <div class="faq">
-        <details open>
-          <summary>데이터는 어디에서 오나요?</summary>
-          <p>미국 증권거래위원회(SEC)의 공개 시스템 EDGAR에서 가져옵니다. 전체 검색 인덱스(<code>efts.sec.gov</code>), 각 공시의 원문 XML(<code>primary_doc.xml</code>), 발행사의 공시 이력(<code>data.sec.gov</code>)을 사용하며 모두 누구나 볼 수 있는 공개 자료입니다. 모든 항목에 원문 링크가 있습니다.</p>
+        <details open data-i18n="faq.q1">
+          <summary>Where does the data come from?</summary>
+          <p>From the U.S. SEC's public EDGAR system: the full-text search index (efts.sec.gov), each filing's original XML (primary_doc.xml) and issuer filing history (data.sec.gov). All public. Every row links to the source document.</p>
         </details>
-        <details>
-          <summary>Form D가 정확히 무엇인가요?</summary>
-          <p>비상장 기업이나 펀드가 미국 증권법 규정 D(Regulation D)에 따라 사적인 투자자를 모집할 때 SEC에 내는 신고서입니다. 첫 판매일부터 15일 안에 제출해야 합니다. ‘자금을 모으기 시작했다’는 사실의 공시일 뿐, 펀드의 수익률이나 청산을 뜻하는 문서는 아니며, 금액은 발행사가 직접 적은 자기신고 값입니다.</p>
+        <details data-i18n="faq.q2">
+          <summary>What exactly is a Form D?</summary>
+          <p>A notice a private company or fund files with the SEC when it sells securities in a private offering under Regulation D. It must be filed within 15 days of the first sale. It signals that fundraising has started; it is not a return record or a closing, and the amounts are self-reported by the issuer.</p>
         </details>
-        <details>
-          <summary>506(c)는 무슨 뜻인가요?</summary>
-          <p>미국 증권법의 사적 모집 예외 조항 중 하나로, 투자자를 공개적으로 광고·홍보하며 모집할 수 있는 제도입니다. 이 표시가 있으면 외부를 향해 적극적으로 투자자를 찾고 있다는 뜻이라 ‘지금 자금을 구하고 있다’는 신호로 읽을 수 있습니다.</p>
+        <details data-i18n="faq.q3">
+          <summary>What does 506(c) mean?</summary>
+          <p>One of the private-placement exemptions in U.S. securities law that allows public advertising and general solicitation to investors. A 506(c) flag means the fund is actively looking for outside investors — often read as a "raising now" signal.</p>
         </details>
-        <details>
-          <summary>‘처음 등장한 운용사’는 어떻게 판단하나요?</summary>
-          <p>발행사의 고유번호(CIK)에 이전 Form D나 D/A 공시 이력이 없으면 첫 공시로 봅니다. 법인 단위로 판단하기 때문에 경험 많은 운용사가 새 법인을 세운 경우에도 첫 공시로 잡힙니다. 그래서 상세 화면에 과거 공시 건수도 함께 표시합니다.</p>
+        <details data-i18n="faq.q4">
+          <summary>How is a "first-time manager" defined?</summary>
+          <p>An issuer whose CIK has no earlier Form D or D/A in its filing history. The test is per legal entity, so an experienced manager using a new entity also counts — which is why the detail view shows the prior filing count.</p>
         </details>
-        <details>
-          <summary>A / B / C 점수는 어떻게 계산하나요?</summary>
-          <p>항목을 더하는 공개 공식입니다. 목표 금액(최대 28점), 첫 공시 여부(25점), 506(c) 공개 모집(15점), 첫 판매 전(8점), 외부 모집인(6점), 설립 3년 미만(6점), 정정 공시(−10점)를 합산합니다. 65점 이상 A, 45점 이상 B, 나머지는 C입니다.</p>
+        <details data-i18n="faq.q5">
+          <summary>How is the A / B / C score calculated?</summary>
+          <p>An additive, published formula: offering size (up to 28 points), first-time status (25), 506(c) general solicitation (15), first sale still pending (8), external marketer (6), entity under three years old (6), amendments (−10). A is 65+, B is 45+, otherwise C.</p>
         </details>
-        <details>
-          <summary>목표 투자금·이미 모인 금액·남은 여력은 어떻게 읽나요?</summary>
-          <p>Offering은 발행사가 공시한 목표 투자금, Sold는 지금까지 판매된 금액, Remaining은 Offering에서 Sold를 뺀 남은 금액입니다. ‘목표는 큰데 판매가 0원’이면 이제 막 모집을 시작한 것이고, ‘목표의 80%가 채워졌다’면 펀드가 마감에 가까워지고 있다는 뜻입니다.</p>
+        <details data-i18n="faq.q6">
+          <summary>How do I read Offering, Sold and Remaining?</summary>
+          <p>Offering is the target the issuer filed, Sold is the amount sold so far and Remaining is Offering minus Sold. A big target with zero sold means fundraising has just begun; 80% sold means the fund is nearing its close.</p>
         </details>
-        <details>
-          <summary>펀드 자금조달과 일반 기업 자금조달은 뭐가 다른가요?</summary>
-          <p>여기서 펀드(Pooled Fund)는 VC·사모펀드처럼 여러 투자자의 돈을 모아 운용하는 간접투자 상품이고, 일반 기업(Operating Company)은 스타트업·제조사처럼 사업 자체에 투자금을 넣는 회사입니다. 앱에서 ‘펀드’와 ‘기업’으로 나누어 볼 수 있습니다.</p>
+        <details data-i18n="faq.q7">
+          <summary>What is the difference between a pooled fund and an operating company?</summary>
+          <p>A pooled fund (VC, private equity, hedge fund) pools investors' money into a portfolio. An operating company is a business raising money for itself, such as a startup or manufacturer. The app lets you switch between "Funds" and "Companies".</p>
         </details>
-        <details>
-          <summary>이메일이나 전화번호를 파나요?</summary>
-          <p>아니요. 공시에 적힌 발행사, 주소, 관련자, 직함만 보여 줍니다. 스크랩한 연락처 목록을 사고파는 일은 하지 않습니다.</p>
+        <details data-i18n="faq.q8">
+          <summary>Do you sell emails or phone numbers?</summary>
+          <p>No. We show only what the filing reports: issuer, address, related persons and titles. We do not buy or sell scraped contact lists.</p>
         </details>
-        <details>
-          <summary>투자 추천인가요?</summary>
-          <p>아니요. FormD Wire는 공개 공시를 쉽게 읽어 주는 도구입니다. 미국 증권거래위원회(SEC)와 무관하며, 어떤 펀드나 종목에도 매수·매도 추천을 하지 않습니다. 공시 금액은 자기신고 값이라 실제와 다를 수 있으므로, 투자 판단과 책임은 투자자 본인에게 있습니다.</p>
+        <details data-i18n="faq.q9">
+          <summary>Is this investment advice?</summary>
+          <p>No. FormD Wire is a tool that makes public filings easier to read. It is not affiliated with the SEC and makes no recommendation to buy or sell any fund or stock. Filing amounts are self-reported and can differ from reality; all investment decisions and their consequences are your own.</p>
+        </details>
+        <details data-i18n="faq.q10">
+          <summary>Does the momentum / win-rate radar guarantee returns?</summary>
+          <p>No. The Monthly Top-Momentum / Win-Rate Radar is a rules-based reference indicator using historical price data. Win rates and momentum describe the past, backtests are hypothetical, and no indicator can guarantee future profits. Treat it as one input among many.</p>
         </details>
       </div>
     </div>
@@ -440,10 +1452,10 @@
   <!-- CTA -->
   <section class="wrap">
     <div class="cta-band">
-      <h2>이번 주 큰손 자금이 어디를 향하는지, 뉴스가 되기 전에 확인하세요.</h2>
+      <h2 data-i18n="cta.title">See where the big money is heading this week — before the news does.</h2>
       <div style="display:flex;gap:12px;flex-wrap:wrap">
-        <a class="btn accent" href="app.html">전체 목록 보기 →</a>
-        <a class="btn ghost" href="#pricing">무료로 시작</a>
+        <a class="btn accent" href="app.html" data-i18n="cta.btn1">Open the full feed →</a>
+        <a class="btn ghost" href="#pricing" data-i18n="cta.btn2">Start free</a>
       </div>
     </div>
   </section>
@@ -454,38 +1466,42 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="index.html"><span class="brand-mark">F</span><span class="brand-name">FormD Wire</span></a>
-        <p style="margin-top:12px;max-width:34ch">미국 SEC에 매일 올라오는 Form D 공시를 쉽게 읽어, 큰손 자금이 어느 산업으로 움직이는지 보여 주는 경제·주식 자금 흐름 레이더.</p>
+        <p style="margin-top:12px;max-width:34ch" data-i18n="footer.tag">
+          SEC Form D money-flow radar and plain-English U.S. stock guides for everyday investors.
+        </p>
       </div>
       <div>
-        <h4>메뉴</h4>
+        <h4 data-i18n="footer.menu">Menu</h4>
         <ul>
-          <li><a href="app.html">자금 흐름 목록</a></li>
-          <li><a href="#pricing">요금제</a></li>
-          <li><a href="#tape">이번 주 자금 흐름</a></li>
-          <li><a href="#faq">자주 묻는 질문</a></li>
+          <li><a href="app.html" data-i18n="footer.feed">Capital-flow feed</a></li>
+          <li><a href="#guide" data-i18n="footer.guide">Investor guide</a></li>
+          <li><a href="#radar" data-i18n="footer.radar">Momentum radar</a></li>
+          <li><a href="#pricing" data-i18n="footer.pricing">Pricing</a></li>
+          <li><a href="#faq" data-i18n="footer.faq">FAQ</a></li>
         </ul>
       </div>
       <div>
-        <h4>데이터</h4>
+        <h4 data-i18n="footer.data">Data</h4>
         <ul>
-          <li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">EDGAR 전체 검색</a></li>
-          <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;type=D" target="_blank" rel="noopener">Form D 공시 목록</a></li>
-          <li><a href="data/meta.json">피드 메타데이터(JSON)</a></li>
+          <li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">EDGAR full-text search</a></li>
+          <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;type=D" target="_blank" rel="noopener">Form D filings</a></li>
+          <li><a href="data/meta.json" data-i18n="footer.meta">Feed metadata (JSON)</a></li>
         </ul>
       </div>
       <div>
-        <h4>안내</h4>
+        <h4 data-i18n="footer.legalH">Legal</h4>
         <ul>
-          <li><a href="#faq">이용 안내 및 고지</a></li>
-          <li><a href="#faq">개인정보</a></li>
+          <li><a href="#faq" data-i18n="footer.terms">Terms &amp; disclaimer</a></li>
+          <li><a href="#faq" data-i18n="footer.privacy">Privacy</a></li>
           <li><a href="mailto:hello@formdwire.com">hello@formdwire.com</a></li>
         </ul>
       </div>
     </div>
-    <p class="legal">
-      © <span id="year">2026</span> FormD Wire. 데이터는 미국 SEC EDGAR 공개 공시에서 가져온 것이며, 금액과 설명은
-      발행사가 직접 기재한 자기신고 값이라 불완전할 수 있습니다. FormD Wire는 미국 증권거래위원회(SEC)와 제휴·보증·대리
-      관계가 없으며, 이 사이트의 어떤 내용도 투자·법률·세무 자문이 아닙니다.
+    <p class="legal" data-i18n="footer.legal">
+      © 2026 FormD Wire. Data is derived from public SEC EDGAR filings; amounts and descriptions are self-reported by filers and may be
+      incomplete. Educational content, backtests and win-rate/momentum indicators are for reference only and do not guarantee returns.
+      FormD Wire is not affiliated with, endorsed by or acting on behalf of the U.S. Securities and Exchange Commission, and nothing
+      here is investment, legal or tax advice.
     </p>
   </div>
 </footer>
@@ -494,6 +1510,8 @@
 
 <script src="assets/config.js"></script>
 <script src="assets/util.js"></script>
+<script src="assets/i18n-ko.js"></script>
+<script src="assets/i18n.js"></script>
 <script src="assets/billing.js"></script>
 <script src="assets/landing.js"></script>
 </body>

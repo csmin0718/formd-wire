@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>이번 주 자금 흐름 — FormD Wire</title>
-<meta name="description" content="미국 SEC Form D 공시를 쉬운 한국어로 읽어, 이번 주 기관·VC 자금이 어느 산업과 기업으로 움직이는지 분야·지역·규모·점수별로 살펴보는 주식·경제 자금 흐름 목록.">
+<title data-i18n="app.meta.title">This week's capital flow — FormD Wire</title>
+<meta name="description" content="Read U.S. SEC Form D filings in plain English: see which industries and companies institutions and VCs are funding this week, by sector, state, size and score." data-i18n="app.meta.desc" data-i18n-attr="content">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f4f1e9">
 <meta property="og:site_name" content="FormD Wire">
-<meta property="og:title" content="이번 주 자금 흐름 — FormD Wire">
-<meta property="og:description" content="미국 SEC Form D 공시를 쉬운 한국어로 읽어, 기관·VC 자금이 어느 산업과 기업으로 움직이는지 분야·지역·규모·점수별로 살펴보세요.">
+<meta property="og:title" content="This week's capital flow — FormD Wire" data-i18n="app.meta.title" data-i18n-attr="content">
+<meta property="og:description" content="Read U.S. SEC Form D filings in plain English: which industries and companies institutions and VCs are funding, by sector, state, size and score." data-i18n="app.meta.desc" data-i18n-attr="content">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://csmin0718.github.io/formd-wire/app.html">
 <meta property="og:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="FormD Wire — 미국 SEC Form D 공시로 읽는 주식·경제 자금 흐름 레이더">
+<meta property="og:image:alt" content="FormD Wire — SEC Form D money-flow radar and plain-English investing guides" data-i18n="meta.ogAlt" data-i18n-attr="content">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="이번 주 자금 흐름 — FormD Wire">
-<meta name="twitter:description" content="미국 SEC Form D 공시를 쉬운 한국어로 읽어, 기관·VC 자금이 어느 산업과 기업으로 움직이는지 살펴보세요.">
+<meta name="twitter:title" content="This week's capital flow — FormD Wire" data-i18n="app.meta.title" data-i18n-attr="content">
+<meta name="twitter:description" content="Read U.S. SEC Form D filings in plain English: which industries and companies institutions and VCs are funding this week." data-i18n="app.meta.desc" data-i18n-attr="content">
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
@@ -33,64 +33,67 @@
       <span class="brand-mark">F</span>
       <span class="brand-name">FormD Wire</span>
     </a>
-    <span class="window-chip" id="window-chip">기간 불러오는 중…</span>
+    <span class="window-chip" id="window-chip" data-i18n="app.topbar.loading">Loading window…</span>
     <div class="topbar-actions">
-      <span class="window-chip hide-xs" id="plan-chip">무료 요금제</span>
-      <a class="btn ghost small hide-sm" href="index.html#pricing">요금제</a>
-      <button class="btn small accent" type="button" data-checkout="pro" id="upgrade-btn">Pro로 업그레이드</button>
-      <div class="avatar" title="내 계정">SC</div>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language between English and Korean">
+        <span data-lang-opt="en">EN</span><span class="sep">/</span><span data-lang-opt="ko">한국어</span>
+      </button>
+      <span class="window-chip hide-xs" id="plan-chip" data-i18n="app.topbar.free">Free tier</span>
+      <a class="btn ghost small hide-sm" href="index.html#pricing" data-i18n="app.topbar.pricing">Pricing</a>
+      <button class="btn small accent" type="button" data-checkout="pro" id="upgrade-btn" data-i18n="app.topbar.upgrade">Upgrade to Pro</button>
+      <div class="avatar" title="My account" data-i18n="app.topbar.account" data-i18n-attr="title">SC</div>
     </div>
   </div>
 </header>
 
 <div class="app-shell">
   <!-- FILTER RAIL -->
-  <aside class="rail" aria-label="필터">
+  <aside class="rail" aria-label="Filters">
     <div class="rail-card">
-      <div class="rail-title">검색</div>
-      <input class="search" id="q" type="search" placeholder="발행사, 운용역, 도시…" autocomplete="off">
-      <div class="seg" role="group" aria-label="구분" style="margin-top:10px">
-        <button type="button" data-seg="all" class="active">전체</button>
-        <button type="button" data-seg="pooled">펀드</button>
-        <button type="button" data-seg="operating">기업</button>
+      <div class="rail-title" data-i18n="app.rail.search">Search</div>
+      <input class="search" id="q" type="search" placeholder="Issuer, manager, city…" data-i18n="app.searchPh" data-i18n-attr="placeholder" autocomplete="off">
+      <div class="seg" role="group" aria-label="Segment" style="margin-top:10px">
+        <button type="button" data-seg="all" class="active" data-i18n="app.seg.all">All</button>
+        <button type="button" data-seg="pooled" data-i18n="app.seg.pooled">Funds</button>
+        <button type="button" data-seg="operating" data-i18n="app.seg.operating">Companies</button>
       </div>
-      <label class="check"><input type="checkbox" id="only-watch"> 내 관심 목록만 <span class="count" id="watch-count">0</span></label>
+      <label class="check"><input type="checkbox" id="only-watch"> <span data-i18n="app.onlyWatch">Only my watchlist</span> <span class="count" id="watch-count">0</span></label>
     </div>
 
     <div class="rail-card">
-      <div class="rail-title">투자 분야</div>
+      <div class="rail-title" data-i18n="app.rail.strategy">Sector / strategy</div>
       <div id="strategy-list"></div>
     </div>
 
     <div class="rail-card">
-      <div class="rail-title">지역과 규모</div>
+      <div class="rail-title" data-i18n="app.rail.location">Location &amp; size</div>
       <div class="field">
-        <label for="state">발행사 소재 주(미국)</label>
-        <select id="state"><option value="">모든 주</option></select>
+        <label for="state" data-i18n="app.state.label">Issuer state (U.S.)</label>
+        <select id="state"><option value="" data-i18n="app.state.all">All states</option></select>
       </div>
       <div class="field">
-        <label for="size">목표 투자금 규모</label>
+        <label for="size" data-i18n="app.size.label">Offering size</label>
         <select id="size">
-          <option value="">전체 규모</option>
-          <option value="0-1000000">$1M 미만</option>
-          <option value="1000000-5000000">$1M – $5M</option>
-          <option value="5000000-25000000">$5M – $25M</option>
-          <option value="25000000-100000000">$25M – $100M</option>
-          <option value="100000000-">$100M(1억 달러) 이상</option>
-          <option value="unstated">금액 미기재</option>
+          <option value="" data-i18n="app.size.all">Any size</option>
+          <option value="0-1000000" data-i18n="app.size.s1">Under $1M</option>
+          <option value="1000000-5000000" data-i18n="app.size.s2">$1M – $5M</option>
+          <option value="5000000-25000000" data-i18n="app.size.s3">$5M – $25M</option>
+          <option value="25000000-100000000" data-i18n="app.size.s4">$25M – $100M</option>
+          <option value="100000000-" data-i18n="app.size.s5">$100M+</option>
+          <option value="unstated" data-i18n="app.size.s6">Not stated</option>
         </select>
       </div>
     </div>
 
     <div class="rail-card">
-      <div class="rail-title">신호</div>
-      <label class="check"><input type="checkbox" data-flag="first"> 처음 등장한 운용사</label>
-      <label class="check"><input type="checkbox" data-flag="506c"> 506(c) 공개 모집</label>
-      <label class="check"><input type="checkbox" data-flag="marketer"> 외부 모집인 사용</label>
-      <label class="check"><input type="checkbox" data-flag="pending"> 첫 판매 전</label>
-      <label class="check"><input type="checkbox" data-flag="tierA"> A등급만</label>
-      <label class="check"><input type="checkbox" data-flag="fresh"> 아직 판매 0원</label>
-      <button class="btn ghost small rail-reset" type="button" id="reset">모든 필터 지우기</button>
+      <div class="rail-title" data-i18n="app.rail.signals">Signals</div>
+      <label class="check"><input type="checkbox" data-flag="first"> <span data-i18n="app.sig.first">First-time manager</span></label>
+      <label class="check"><input type="checkbox" data-flag="506c"> <span data-i18n="app.sig.506c">506(c) public marketing</span></label>
+      <label class="check"><input type="checkbox" data-flag="marketer"> <span data-i18n="app.sig.marketer">Uses external marketer</span></label>
+      <label class="check"><input type="checkbox" data-flag="pending"> <span data-i18n="app.sig.pending">Before first sale</span></label>
+      <label class="check"><input type="checkbox" data-flag="tierA"> <span data-i18n="app.sig.tierA">Tier A only</span></label>
+      <label class="check"><input type="checkbox" data-flag="fresh"> <span data-i18n="app.sig.fresh">Nothing sold yet</span></label>
+      <button class="btn ghost small rail-reset" type="button" id="reset" data-i18n="app.reset">Clear all filters</button>
     </div>
 
     <p class="rail-summary" id="rail-summary"></p>
@@ -100,17 +103,17 @@
   <main class="feed">
     <div id="preview-banner"></div>
 
-    <p class="hero-note" style="margin-bottom:12px">
-      미국 SEC에 새로 올라온 사적 자금조달 공시(Form D)를 쉬운 말로 정리한 화면입니다.
-      ‘목표 투자금’은 Offering, ‘이미 모인 금액’은 Sold, ‘남은 여력’은 Remaining을 뜻합니다. 투자 추천이 아닙니다.
+    <p class="hero-note" style="margin-bottom:12px" data-i18n="app.note">
+      A plain-English view of the private-fundraising notices (Form D) just filed with the U.S. SEC. Offering = target, Sold = amount
+      already sold, Remaining = what is left. Not investment advice.
     </p>
 
-    <section class="kpis" id="kpis" aria-label="현재 필터 요약"></section>
+    <section class="kpis" id="kpis" aria-label="Current filter summary"></section>
 
     <section class="charts">
       <div class="panel">
         <div class="panel-head">
-          <span class="panel-title">일별 공시 건수</span>
+          <span class="panel-title" data-i18n="app.chart.trend">Filings per day</span>
           <span class="right hero-note" id="trend-note">—</span>
         </div>
         <div class="chart-body">
@@ -119,35 +122,35 @@
         </div>
       </div>
       <div class="panel">
-        <div class="panel-head"><span class="panel-title">투자 분야 비중</span><span class="right hero-note">건수 기준</span></div>
+        <div class="panel-head"><span class="panel-title" data-i18n="app.chart.mix">Sector mix</span><span class="right hero-note" data-i18n="app.chart.mixNote">by count</span></div>
         <div class="chart-body" id="mix"></div>
       </div>
     </section>
 
     <section class="panel">
       <div class="toolbar">
-        <span class="count" id="result-count">불러오는 중…</span>
+        <span class="count" id="result-count" data-i18n="app.loadingCount">Loading…</span>
         <span class="count hide-sm" id="sort-note"></span>
         <span class="spacer"></span>
-        <button class="btn ghost small" type="button" id="export">CSV 내려받기</button>
-        <button class="btn small" type="button" id="saved-view">관심 목록</button>
+        <button class="btn ghost small" type="button" id="export" data-i18n="app.toolbar.export">Export CSV</button>
+        <button class="btn small" type="button" id="saved-view" data-i18n="app.toolbar.watch">Watchlist</button>
       </div>
       <div style="overflow-x:auto">
         <table class="feed-table" id="table">
           <thead>
             <tr>
-              <th style="width:26px" aria-label="관심 목록"></th>
-              <th data-sort="name">발행사</th>
-              <th data-sort="strategy" class="hide-sm">분야</th>
-              <th data-sort="filed" class="sorted">공시일</th>
-              <th data-sort="offering" class="right">목표 투자금</th>
-              <th data-sort="sold" class="right hide-sm">이미 모인 금액</th>
-              <th class="right hide-sm">남은 여력</th>
-              <th class="right hide-sm">투자자</th>
-              <th data-sort="score" class="right">점수</th>
+              <th style="width:26px" aria-label="Watchlist"></th>
+              <th data-sort="name" data-i18n="app.table.issuer">Issuer</th>
+              <th data-sort="strategy" class="hide-sm" data-i18n="app.table.strategy">Sector</th>
+              <th data-sort="filed" class="sorted" data-i18n="app.table.filed">Filed</th>
+              <th data-sort="offering" class="right" data-i18n="app.table.offering">Offering</th>
+              <th data-sort="sold" class="right hide-sm" data-i18n="app.table.sold">Sold</th>
+              <th class="right hide-sm" data-i18n="app.table.left">Remaining</th>
+              <th class="right hide-sm" data-i18n="app.table.investors">Investors</th>
+              <th data-sort="score" class="right" data-i18n="app.table.score">Score</th>
             </tr>
           </thead>
-          <tbody id="rows"><tr><td colspan="9" class="empty">Form D 목록을 불러오는 중…</td></tr></tbody>
+          <tbody id="rows"><tr><td colspan="9" class="empty" data-i18n="app.loading">Loading the Form D feed…</td></tr></tbody>
         </table>
       </div>
       <div id="gate"></div>
@@ -162,6 +165,8 @@
 
 <script src="assets/config.js"></script>
 <script src="assets/util.js"></script>
+<script src="assets/i18n-ko.js"></script>
+<script src="assets/i18n.js"></script>
 <script src="assets/billing.js"></script>
 <script src="assets/app.js"></script>
 </body>

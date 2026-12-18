@@ -1,5 +1,7 @@
-/* 화면 표시용 숫자·날짜·용어 변환 도우미 (랜딩과 피드가 함께 사용) */
+/* Formatting and label helpers shared by the landing page and the feed. Language-aware (English default, Korean optional). */
 (function () {
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
   const STRATEGY_KO = {
     "Venture capital": "벤처캐피털(VC)",
     "Private equity": "사모펀드(PE)",
@@ -112,6 +114,11 @@
     "industry group": "SEC 산업 분류 기준"
   };
 
+  function lang() {
+    return (window.FDWI18n && window.FDWI18n.getLang) ? window.FDWI18n.getLang() : "en";
+  }
+  function isKo() { return lang() === "ko"; }
+
   function money(value, opts) {
     opts = opts || {};
     if (value === null || value === undefined || Number.isNaN(value)) return "—";
@@ -132,14 +139,16 @@
 
   function shortDate(iso) {
     if (!iso) return "—";
-    const parts = iso.split("-").map(Number);
-    return (parts[1] || 1) + "월 " + (parts[2] || 1) + "일";
+    const [y, m, d] = iso.split("-").map(Number);
+    if (isKo()) return (m || 1) + "월 " + (d || 1) + "일";
+    return MONTHS[(m || 1) - 1] + " " + (d || 1);
   }
 
   function longDate(iso) {
     if (!iso) return "—";
-    const parts = iso.split("-").map(Number);
-    return (parts[0] || "") + "년 " + (parts[1] || 1) + "월 " + (parts[2] || 1) + "일";
+    const [y, m, d] = iso.split("-").map(Number);
+    if (isKo()) return (y || "") + "년 " + (m || 1) + "월 " + (d || 1) + "일";
+    return MONTHS[(m || 1) - 1] + " " + (d || 1) + ", " + (y || "");
   }
 
   function relDate(iso, today) {
@@ -147,9 +156,15 @@
     const then = Date.parse(iso + "T00:00:00Z");
     const now = today ? Date.parse(today + "T00:00:00Z") : Date.now();
     const days = Math.round((now - then) / 86400000);
-    if (days <= 0) return "오늘";
-    if (days === 1) return "1일 전";
-    if (days < 7) return days + "일 전";
+    if (isKo()) {
+      if (days <= 0) return "오늘";
+      if (days === 1) return "1일 전";
+      if (days < 7) return days + "일 전";
+      return shortDate(iso);
+    }
+    if (days <= 0) return "today";
+    if (days === 1) return "1d ago";
+    if (days < 7) return days + "d ago";
     return shortDate(iso);
   }
 
@@ -158,13 +173,14 @@
     const d = new Date(iso);
     if (Number.isNaN(d.getTime())) return String(iso);
     try {
-      return new Intl.DateTimeFormat("ko-KR", {
+      const formatted = new Intl.DateTimeFormat(isKo() ? "ko-KR" : "en-US", {
         timeZone: "Asia/Seoul",
-        year: "numeric", month: "long", day: "numeric",
+        year: "numeric", month: isKo() ? "long" : "short", day: "numeric",
         hour: "2-digit", minute: "2-digit", hour12: false
-      }).format(d) + " (한국시간)";
+      }).format(d);
+      return formatted + (isKo() ? " (한국시간)" : " (KST)");
     } catch (e) {
-      return d.toISOString().slice(0, 16).replace("T", " ");
+      return d.toISOString().slice(0, 16).replace("T", " ") + " UTC";
     }
   }
 
@@ -178,20 +194,33 @@
     return String(s || "").toLowerCase().replace(/\b([a-z])/g, (m) => m.toUpperCase());
   }
 
-  function mapLabel(map, value) {
+  function koLabel(map, value) {
     if (value === null || value === undefined || value === "") return "—";
     return Object.prototype.hasOwnProperty.call(map, value) ? map[value] : String(value);
   }
+  function keep(value) {
+    return (value === null || value === undefined || value === "") ? "—" : String(value);
+  }
 
-  function strategyLabel(s) { return mapLabel(STRATEGY_KO, s); }
-  function industryLabel(s) { return mapLabel(STRATEGY_KO, s); }
-  function exemptionLabel(s) { return mapLabel(EXEMPTION_KO, s); }
-  function entityTypeLabel(s) { return mapLabel(ENTITY_KO, s); }
-  function fundTypeLabel(s) { return s ? mapLabel(FUND_TYPE_KO, s) : "해당 없음(일반 기업)"; }
-  function roleLabel(s) { return mapLabel(ROLE_KO, s); }
-  function sourceLabel(s) { return mapLabel(STRATEGY_SOURCE_KO, s); }
+  function strategyLabel(s) {
+    if (s === null || s === undefined || s === "") return "—";
+    return isKo() ? koLabel(STRATEGY_KO, s) : String(s);
+  }
+  function industryLabel(s) {
+    if (s === null || s === undefined || s === "") return "—";
+    return isKo() ? koLabel(STRATEGY_KO, s) : String(s);
+  }
+  function exemptionLabel(s) { return isKo() ? koLabel(EXEMPTION_KO, s) : keep(s); }
+  function entityTypeLabel(s) { return isKo() ? koLabel(ENTITY_KO, s) : keep(s); }
+  function fundTypeLabel(s) {
+    if (!s) return (window.FDWI18n ? window.FDWI18n.t("app.fundTypeNone") : "None (operating company)");
+    return isKo() ? koLabel(FUND_TYPE_KO, s) : String(s);
+  }
+  function roleLabel(s) { return isKo() ? koLabel(ROLE_KO, s) : keep(s); }
+  function sourceLabel(s) { return isKo() ? koLabel(STRATEGY_SOURCE_KO, s) : keep(s); }
   function jurisdictionLabel(s) {
     if (!s) return "—";
+    if (!isKo()) return titleCase(s);
     const key = String(s).toUpperCase();
     return Object.prototype.hasOwnProperty.call(JURISDICTION_KO, key) ? JURISDICTION_KO[key] : titleCase(s);
   }
