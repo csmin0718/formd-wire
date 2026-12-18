@@ -31,6 +31,7 @@
       investors: "Top 10 professional investors · 2026 filing-based returns",
       rank: "#", investor: "Investor / firm", style: "Style", ytd: "2026 (13F basket)", holdings: "Top Q3 2026 holdings",
       whyWatch: "Why it worked / what to watch", invChart: "2026 filing-based return, Jan 1 – Dec 17 (S&P 500 +5.1%)",
+      whyLabel: "Why:", watchLabel: "Watch:",
       models: "Model portfolios by style — for high-return individual investors",
       weights: "Example weights", rules: "Rules", risk: "Main risk", inspired: "Style reference",
       krFlows: "Investor flows — Dec 18 (KRX provisional)", krSectors: "KOSPI sector moves — Dec 18",
@@ -63,6 +64,7 @@
       investors: "미국 최고 실적 전문 투자자 10인 · 2026 공시 기반 수익률",
       rank: "#", investor: "투자자 / 운용사", style: "스타일", ytd: "2026년(13F 바스켓)", holdings: "2026 Q3 주요 보유",
       whyWatch: "잘된 이유 / 지켜볼 점", invChart: "2026년 공시 기반 수익률(1/1~12/17, S&P 500 +5.1%)",
+      whyLabel: "이유:", watchLabel: "지켜볼 점:",
       models: "스타일별 모델 포트폴리오 — 고수익 개인 투자자용",
       weights: "예시 비중", rules: "규칙", risk: "주요 리스크", inspired: "스타일 참고",
       krFlows: "투자자별 수급 — 12월 18일(거래소 잠정)", krSectors: "코스피 업종 등락 — 12월 18일",
@@ -384,7 +386,7 @@
         '<span class="chg">' + esc(L(r.ytd)) + '</span><span class="ytd-note">' + esc(L(r.ytd_note)) + "</span>",
         '<span class="sig">' + esc(L(r.signal) || "—") + "</span>",
         '<span class="small mono">' + esc(L(r.holdings)) + "</span>",
-        '<span class="small"><strong>Why:</strong> ' + esc(L(r.why)) + " <strong>Watch:</strong> " + esc(L(r.watch)) + "</span>"
+        '<span class="small"><strong>' + esc(ui("whyLabel")) + "</strong> " + esc(L(r.why)) + " <strong>" + esc(ui("watchLabel")) + "</strong> " + esc(L(r.watch)) + "</span>"
       ];
     }));
     out += '<div class="note-box">' + esc(L(inv.note)) + "</div>";

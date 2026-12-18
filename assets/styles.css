@@ -608,3 +608,10 @@ svg.hb { width: 100%; height: auto; display: block; max-width: 760px; }
 .model-card { min-width: 0; }
 .model-card .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .model-card .data-table.compact { min-width: 0; }
+
+/* topbar: keep labels on one line in Korean */
+.brand { flex-shrink: 0; }
+.brand-name { white-space: nowrap; }
+.nav a { white-space: nowrap; }
+.topbar-actions { white-space: nowrap; }
+@media (max-width: 1320px) { .topbar-inner { gap: 16px; } .nav { gap: 14px; font-size: 13px; } }
