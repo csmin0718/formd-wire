@@ -207,7 +207,7 @@
     out += table([ui("ticker"), ">" + ui("price"), ">" + ui("change"), ui("direction"), ui("what")], d.after_hours.map(function (r) {
       return [
         '<strong>' + esc(r.ticker) + '</strong><span class="tick">' + esc(r.name) + "</span>",
-        esc(r.price),
+        esc(L(r.price)),
         chg(r.change, r.dir),
         '<span class="sig">' + esc(L(r.signal) || "—") + "</span>",
         '<span class="small">' + esc(L(r.note)) + "</span>"
