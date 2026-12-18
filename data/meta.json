@@ -1,62 +1,62 @@
 {
  "meta": {
   "product": "FormD Wire",
-  "generated_at": "2026-12-18T07:59:38+00:00",
-  "window_start": "2026-12-11",
-  "window_end": "2026-12-17",
+  "generated_at": "2026-12-18T22:51:28+00:00",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-18",
   "days": 7,
-  "records": 1547,
+  "records": 1669,
   "failures": 0,
   "source": "SEC EDGAR Form D filings (efts.sec.gov, data.sec.gov, sec.gov/Archives)",
   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D",
   "disclaimer": "Form D is a notice of a private offering, not a closing or a performance record. Amounts are self-reported. Not investment advice."
  },
  "stats": {
-  "filings_total": 1547,
-  "new_filings": 988,
-  "amendments": 559,
-  "pooled_new": 596,
-  "operating_new": 392,
-  "emerging_managers": 584,
-  "general_solicitation": 40,
-  "external_marketer": 30,
-  "stated_capital": 15893830598,
-  "pooled_capital": 10391584107,
-  "median_offering": 1430886,
+  "filings_total": 1669,
+  "new_filings": 1059,
+  "amendments": 610,
+  "pooled_new": 647,
+  "operating_new": 412,
+  "emerging_managers": 633,
+  "general_solicitation": 54,
+  "external_marketer": 31,
+  "stated_capital": 18773806977,
+  "pooled_capital": 13427457215,
+  "median_offering": 1130000,
   "by_strategy": [
    {
     "label": "Venture capital",
-    "count": 202,
-    "capital": 5344073458
+    "count": 215,
+    "capital": 7986745926
    },
    {
     "label": "Other pooled",
-    "count": 96,
-    "capital": 1923434594
+    "count": 98,
+    "capital": 2205150255
    },
    {
     "label": "Real estate",
-    "count": 16,
+    "count": 17,
     "capital": 1503735000
    },
    {
     "label": "Private equity",
-    "count": 164,
-    "capital": 1333905455
+    "count": 197,
+    "capital": 1448208984
    },
    {
     "label": "Private credit",
-    "count": 31,
-    "capital": 175218550
+    "count": 35,
+    "capital": 172400000
    },
    {
     "label": "Hedge fund",
-    "count": 35,
+    "count": 34,
     "capital": 100000000
    },
    {
     "label": "Secondaries",
-    "count": 4,
+    "count": 7,
     "capital": 10000000
    },
    {
@@ -66,7 +66,7 @@
    },
    {
     "label": "Co-investment",
-    "count": 36,
+    "count": 32,
     "capital": 0
    },
    {
@@ -82,86 +82,91 @@
   ],
   "by_industry": [
    {
-    "label": "Other Real Estate",
-    "count": 40,
-    "capital": 1236044681
+    "label": "Other",
+    "count": 67,
+    "capital": 1280334392
    },
    {
-    "label": "Other",
-    "count": 68,
-    "capital": 1217215711
+    "label": "Other Real Estate",
+    "count": 41,
+    "capital": 1211900950
    },
    {
     "label": "Other Technology",
-    "count": 81,
-    "capital": 1034711348
-   },
-   {
-    "label": "Commercial",
-    "count": 25,
-    "capital": 603615741
+    "count": 84,
+    "capital": 763701163
    },
    {
     "label": "Other Health Care",
-    "count": 18,
-    "capital": 429931465
+    "count": 26,
+    "capital": 510130205
+   },
+   {
+    "label": "Commercial",
+    "count": 27,
+    "capital": 508793387
    },
    {
     "label": "Investing",
     "count": 9,
-    "capital": 333600023
+    "capital": 336100023
    },
    {
     "label": "Biotechnology",
-    "count": 8,
-    "capital": 212798392
+    "count": 11,
+    "capital": 244345936
    },
    {
-    "label": "Residential",
-    "count": 17,
-    "capital": 84821617
+    "label": "Pharmaceuticals",
+    "count": 4,
+    "capital": 121770560
    }
   ],
   "by_state": [
    {
     "label": "CA",
-    "count": 188,
-    "capital": 5699099533
+    "count": 194,
+    "capital": 5782700331
+   },
+   {
+    "label": "VA",
+    "count": 15,
+    "capital": 2159473165
    },
    {
     "label": "IL",
-    "count": 23,
-    "capital": 1785479132
-   },
-   {
-    "label": "NV",
-    "count": 11,
-    "capital": 1415221948
-   },
-   {
-    "label": "NY",
-    "count": 158,
-    "capital": 1203588233
+    "count": 39,
+    "capital": 1638419206
    },
    {
     "label": "FL",
-    "count": 46,
-    "capital": 1030526461
+    "count": 62,
+    "capital": 1231857209
+   },
+   {
+    "label": "NY",
+    "count": 149,
+    "capital": 1224326434
+   },
+   {
+    "label": "NV",
+    "count": 9,
+    "capital": 1154431028
+   },
+   {
+    "label": "L3",
+    "count": 4,
+    "capital": 740000000
    },
    {
     "label": "NC",
-    "count": 11,
+    "count": 13,
     "capital": 688506742
    },
    {
     "label": "CO",
-    "count": 22,
-    "capital": 393839242
-   },
-   {
-    "label": "TX",
-    "count": 77,
-    "capital": 390457061
+    "count": 23,
+    "capital": 394983901
    },
    {
     "label": "2M",
@@ -170,50 +175,45 @@
    },
    {
     "label": "WA",
-    "count": 54,
-    "capital": 370987606
+    "count": 55,
+    "capital": 372034117
    },
    {
-    "label": "DE",
-    "count": 81,
-    "capital": 293804706
-   },
-   {
-    "label": "OR",
-    "count": 4,
-    "capital": 212000161
+    "label": "TX",
+    "count": 74,
+    "capital": 361635336
    }
   ],
   "by_exemption": [
    {
     "label": "3(c) fund",
-    "count": 576
+    "count": 621
    },
    {
     "label": "Rule 506(b)",
-    "count": 556
+    "count": 593
    },
    {
     "label": "3(c)(1) fund",
-    "count": 342
+    "count": 362
    },
    {
     "label": "3(c)(7) fund",
-    "count": 316
+    "count": 344
    },
    {
     "label": "Rule 506(c) general solicitation",
-    "count": 40
+    "count": 54
    },
    {
     "label": "3C.5",
-    "count": 3
+    "count": 4
    }
   ],
   "size_mix": [
    {
     "label": "Under $1M",
-    "count": 101
+    "count": 117
    },
    {
     "label": "$1M-$5M",
@@ -225,21 +225,21 @@
    },
    {
     "label": "$25M-$100M",
-    "count": 19
+    "count": 21
    },
    {
     "label": "$100M+",
-    "count": 18
+    "count": 25
    },
    {
     "label": "Not stated",
-    "count": 372
+    "count": 398
    }
   ],
   "tiers": {
-   "A": 49,
-   "B": 182,
-   "C": 757
+   "A": 53,
+   "B": 194,
+   "C": 812
   }
  },
  "trend": [
@@ -302,6 +302,10 @@
   {
    "date": "2026-12-17",
    "filings": 473
+  },
+  {
+   "date": "2026-12-18",
+   "filings": 523
   }
  ],
  "preview": [
@@ -444,56 +448,6 @@
    "sibling_filings": 0
   },
   {
-   "accession": "0001683168-26-009460",
-   "cik": "0002169960",
-   "entity_name": "Demora Foundation",
-   "entity_type": "Corporation",
-   "year_of_inc": "2026",
-   "city": "Trenton",
-   "state": "NJ",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Other Technology",
-   "fund_type": null,
-   "is_pooled": false,
-   "offering": 100000000,
-   "sold": 0,
-   "remaining": 100000000,
-   "investors": 0,
-   "min_investment": 500000,
-   "exemptions": [
-    "506C"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": false,
-   "strategy": "Other Technology",
-   "strategy_source": "industry group",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "demora foundation",
-   "principal": "John Park",
-   "persons": [
-    {
-     "name": "John Park",
-     "roles": [
-      "Executive Officer"
-     ]
-    }
-   ],
-   "signer_title": "CEO",
-   "score": 82,
-   "tier": "A",
-   "headline": "Other Technology offering, targeting $100M, first Form D on record, first sale not yet made, 506(c) general solicitation",
-   "filed": "2026-12-11",
-   "form": "D",
-   "location": "Trenton, NJ",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169960/000168316826009460/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169960/000168316826009460/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
    "accession": "0002170761-26-000001",
    "cik": "0002170761",
    "entity_name": "Reap Fund II, LP",
@@ -540,6 +494,71 @@
    "location": "Dallas, TX",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/2170761/000217076126000001/primary_doc.xml",
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2170761/000217076126000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002171240-26-000001",
+   "cik": "0002171240",
+   "entity_name": "CANAM SOUTHEAST EB-5 LENDER, LP I",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "New York",
+   "state": "NY",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Other Investment Fund",
+   "is_pooled": true,
+   "offering": 82720000,
+   "sold": 0,
+   "remaining": 82720000,
+   "investors": 0,
+   "min_investment": 880000,
+   "exemptions": [
+    "506C",
+    "3C",
+    "3C.1"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": true,
+   "strategy": "Other pooled",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "canam southeast eb lender",
+   "principal": "N/A CanAm SE GP I, LLC",
+   "persons": [
+    {
+     "name": "N/A CanAm SE GP I, LLC",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Tom Rosenfeld",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "N/A CanAm Southeast Regional Center, LLC",
+     "roles": [
+      "Promoter"
+     ]
+    }
+   ],
+   "signer_title": "Manager of General Partner of Issuer",
+   "score": 82,
+   "tier": "A",
+   "headline": "Other pooled fund, targeting $82.7M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-12-18",
+   "form": "D",
+   "location": "New York, NY",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2171240/000217124026000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171240/000217124026000001/",
    "non_accredited": false,
    "sibling_filings": 0
   },
@@ -714,318 +733,318 @@
    "sibling_filings": 0
   },
   {
-   "accession": "0002169714-26-000001",
-   "cik": "0002169714",
-   "entity_name": "EB5AN Spring Haven Fund 55, LP",
-   "entity_type": "Limited Partnership",
+   "accession": "0002168894-26-000003",
+   "cik": "0002168894",
+   "entity_name": "Binapa Ltd",
+   "entity_type": "Limited Liability Company",
    "year_of_inc": "2026",
-   "city": "San Juan",
-   "state": "PR",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Other Investment Fund",
-   "is_pooled": true,
-   "offering": 80000000,
+   "city": "Denver",
+   "state": "CO",
+   "jurisdiction": "COLORADO",
+   "industry_group": "Investing",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 100000000,
    "sold": 0,
-   "remaining": 80000000,
+   "remaining": 100000000,
    "investors": 0,
-   "min_investment": 800000,
+   "min_investment": 100,
    "exemptions": [
-    "506C",
-    "3C",
-    "3C.1"
+    "506C"
    ],
    "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": false,
-   "strategy": "Other pooled",
-   "strategy_source": "filing type",
+   "first_sale_pending": false,
+   "has_external_marketer": true,
+   "strategy": "Investing",
+   "strategy_source": "industry group",
    "first_time": true,
    "prior_form_d_count": 0,
    "last_prior_filing": null,
-   "manager_key": "eb5an spring haven",
-   "principal": "Michael Schoenfeld",
+   "manager_key": "binapa",
+   "principal": "DANIEL MARTINEZ",
    "persons": [
     {
-     "name": "Michael Schoenfeld",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "Samuel Silverman",
+     "name": "DANIEL MARTINEZ",
      "roles": [
       "Director"
      ]
     }
    ],
-   "signer_title": "Managing Member of Manager of General Partner",
-   "score": 76,
+   "signer_title": "Director",
+   "score": 80,
    "tier": "A",
-   "headline": "Other pooled fund, targeting $80.0M, first Form D on record, first sale not yet made, 506(c) general solicitation",
-   "filed": "2026-12-14",
+   "headline": "Investing offering, targeting $100M, first Form D on record, 506(c) general solicitation",
+   "filed": "2026-12-18",
    "form": "D",
-   "location": "San Juan, PR",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169714/000216971426000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169714/000216971426000001/",
+   "location": "Denver, CO",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168894/000216889426000003/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168894/000216889426000003/",
    "non_accredited": false,
-   "sibling_filings": 1
+   "sibling_filings": 0
   }
  ],
  "latest": [
   {
-   "accession": "0002094814-26-000001",
-   "cik": "0002094814",
-   "entity_name": "Pearlmark Realty Senior Mortgage Partners I-B, L.L.C.",
-   "entity_type": "Limited Liability Company",
-   "year_of_inc": "2025",
-   "city": "Chicago",
-   "state": "IL",
+   "accession": "0001012975-26-001203",
+   "cik": "0002169762",
+   "entity_name": "Columbia Capital Equity Partners IX-B, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Alexandria",
+   "state": "VA",
    "jurisdiction": "DELAWARE",
    "industry_group": "Pooled Investment Fund",
-   "fund_type": "Private Equity Fund",
+   "fund_type": "Venture Capital Fund",
    "is_pooled": true,
-   "offering": 1500000000,
-   "sold": 450250000,
-   "remaining": 1049750000,
-   "investors": 1,
+   "offering": 700000000,
+   "sold": 0,
+   "remaining": 700000000,
+   "investors": 0,
    "min_investment": 0,
    "exemptions": [
-    "506C",
+    "506B",
     "3C",
-    "3C.5",
     "3C.7"
    ],
-   "is_amendment": true,
-   "first_sale_pending": false,
+   "is_amendment": false,
+   "first_sale_pending": true,
    "has_external_marketer": false,
-   "strategy": "Real estate",
-   "strategy_source": "name",
-   "first_time": false,
-   "prior_form_d_count": 1,
-   "last_prior_filing": "2025-12-17",
-   "manager_key": "pearlmark realty senior mortgage l l",
-   "principal": "DOUGLAS LYONS",
+   "strategy": "Venture capital",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "columbia equity",
+   "principal": "N/A Columbia Capital Equity Partners IX, L.P.",
    "persons": [
     {
-     "name": "DOUGLAS LYONS",
+     "name": "N/A Columbia Capital Equity Partners IX, L.P.",
      "roles": [
-      "Executive Officer",
-      "Promoter"
+      "Executive Officer"
      ]
     },
     {
-     "name": "STEPHEN QUAZZO",
+     "name": "N/A Columbia Capital IX, LLC",
      "roles": [
-      "Executive Officer",
-      "Promoter"
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "James Fleming",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "John Siegel",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Jason Booma",
+     "roles": [
+      "Executive Officer"
      ]
     }
    ],
-   "signer_title": "MANAGING PRINCIPAL OF THE MANAGER OF THE ISSUER",
-   "score": 43,
-   "tier": "C",
-   "headline": "Real estate fund, targeting $1.50B, $450M already sold, 506(c) general solicitation",
-   "filed": "2026-12-17",
-   "form": "D/A",
-   "location": "Chicago, IL",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2094814/000209481426000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2094814/000209481426000001/",
+   "signer_title": "Chief Operating Officer of the Investment Manager",
+   "score": 67,
+   "tier": "A",
+   "headline": "Venture capital fund, targeting $700M, first Form D on record, first sale not yet made",
+   "filed": "2026-12-18",
+   "form": "D",
+   "location": "Alexandria, VA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/",
    "non_accredited": false,
    "sibling_filings": 1
   },
   {
-   "accession": "0002096366-26-000001",
-   "cik": "0002096366",
-   "entity_name": "Pearlmark Realty Senior Mortgage Partners I-C, L.L.C.",
-   "entity_type": "Limited Liability Company",
-   "year_of_inc": "2025",
-   "city": "Chicago",
-   "state": "IL",
+   "accession": "0001012975-26-001202",
+   "cik": "0002169660",
+   "entity_name": "Columbia Capital Equity Partners IX-A, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Alexandria",
+   "state": "VA",
    "jurisdiction": "DELAWARE",
    "industry_group": "Pooled Investment Fund",
-   "fund_type": "Private Equity Fund",
+   "fund_type": "Venture Capital Fund",
    "is_pooled": true,
-   "offering": 1500000000,
-   "sold": 450250000,
-   "remaining": 1049750000,
+   "offering": 700000000,
+   "sold": 0,
+   "remaining": 700000000,
    "investors": 0,
+   "min_investment": 0,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Venture capital",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "columbia equity",
+   "principal": "N/A Columbia Capital Equity Partners IX, L.P.",
+   "persons": [
+    {
+     "name": "N/A Columbia Capital Equity Partners IX, L.P.",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "N/A Columbia Capital IX, LLC",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "James Fleming",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "John Siegel",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Jason Booma",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Chief Operating Officer of the Investment Manager",
+   "score": 67,
+   "tier": "A",
+   "headline": "Venture capital fund, targeting $700M, first Form D on record, first sale not yet made",
+   "filed": "2026-12-18",
+   "form": "D",
+   "location": "Alexandria, VA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169660/000101297526001202/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169660/000101297526001202/",
+   "non_accredited": false,
+   "sibling_filings": 1
+  },
+  {
+   "accession": "0002168326-26-000001",
+   "cik": "0002168326",
+   "entity_name": "Cyberstarts Partners Fund I, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Mikhmoret",
+   "state": "L3",
+   "jurisdiction": "CAYMAN ISLANDS",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Venture Capital Fund",
+   "is_pooled": true,
+   "offering": 610000000,
+   "sold": 354000000,
+   "remaining": 256000000,
+   "investors": 7,
    "min_investment": 0,
    "exemptions": [
     "506C",
     "3C",
-    "3C.5",
     "3C.7"
    ],
    "is_amendment": false,
    "first_sale_pending": false,
    "has_external_marketer": false,
-   "strategy": "Real estate",
-   "strategy_source": "name",
+   "strategy": "Venture capital",
+   "strategy_source": "filing type",
    "first_time": true,
    "prior_form_d_count": 0,
    "last_prior_filing": null,
-   "manager_key": "pearlmark realty senior mortgage l l",
-   "principal": "DOUGLAS LYONS",
+   "manager_key": "cyberstarts",
+   "principal": "Gili Raanan",
    "persons": [
     {
-     "name": "DOUGLAS LYONS",
-     "roles": [
-      "Executive Officer",
-      "Promoter"
-     ]
-    },
-    {
-     "name": "STEPHEN QUAZZO",
-     "roles": [
-      "Executive Officer",
-      "Promoter"
-     ]
-    }
-   ],
-   "signer_title": "MANAGING PRINCIPAL OF THE MANAGER OF THE ISSUER",
-   "score": 74,
-   "tier": "A",
-   "headline": "Real estate fund, targeting $1.50B, first Form D on record, $450M already sold, 506(c) general solicitation",
-   "filed": "2026-12-17",
-   "form": "D",
-   "location": "Chicago, IL",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2096366/000209636626000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2096366/000209636626000001/",
-   "non_accredited": false,
-   "sibling_filings": 1
-  },
-  {
-   "accession": "0002094783-26-000001",
-   "cik": "0002094783",
-   "entity_name": "Pearlmark Realty Senior Mortgage Partners I, L.P.",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2025",
-   "city": "Chicago",
-   "state": "IL",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Private Equity Fund",
-   "is_pooled": true,
-   "offering": 1500000000,
-   "sold": 450250000,
-   "remaining": 1049750000,
-   "investors": 2,
-   "min_investment": 0,
-   "exemptions": [
-    "506C",
-    "3C",
-    "3C.5",
-    "3C.7"
-   ],
-   "is_amendment": true,
-   "first_sale_pending": false,
-   "has_external_marketer": false,
-   "strategy": "Real estate",
-   "strategy_source": "name",
-   "first_time": false,
-   "prior_form_d_count": 1,
-   "last_prior_filing": "2025-12-17",
-   "manager_key": "pearlmark realty senior mortgage",
-   "principal": "DOUGLAS LYONS",
-   "persons": [
-    {
-     "name": "DOUGLAS LYONS",
-     "roles": [
-      "Executive Officer",
-      "Promoter"
-     ]
-    },
-    {
-     "name": "STEPHEN QUAZZO",
-     "roles": [
-      "Executive Officer",
-      "Promoter"
-     ]
-    }
-   ],
-   "signer_title": "MANAGING PRINCIPAL OF THE GP OF THE ISSUER",
-   "score": 43,
-   "tier": "C",
-   "headline": "Real estate fund, targeting $1.50B, $450M already sold, 506(c) general solicitation",
-   "filed": "2026-12-17",
-   "form": "D/A",
-   "location": "Chicago, IL",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2094783/000209478326000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2094783/000209478326000001/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
-   "accession": "0002048417-26-000001",
-   "cik": "0002048417",
-   "entity_name": "Asana Partners Fund IV, LP",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2024",
-   "city": "Charlotte",
-   "state": "NC",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Private Equity Fund",
-   "is_pooled": true,
-   "offering": 1500000000,
-   "sold": 1093939394,
-   "remaining": 406060606,
-   "investors": 18,
-   "min_investment": 10000000,
-   "exemptions": [
-    "506B",
-    "3C",
-    "3C.1",
-    "3C.7"
-   ],
-   "is_amendment": true,
-   "first_sale_pending": false,
-   "has_external_marketer": false,
-   "strategy": "Private equity",
-   "strategy_source": "filing type",
-   "first_time": false,
-   "prior_form_d_count": 2,
-   "last_prior_filing": "2025-12-17",
-   "manager_key": "asana",
-   "principal": "N/A Asana Partners Fund IV GP, LLC",
-   "persons": [
-    {
-     "name": "N/A Asana Partners Fund IV GP, LLC",
+     "name": "Gili Raanan",
      "roles": [
       "Director"
      ]
-    },
+    }
+   ],
+   "signer_title": "Director of the General Partner of the General Partner",
+   "score": 74,
+   "tier": "A",
+   "headline": "Venture capital fund, targeting $610M, first Form D on record, $354M already sold, 506(c) general solicitation",
+   "filed": "2026-12-18",
+   "form": "D",
+   "location": "Mikhmoret",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168326/000216832626000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168326/000216832626000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0001306471-26-000002",
+   "cik": "0001306471",
+   "entity_name": "JCSD PARTNERS LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": null,
+   "city": "Walnut Creek",
+   "state": "CA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Hedge Fund",
+   "is_pooled": true,
+   "offering": 500000000,
+   "sold": 81405720,
+   "remaining": 418594280,
+   "investors": 130,
+   "min_investment": 0,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.1"
+   ],
+   "is_amendment": true,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Hedge fund",
+   "strategy_source": "filing type",
+   "first_time": false,
+   "prior_form_d_count": 20,
+   "last_prior_filing": "2026-01-09",
+   "manager_key": "jcsd",
+   "principal": "N/A JCSD Capital, LLC",
+   "persons": [
     {
-     "name": "Jason Tompkins",
+     "name": "N/A JCSD Capital, LLC",
      "roles": [
       "Executive Officer"
      ]
     },
     {
-     "name": "Terry Brown",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Samuel Judd",
+     "name": "Steven Didion",
      "roles": [
       "Executive Officer"
      ]
     }
    ],
-   "signer_title": "Managing Partner of Member of General Partner of Issuer",
-   "score": 28,
+   "signer_title": "Managing Member of JCSD Capital, LLC",
+   "score": 22,
    "tier": "C",
-   "headline": "Private equity fund, targeting $1.50B, $1.09B already sold",
-   "filed": "2026-12-17",
+   "headline": "Hedge fund fund, targeting $500M, $81.4M already sold",
+   "filed": "2026-12-18",
    "form": "D/A",
-   "location": "Charlotte, NC",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2048417/000204841726000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2048417/000204841726000001/",
-   "non_accredited": false,
-   "sibling_filings": 0
+   "location": "Walnut Creek, CA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1306471/000130647126000002/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1306471/000130647126000002/",
+   "non_accredited": true,
+   "sibling_filings": 1
   }
  ]
 }
