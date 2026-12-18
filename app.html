@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="app.meta.title">This week's capital flow — FormD Wire</title>
-<meta name="description" content="Read U.S. SEC Form D filings in plain English: see which industries and companies institutions and VCs are funding this week, by sector, state, size and score." data-i18n="app.meta.desc" data-i18n-attr="content">
+<meta name="description" content="Read U.S. SEC Form D filings as structured data: parsed XML fields — offering amount, sold, exemptions, related persons — filterable by sector, state and size, with CSV export." data-i18n="app.meta.desc" data-i18n-attr="content">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f4f1e9">
 <meta property="og:site_name" content="FormD Wire">
 <meta property="og:title" content="This week's capital flow — FormD Wire" data-i18n="app.meta.title" data-i18n-attr="content">
-<meta property="og:description" content="Read U.S. SEC Form D filings in plain English: which industries and companies institutions and VCs are funding, by sector, state, size and score." data-i18n="app.meta.desc" data-i18n-attr="content">
+<meta property="og:description" content="Read U.S. SEC Form D filings as structured data: parsed XML fields — offering amount, sold, exemptions, related persons — filterable by sector, state and size." data-i18n="app.meta.desc" data-i18n-attr="content">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://csmin0718.github.io/formd-wire/app.html">
 <meta property="og:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="FormD Wire — SEC Form D money-flow radar and plain-English investing guides" data-i18n="meta.ogAlt" data-i18n-attr="content">
+<meta property="og:image:alt" content="FormD Wire — SEC EDGAR Form D filing parser and structured CSV/JSON data feed" data-i18n="meta.ogAlt" data-i18n-attr="content">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="This week's capital flow — FormD Wire" data-i18n="app.meta.title" data-i18n-attr="content">
-<meta name="twitter:description" content="Read U.S. SEC Form D filings in plain English: which industries and companies institutions and VCs are funding this week." data-i18n="app.meta.desc" data-i18n-attr="content">
+<meta name="twitter:description" content="Read U.S. SEC Form D filings as structured data: parsed XML fields — offering amount, sold, exemptions, related persons — filterable by sector, state and size." data-i18n="app.meta.desc" data-i18n-attr="content">
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261218b">
+<link rel="stylesheet" href="assets/styles.css?v=20261218h">
 </head>
 <body class="app-body">
 
@@ -57,7 +57,7 @@
         <button type="button" data-seg="pooled" data-i18n="app.seg.pooled">Funds</button>
         <button type="button" data-seg="operating" data-i18n="app.seg.operating">Companies</button>
       </div>
-      <label class="check"><input type="checkbox" id="only-watch"> <span data-i18n="app.onlyWatch">Only my watchlist</span> <span class="count" id="watch-count">0</span></label>
+      <label class="check"><input type="checkbox" id="only-watch"> <span data-i18n="app.onlyWatch">Only saved filings</span> <span class="count" id="watch-count">0</span></label>
     </div>
 
     <div class="rail-card">
@@ -86,7 +86,7 @@
     </div>
 
     <div class="rail-card">
-      <div class="rail-title" data-i18n="app.rail.signals">Signals</div>
+      <div class="rail-title" data-i18n="app.rail.signals">Filing flags</div>
       <label class="check"><input type="checkbox" data-flag="first"> <span data-i18n="app.sig.first">First-time manager</span></label>
       <label class="check"><input type="checkbox" data-flag="506c"> <span data-i18n="app.sig.506c">506(c) public marketing</span></label>
       <label class="check"><input type="checkbox" data-flag="marketer"> <span data-i18n="app.sig.marketer">Uses external marketer</span></label>
@@ -133,13 +133,13 @@
         <span class="count hide-sm" id="sort-note"></span>
         <span class="spacer"></span>
         <button class="btn ghost small" type="button" id="export" data-i18n="app.toolbar.export">Export CSV</button>
-        <button class="btn small" type="button" id="saved-view" data-i18n="app.toolbar.watch">Watchlist</button>
+        <button class="btn small" type="button" id="saved-view" data-i18n="app.toolbar.watch">Saved filings</button>
       </div>
       <div style="overflow-x:auto">
         <table class="feed-table" id="table">
           <thead>
             <tr>
-              <th style="width:26px" aria-label="Watchlist"></th>
+              <th style="width:26px" aria-label="Saved filings"></th>
               <th data-sort="name" data-i18n="app.table.issuer">Issuer</th>
               <th data-sort="strategy" class="hide-sm" data-i18n="app.table.strategy">Sector</th>
               <th data-sort="filed" class="sorted" data-i18n="app.table.filed">Filed</th>
@@ -147,7 +147,7 @@
               <th data-sort="sold" class="right hide-sm" data-i18n="app.table.sold">Sold</th>
               <th class="right hide-sm" data-i18n="app.table.left">Remaining</th>
               <th class="right hide-sm" data-i18n="app.table.investors">Investors</th>
-              <th data-sort="score" class="right" data-i18n="app.table.score">Score</th>
+              <th data-sort="score" class="right" data-i18n="app.table.score">Filing score</th>
             </tr>
           </thead>
           <tbody id="rows"><tr><td colspan="9" class="empty" data-i18n="app.loading">Loading the Form D feed…</td></tr></tbody>
@@ -163,11 +163,11 @@
 
 <div id="modal-root"></div>
 
-<script src="assets/config.js?v=20261218b"></script>
-<script src="assets/util.js?v=20261218b"></script>
-<script src="assets/i18n-ko.js?v=20261218b"></script>
-<script src="assets/i18n.js?v=20261218b"></script>
-<script src="assets/billing.js?v=20261218b"></script>
+<script src="assets/config.js?v=20261218h"></script>
+<script src="assets/util.js?v=20261218h"></script>
+<script src="assets/i18n-ko.js?v=20261218h"></script>
+<script src="assets/i18n.js?v=20261218h"></script>
+<script src="assets/billing.js?v=20261218h"></script>
 <script src="assets/app.js?v=20261218b"></script>
 </body>
 </html>

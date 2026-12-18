@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta.title">FormD Wire — Today's U.S. &amp; Korea Stock Market Report</title>
-<meta name="description" content="The actual daily market report for U.S. and Korean stocks: index closes, today's leaders, macro, policy and options flows, PE/VC deals, the top 10 investors' 2026 filings and the live SEC Form D feed." data-i18n="meta.desc" data-i18n-attr="content">
+<title data-i18n="meta.title">FormD Wire — SEC EDGAR Form D Filing Parser &amp; Structured Data Feed</title>
+<meta name="description" content="FormD Wire parses public SEC EDGAR Form D XML filings, removes duplicates and amendments, and publishes a structured CSV/JSON filing feed — plus a fact-based U.S. &amp; Korea market data snapshot." data-i18n="meta.desc" data-i18n-attr="content">
 <meta name="theme-color" content="#f4f1e9">
 <link rel="canonical" href="https://csmin0718.github.io/formd-wire/">
 <meta property="og:site_name" content="FormD Wire">
-<meta property="og:title" content="FormD Wire — Today's U.S. &amp; Korea Stock Market Report" data-i18n="meta.title" data-i18n-attr="content">
-<meta property="og:description" content="The actual daily market report for U.S. and Korean stocks: index closes, today's leaders, macro, policy and options flows, PE/VC deals, the top 10 investors' 2026 filings and the live SEC Form D feed." data-i18n="meta.desc" data-i18n-attr="content">
+<meta property="og:title" content="FormD Wire — SEC EDGAR Form D Filing Parser &amp; Structured Data Feed" data-i18n="meta.title" data-i18n-attr="content">
+<meta property="og:description" content="FormD Wire parses public SEC EDGAR Form D XML filings, removes duplicates and amendments, and publishes a structured CSV/JSON filing feed — plus a fact-based U.S. &amp; Korea market data snapshot." data-i18n="meta.desc" data-i18n-attr="content">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://csmin0718.github.io/formd-wire/">
 <meta property="og:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="FormD Wire — daily U.S. and Korea stock market report and SEC Form D money-flow radar" data-i18n="meta.ogAlt" data-i18n-attr="content">
+<meta property="og:image:alt" content="FormD Wire — SEC EDGAR Form D filing parser and structured CSV/JSON data feed" data-i18n="meta.ogAlt" data-i18n-attr="content">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="FormD Wire — Today's U.S. &amp; Korea Stock Market Report" data-i18n="meta.title" data-i18n-attr="content">
-<meta name="twitter:description" content="The actual daily market report for U.S. and Korean stocks: index closes, today's leaders, macro, policy and options flows, PE/VC deals, the top 10 investors' 2026 filings and the live SEC Form D feed." data-i18n="meta.desc" data-i18n-attr="content">
+<meta name="twitter:title" content="FormD Wire — SEC EDGAR Form D Filing Parser &amp; Structured Data Feed" data-i18n="meta.title" data-i18n-attr="content">
+<meta name="twitter:description" content="FormD Wire parses public SEC EDGAR Form D XML filings, removes duplicates and amendments, and publishes a structured CSV/JSON filing feed — plus a fact-based U.S. &amp; Korea market data snapshot." data-i18n="meta.desc" data-i18n-attr="content">
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261218g">
+<link rel="stylesheet" href="assets/styles.css?v=20261218h">
 </head>
 <body>
 
@@ -34,12 +34,10 @@
       <span class="brand-name">FormD Wire</span>
     </a>
     <nav class="nav">
-      <a href="#report" data-i18n="nav.report">Today's Report</a>
-      <a href="#drivers" data-i18n="nav.drivers">Drivers</a>
-      <a href="#investors" data-i18n="nav.investors">Top Investors</a>
-      <a href="#institutional" data-i18n="nav.smart">PE &amp; VC</a>
+      <a href="#report" data-i18n="nav.report">Market snapshot</a>
+      <a href="#drivers" data-i18n="nav.drivers">Data notes</a>
+      <a href="#institutional" data-i18n="nav.smart">PE &amp; VC data</a>
       <a href="#tape" data-i18n="nav.tape">SEC Form D</a>
-      <a href="#radar" data-i18n="nav.radar">Radar</a>
       <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
     </nav>
     <div class="topbar-actions">
@@ -57,17 +55,18 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">SEC EDGAR · Daily U.S. &amp; Korea market report</span> · <span id="report-updated">updated every trading day</span></div>
-        <h1 data-i18n="hero.title">Today's <em>U.S. &amp; Korea</em><br>stock market report</h1>
+        <div class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">SEC EDGAR · Form D filing parser &amp; structured data feed</span> · <span id="report-updated">updated every trading day</span></div>
+        <h1 data-i18n="hero.title">SEC Form D filings,<br><em>parsed &amp; structured</em></h1>
         <p class="hero-sub" data-i18n="hero.sub">
-          Actual closes, today's leaders, the macro, policy and options flows behind them, the PE and VC money that moved,
-          and the top investors' latest filings — with Korea's session next to it. No general investing guides.
+          FormD Wire downloads public SEC EDGAR Form D and D/A XML filings, parses every field, flags amendments and duplicates, and
+          publishes a structured CSV/JSON feed you can filter, sort and export — plus a fact-based snapshot of index closes, sector
+          moves and policy dates for the U.S. and Korea.
         </p>
         <div class="hero-cta">
-          <a class="btn accent" href="#report" data-i18n="hero.cta1">Read today's report →</a>
+          <a class="btn accent" href="#report" data-i18n="hero.cta1">Read the market data snapshot →</a>
           <a class="btn ghost" href="#tape" data-i18n="hero.cta2">See the live SEC Form D feed</a>
         </div>
-        <p class="hero-note" data-i18n="hero.note">Free tier needs no card · Public SEC and market data only · Not investment advice.</p>
+        <p class="hero-note" data-i18n="hero.note">Free tier needs no card · Public SEC EDGAR data only · Not investment advice.</p>
       </div>
 
       <aside class="tape" aria-label="Latest filings">
@@ -105,63 +104,49 @@
     </div>
   </section>
 
-  <!-- TODAY'S MARKET REPORT (US + KOREA) -->
+  <!-- TODAY'S MARKET DATA SNAPSHOT (US + KOREA) -->
   <section class="section" id="report">
     <div class="wrap">
       <div class="section-head">
         <div>
           <div class="basis-badge" id="report-badge">—</div>
-          <div class="eyebrow" data-i18n="report.eyebrow">US + KOREA · Daily market report</div>
-          <h2 data-i18n="report.title">Today's Market Report</h2>
+          <div class="eyebrow" data-i18n="report.eyebrow">U.S. + Korea · Fact-based market data</div>
+          <h2 data-i18n="report.title">Today's market data snapshot</h2>
         </div>
         <div>
           <p class="report-headline" id="report-headline">—</p>
-          <p class="report-summary" id="report-asof" data-i18n="report.loading">Loading today's market report…</p>
+          <p class="report-summary" id="report-asof" data-i18n="report.loading">Loading today's market data snapshot…</p>
         </div>
       </div>
       <div id="report-root">
-        <div class="note-box" data-i18n="report.loading">Loading today's market report…</div>
+        <div class="note-box" data-i18n="report.loading">Loading today's market data snapshot…</div>
       </div>
     </div>
   </section>
 
-  <!-- DRIVERS -->
+  <!-- DATA NOTES -->
   <section class="section" id="drivers">
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow" data-i18n="drivers.eyebrow">What moved the market today</div>
-          <h2 data-i18n="drivers.title">Drivers, policy &amp; flows</h2>
+          <div class="eyebrow" data-i18n="drivers.eyebrow">Session facts &amp; policy notes</div>
+          <h2 data-i18n="drivers.title">Data notes behind today's numbers</h2>
         </div>
-        <p data-i18n="drivers.lead">Each driver below is a fact from the session with its price reaction and what it points to next — policy, central banks, oil, earnings, options expiry and regulation.</p>
+        <p data-i18n="drivers.lead">Each note below records reported facts from the session with links to the public source. No forecasts or recommendations.</p>
       </div>
       <div id="drivers-root"></div>
     </div>
   </section>
 
-  <!-- TOP INVESTORS + MODEL PORTFOLIOS -->
-  <section class="section" id="investors">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow" data-i18n="investors.eyebrow">Best-performing investors · 2026 public filings</div>
-          <h2 data-i18n="investors.title">Top 10 professional investors —<br>and what their money says about direction.</h2>
-        </div>
-        <p data-i18n="investors.lead">Built only from public Q3 2026 Form 13F filings and filing-based 2026 returns, plus documented contest records for individual traders. A 13F is a quarter-end snapshot filed up to 45 days later and omits shorts, cash and non-U.S. positions — direction readings are reference indicators, not recommendations.</p>
-      </div>
-      <div id="investors-root"></div>
-    </div>
-  </section>
-
-  <!-- PE / VC / POSITIONING -->
+  <!-- PE / VC DEAL DATA -->
   <section class="section" id="institutional">
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow" data-i18n="inst.eyebrow">Smart money · Dec 17 deals</div>
-          <h2 data-i18n="inst.title">PE, VC and positioning</h2>
+          <div class="eyebrow" data-i18n="inst.eyebrow">Private-market data · Dec 17 deals</div>
+          <h2 data-i18n="inst.title">PE and VC deal data</h2>
         </div>
-        <p data-i18n="inst.lead">Private-equity deals, venture rounds and private-credit signals reported on Dec 17, followed by Wall Street's 2027 targets, rate forecasts and AI-credit positioning.</p>
+        <p data-i18n="inst.lead">Private-equity deals and venture rounds reported on Dec 17, compiled from public reports. Deal terms are as reported.</p>
       </div>
       <div id="inst-root"></div>
     </div>
@@ -175,7 +160,7 @@
           <div class="eyebrow" data-i18n="src.eyebrow">Sources &amp; verification</div>
           <h2 data-i18n="src.title">Every number has a date and a source.</h2>
         </div>
-        <p data-i18n="src.lead">All links below were checked for today's report. Where sources differ on a figure, the page shows the range; the report behind this page is <code>data/market-report.json</code>.</p>
+        <p data-i18n="src.lead">All links below were checked for today's snapshot. Where sources differ on a figure, the page shows the range; the file behind this page is <code>data/market-report.json</code>.</p>
       </div>
       <div id="sources-root"></div>
     </div>
@@ -187,14 +172,14 @@
       <div class="section-head">
         <div>
           <div class="eyebrow" data-i18n="live.eyebrow">Live from SEC EDGAR — Form D</div>
-          <h2 data-i18n="live.title">This week's SEC Form D capital raises.</h2>
+          <h2 data-i18n="live.title">This week's SEC Form D filings.</h2>
         </div>
         <p id="tape-caption" data-i18n="live.caption">Pulled from the same feed the app runs on. Amounts are as filed and self-reported; “—” means the manager left the amount blank.</p>
       </div>
       <div class="chart-box" id="strategy-chart-box">
-        <div class="chart-title" data-i18n="live.chartTitle">Capital raised by strategy this week — SEC Form D</div>
+        <div class="chart-title" data-i18n="live.chartTitle">Stated offering amount by sector this week — SEC Form D</div>
         <div id="strategy-chart"></div>
-        <div class="chart-note" data-i18n="live.chartNote">Stated offering amounts of new pooled funds in the rolling 7-day window, by strategy (data/meta.json). Direction: where new private capital is being raised right now.</div>
+        <div class="chart-note" data-i18n="live.chartNote">Sum of stated offering amounts of new pooled funds in the rolling 7-day window, by sector (data/meta.json).</div>
       </div>
       <div class="table-shell">
         <div class="table-scroll">
@@ -206,12 +191,11 @@
                 <th>Filed</th>
                 <th class="right">Offering</th>
                 <th class="right">Sold</th>
-                <th>Signal</th>
-                <th>Direction (read)</th>
+                <th>Filing flags</th>
               </tr>
             </thead>
             <tbody id="tape-table">
-              <tr><td colspan="7" class="empty" data-i18n="live.loading">Loading the latest filings…</td></tr>
+              <tr><td colspan="6" class="empty" data-i18n="live.loading">Loading the latest filings…</td></tr>
             </tbody>
           </table>
         </div>
@@ -219,136 +203,6 @@
       <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;flex-wrap:wrap">
         <p class="hero-note" id="tape-count">—</p>
         <a class="btn ghost small" href="app.html" data-i18n="live.cta">Explore the full feed →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 08 MONTHLY MOMENTUM / WIN-RATE RADAR -->
-  <section class="section" id="radar">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <div class="basis-badge" data-i18n="radar.badge">Rules-based screen · reference indicator, not guaranteed returns</div>
-          <div class="eyebrow" data-i18n="radar.eyebrow">08 / Monthly Top-Momentum / Win-Rate Radar</div>
-          <h2 data-i18n="radar.title">A monthly radar for stocks<br>with momentum and consistency.</h2>
-        </div>
-        <p data-i18n="radar.lead">
-          The Monthly Top-Momentum / Win-Rate Radar is a simple, transparent screen: find stocks with at least +30% six-month momentum
-          and a consistent record of positive months, rank them, and review the list once a month. It is a watchlist and research
-          framework — not a promise of profit and not an audited track record.
-        </p>
-      </div>
-
-      <div class="explain">
-        <div class="explain-card">
-          <div class="k" data-i18n="radar.s1.k">STEP 1 · MOMENTUM</div>
-          <h3 data-i18n="radar.s1.h">Momentum filter: +30% trigger</h3>
-          <p data-i18n="radar.s1.p">Keep names whose 6-month total return is +30% or more and whose price is above its 200-day moving average. This avoids stocks that are merely cheap or falling — the radar follows strength, not hope.</p>
-        </div>
-        <div class="explain-card">
-          <div class="k" data-i18n="radar.s2.k">STEP 2 · WIN RATE</div>
-          <h3 data-i18n="radar.s2.h">Win-rate filter: positive months</h3>
-          <p data-i18n="radar.s2.p">For each stock, count how many of the last 24 monthly returns were positive. The broad watch universe shows names with a win rate from 30%, while the default Pro screen requires 60% or higher. A 30%+ win-rate / +30% momentum combination is the core filter.</p>
-        </div>
-        <div class="explain-card">
-          <div class="k" data-i18n="radar.s3.k">STEP 3 · RANK</div>
-          <h3 data-i18n="radar.s3.h">Blend and cap</h3>
-          <p data-i18n="radar.s3.p">Score = 60% momentum + 25% win rate + 15% drawdown control. Equal-weight the top 20 names, cap any single stock at 5%, and rebalance once a month after the last trading day.</p>
-        </div>
-        <div class="explain-card">
-          <div class="k" data-i18n="radar.s4.k">STEP 4 · REVIEW</div>
-          <h3 data-i18n="radar.s4.h">Backtest honestly</h3>
-          <p data-i18n="radar.s4.p">Backtests are hypothetical. Always check whether costs, taxes, slippage and survivorship bias are included, and remember that a strong past year can mean-revert. High momentum is not a guarantee of future returns.</p>
-        </div>
-      </div>
-
-      <div class="note-box" id="radar-status" data-i18n="radar.status">
-        <strong>Auto-refresh status:</strong> loading the latest data timestamp… · Data source: SEC EDGAR Form D feed · Schedule: every weekday
-        06:30 ET · Next monthly ranking: first trading day of January 2027 · Monthly radar: rules active, Pro watchlist ready.
-      </div>
-
-      <div class="subhead">
-        <h3 data-i18n="radar.calc.h">How the screen scores a stock — worked example</h3>
-        <span class="sub-note" data-i18n="radar.calc.note">Illustrative numbers, not real stocks or performance</span>
-      </div>
-      <div class="table-shell">
-        <div class="table-scroll">
-          <table class="data-table compact">
-            <thead>
-              <tr data-i18n="radar.calc.thead">
-                <th>Example</th>
-                <th class="right">6-month return</th>
-                <th class="right">Positive months (last 24)</th>
-                <th class="right">Win rate</th>
-                <th>Result</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr data-i18n="radar.calc.r1"><td><strong>Stock A</strong></td><td class="right up">+42%</td><td class="right">16 / 24</td><td class="right">66.7%</td><td class="small">Passes both filters → enters ranking</td></tr>
-              <tr data-i18n="radar.calc.r2"><td><strong>Stock B</strong></td><td class="right up">+35%</td><td class="right">11 / 24</td><td class="right">45.8%</td><td class="small">Fails win-rate filter (below 60%)</td></tr>
-              <tr data-i18n="radar.calc.r3"><td><strong>Stock C</strong></td><td class="right flat">+12%</td><td class="right">18 / 24</td><td class="right">75.0%</td><td class="small">Fails momentum filter (below +30%)</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="subhead">
-        <h3 data-i18n="radar.leaders.h">Real 2026 momentum leaders — for context only</h3>
-        <span class="sub-note" data-i18n="radar.leaders.note">S&amp;P 500 single-stock 2026 YTD price returns, Dec 17, 2026 · not the radar's output</span>
-      </div>
-      <div class="table-shell">
-        <div class="table-scroll">
-          <table class="data-table compact">
-            <thead>
-              <tr data-i18n="radar.leaders.thead">
-                <th>Ticker</th>
-                <th>Company</th>
-                <th>Sector</th>
-                <th class="right">2026 YTD</th>
-                <th>Why it moved</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr data-i18n="radar.leaders.r1"><td><strong>MRNA</strong></td><td>Moderna</td><td>Health Care</td><td class="right up">+720.8%</td><td class="small">Biotech catalyst; extremely volatile, not a low-risk momentum name.</td></tr>
-              <tr data-i18n="radar.leaders.r2"><td><strong>MU</strong></td><td>Micron</td><td>Information Technology</td><td class="right up">+201.4%</td><td class="small">AI memory (HBM) shortage and record margins.</td></tr>
-              <tr data-i18n="radar.leaders.r3"><td><strong>BE</strong></td><td>Bloom Energy</td><td>Industrials</td><td class="right up">+144.2%</td><td class="small">Power demand for AI data centers.</td></tr>
-              <tr data-i18n="radar.leaders.r4"><td><strong>SN</strong></td><td>SharkNinja</td><td>Consumer Discretionary</td><td class="right up">+122.0%</td><td class="small">Strong consumer-product growth while the sector lagged.</td></tr>
-              <tr data-i18n="radar.leaders.r5"><td><strong>MPC</strong></td><td>Marathon Petroleum</td><td>Energy</td><td class="right up">+119.6%</td><td class="small">Refining margins boosted by the 2026 oil shock.</td></tr>
-              <tr data-i18n="radar.leaders.r6"><td><strong>TGT</strong></td><td>Target</td><td>Consumer Staples</td><td class="right up">+71.5%</td><td class="small">Turnaround year in a defensive sector.</td></tr>
-              <tr data-i18n="radar.leaders.r7"><td><strong>NUE</strong></td><td>Nucor</td><td>Materials</td><td class="right up">+56.5%</td><td class="small">Steel pricing and infrastructure spending.</td></tr>
-              <tr data-i18n="radar.leaders.r8"><td><strong>CPAY</strong></td><td>Corpay</td><td>Financials</td><td class="right up">+53.7%</td><td class="small">Payments volume growth; financials were mixed overall.</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-      <div class="note-box" data-i18n="radar.leaders.note2">
-        These are single-stock year-to-date price returns from public market data (topstocksytd.com, Dec 17, 2026), shown to illustrate
-        how far momentum can run. They are not the Radar screen result, do not show win rates, and are not recommendations. A stock that
-        rose 200% can fall 50% the next year.
-      </div>
-
-      <div class="radar-cta">
-        <div>
-          <div class="eyebrow" data-i18n="radar.cta.eyebrow">Unlock the monthly radar</div>
-          <h3 data-i18n="radar.cta.h">Pro &amp; Studio — global USD subscription</h3>
-          <p data-i18n="radar.cta.p">
-            Pro ($79/mo) includes the full monthly Top-20 watchlist, momentum and win-rate scores, the complete Form D feed, filters,
-            CSV export and watchlist alerts. Studio ($249/mo) adds a read-only JSON API, webhooks and 36 months of history. Billing is
-            ready for a global merchant of record (Paddle recommended; Polar, Creem and Stripe Payment Links also supported) in USD.
-          </p>
-        </div>
-        <div class="radar-cta-actions">
-          <button class="btn accent" type="button" data-checkout="pro" data-i18n="radar.cta.pro">Start 7-day Pro trial — $79/mo</button>
-          <button class="btn ghost" type="button" data-checkout="studio" data-i18n="radar.cta.studio">Studio — $249/mo</button>
-          <p class="hero-note" data-i18n="radar.cta.note">Demo mode: checkout URLs are empty, so clicking opens a preview without charging. A Paddle/Polar account (KYC) is required to go live.</p>
-        </div>
-      </div>
-
-      <div class="note-box warn" data-i18n="radar.legal">
-        <strong>Legal disclaimer:</strong> the Monthly Top-Momentum / Win-Rate Radar is a rules-based reference indicator built from historical
-        price data. It does not guarantee profits or protect against losses; "win rate" and "momentum" describe the past, not the future.
-        Hypothetical backtests do not reflect actual trading and may not include fees, taxes, slippage or survivorship bias. Past
-        performance is not indicative of future results. Nothing on this page is investment advice or a recommendation.
       </div>
     </div>
   </section>
@@ -387,14 +241,14 @@
 
         <div class="plan featured">
           <h3>Pro</h3>
-          <p class="tagline" data-i18n="pricing.pro.tag">For everyday investors and researchers who track money flow daily.</p>
+          <p class="tagline" data-i18n="pricing.pro.tag">For analysts and researchers who work with SEC Form D filing data daily.</p>
           <div class="price" data-price="pro"><span data-amount>$79</span><span data-suffix>/mo</span></div>
           <div class="price-note" data-note="pro">Billed monthly, cancel anytime</div>
           <ul data-i18n="pricing.pro.list">
             <li>Full feed — every new filing and amendment</li>
-            <li>Filters by sector, state, size, 506(c) and score</li>
-            <li>Watchlist with email alerts on new filings</li>
-            <li>Monthly Top-Momentum / Win-Rate Radar watchlist</li>
+            <li>Filters by sector, state, size, 506(c) and filing score</li>
+            <li>Saved filters with email alerts on new filings</li>
+            <li>Parsed fields for every filing — offering, sold, CIK, exemptions, related persons</li>
             <li>CSV export of any view · two seats</li>
           </ul>
           <button class="btn accent" data-checkout="pro" data-i18n="pricing.pro.btn">Start 7-day trial</button>
@@ -408,7 +262,7 @@
           <ul data-i18n="pricing.studio.list">
             <li>Everything in Pro</li>
             <li>Read-only JSON API + webhook on new filings</li>
-            <li>Five seats, unlimited saved views</li>
+            <li>Five seats, unlimited saved filters</li>
             <li>36 months of historical backfill</li>
             <li>Commercial data licence for internal use</li>
           </ul>
@@ -417,8 +271,7 @@
       </div>
       <p class="hero-note" style="margin-top:16px" data-i18n="pricing.note">
         Prices are in U.S. dollars (USD); VAT may apply. This is a demo build with no live payment links, so nothing is charged — clicking a
-        plan opens a preview of the Pro view. Global USD billing is ready for Paddle (recommended), Polar, Creem or Stripe Payment Links;
-        checkout URLs are configured in assets/config.js.
+        plan opens a preview of the Pro view. Checkout URLs are configured in assets/config.js.
       </p>
     </div>
   </section>
@@ -436,44 +289,44 @@
       </div>
       <div class="faq">
         <details open data-i18n="faq.q1">
-          <summary>Where does today's market report come from?</summary>
-          <p>From public sources: exchange closes, company disclosures, government and central-bank releases, and the day's news wires. Every report lists its sources at the bottom, and the file behind the page is <code>data/market-report.json</code>. Where sources differ on a figure, the range is shown.</p>
+          <summary>Where does the market data snapshot come from?</summary>
+          <p>From public sources: exchange closes, company disclosures, government and central-bank releases, and the day's news wires. Every snapshot lists its sources at the bottom, and the file behind the page is <code>data/market-report.json</code>. Where sources differ on a figure, the range is shown.</p>
         </details>
         <details data-i18n="faq.q2">
           <summary>How often is it updated?</summary>
           <p>Every weekday, twice: at 08:30 KST (after the U.S. close and before the Korean open) and at 16:00 KST (after the Korean close). The U.S. section covers the latest U.S. session; the Korea section covers the latest KRX session. The live SEC Form D feed refreshes on the same runs.</p>
         </details>
         <details data-i18n="faq.q3">
-          <summary>What is the "Direction (read)" column?</summary>
-          <p>It is a one-line reference reading of where the data points for that stock, sector or asset — inflow or outflow, tailwind or headwind, based on public filings, prices and flows. It is not a recommendation to buy or sell, and it can change the next session.</p>
+          <summary>What does the SEC Form D feed parse?</summary>
+          <p>Each Form D and D/A filing is read from the SEC EDGAR XML: issuer name, CIK, entity type, jurisdiction, industry group, offering amount, amount sold, exemptions such as 506(c), related persons and titles, filing date and amendment status. Every row links to the original EDGAR document. Re-filed accessions are collapsed and amendments are flagged, not counted as new funds.</p>
         </details>
         <details data-i18n="faq.q4">
           <summary>What is Form D?</summary>
-          <p>A notice a private company or fund files with the U.S. SEC when it sells securities in a private offering under Regulation D, within 15 days of the first sale. It signals "we have started raising money" — it is not a performance record or a closing, and the amounts are self-reported.</p>
+          <p>A notice a private company or fund files with the U.S. SEC when it sells securities in a private offering under Regulation D, within 15 days of the first sale. It reports that a private offering has started — it is not a performance record or a closing, and the amounts are self-reported.</p>
         </details>
         <details data-i18n="faq.q5">
           <summary>What do Offering, Sold and 506(c) mean?</summary>
-          <p>Offering is the target, Sold is what has been sold so far and Remaining is the difference. 506(c) is the exemption that lets a fund advertise publicly, so a 506(c) flag often reads as "raising now". A first-time manager is an issuer with no earlier Form D on record.</p>
+          <p>Offering is the target, Sold is what has been sold so far and Remaining is the difference. 506(c) is the exemption that lets a fund advertise publicly. A first-time manager is an issuer with no earlier Form D on record.</p>
         </details>
         <details data-i18n="faq.q6">
-          <summary>How were the top 10 investors chosen?</summary>
-          <p>By public, verifiable data only: Q3 2026 Form 13F filings and 13F-basket returns price-marked from Jan 1 to Dec 17, 2026, plus documented U.S. Investing Championship records for individual traders. Private accounts are not visible, and a 13F is a delayed snapshot that leaves out shorts, cash and non-U.S. holdings.</p>
+          <summary>How can I get the data in CSV or JSON?</summary>
+          <p>The feed page exports the current filtered view as CSV on Pro. Studio adds a read-only JSON API, webhooks on new filings and 36 months of history. The public weekly summary files are <code>data/meta.json</code> and <code>data/data.json</code>.</p>
         </details>
         <details data-i18n="faq.q7">
-          <summary>Are the model portfolios recommendations?</summary>
-          <p>No. They are illustrative examples that apply each style's documented practice — position count, concentration, stop rules — to today's tickers and prices. Decide your own loss limit and horizon before risking real money.</p>
-        </details>
-        <details data-i18n="faq.q8">
           <summary>Do you sell emails or phone numbers?</summary>
           <p>No. We show only what the filing reports: issuer, address, related persons and titles. We do not buy or sell scraped contact lists.</p>
         </details>
-        <details data-i18n="faq.q9">
+        <details data-i18n="faq.q8">
           <summary>Is this investment advice?</summary>
-          <p>No. FormD Wire is a tool that makes public filings and market data easier to read. It is not affiliated with the SEC and makes no recommendation to buy or sell any fund or stock. All investment decisions and their consequences are your own.</p>
+          <p>No. FormD Wire is a data tool that parses public SEC filings and publishes a factual market data snapshot. It is not affiliated with the SEC and makes no recommendation to buy or sell any fund or security. All investment decisions and their consequences are your own.</p>
+        </details>
+        <details data-i18n="faq.q9">
+          <summary>Is FormD Wire affiliated with the SEC?</summary>
+          <p>No. FormD Wire reads public filings posted on SEC EDGAR and is not affiliated with, or endorsed by, the U.S. Securities and Exchange Commission.</p>
         </details>
         <details data-i18n="faq.q10">
-          <summary>Does the momentum / win-rate radar guarantee returns?</summary>
-          <p>No. The Monthly Top-Momentum / Win-Rate Radar is a rules-based reference indicator using historical price data. Win rates and momentum describe the past, backtests are hypothetical, and no indicator can guarantee future profits.</p>
+          <summary>Why do some figures differ between sources?</summary>
+          <p>Where sources disagree — for example on index moves or deal sizes — the snapshot shows the reported range and links each source. Figures are as published at the time of the snapshot.</p>
         </details>
       </div>
     </div>
@@ -482,7 +335,7 @@
   <!-- CTA -->
   <section class="wrap">
     <div class="cta-band">
-      <h2 data-i18n="cta.title">See where the big money is heading this week — before the news does.</h2>
+      <h2 data-i18n="cta.title">See this week's SEC Form D filings — parsed, sorted and exportable.</h2>
       <div style="display:flex;gap:12px;flex-wrap:wrap">
         <a class="btn accent" href="app.html" data-i18n="cta.btn1">Open the full feed →</a>
         <a class="btn ghost" href="#pricing" data-i18n="cta.btn2">Start free</a>
@@ -497,23 +350,23 @@
       <div>
         <a class="brand" href="index.html"><span class="brand-mark">F</span><span class="brand-name">FormD Wire</span></a>
         <p style="margin-top:12px;max-width:34ch" data-i18n="footer.tag">
-          Daily U.S. &amp; Korea market report and SEC Form D money-flow radar — filings, prices and flows, not guides.
+          SEC EDGAR Form D filing parser and structured CSV/JSON data feed, with a fact-based U.S. &amp; Korea market data snapshot.
         </p>
       </div>
       <div>
         <h4 data-i18n="footer.menu">Menu</h4>
         <ul>
-          <li><a href="#report" data-i18n="nav.report">Today's Report</a></li>
-          <li><a href="#investors" data-i18n="nav.investors">Top Investors</a></li>
+          <li><a href="#report" data-i18n="nav.report">Market snapshot</a></li>
+          <li><a href="#institutional" data-i18n="nav.smart">PE &amp; VC data</a></li>
           <li><a href="app.html" data-i18n="footer.feed">Capital-flow feed</a></li>
-          <li><a href="#radar" data-i18n="footer.radar">Momentum radar</a></li>
+          <li><a href="#tape" data-i18n="nav.tape">SEC Form D</a></li>
           <li><a href="#pricing" data-i18n="footer.pricing">Pricing</a></li>
         </ul>
       </div>
       <div>
         <h4 data-i18n="footer.data">Data</h4>
         <ul>
-          <li><a href="data/market-report.json" data-i18n="footer.report">Today's report (JSON)</a></li>
+          <li><a href="data/market-report.json" data-i18n="footer.report">Today's snapshot (JSON)</a></li>
           <li><a href="data/meta.json" data-i18n="footer.meta">Feed metadata (JSON)</a></li>
           <li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">EDGAR full-text search</a></li>
         </ul>
@@ -529,9 +382,7 @@
     </div>
     <p class="legal" data-i18n="footer.legal">
       © 2026 FormD Wire. Market data is compiled from public exchanges, filings and news reports; SEC Form D amounts are self-reported by
-      filers. Direction readings, educational content, backtests and win-rate/momentum indicators are for reference only and do not
-      guarantee returns. FormD Wire is not affiliated with the U.S. Securities and Exchange Commission, and nothing here is investment,
-      legal or tax advice.
+      filers. FormD Wire is not affiliated with the U.S. Securities and Exchange Commission, and nothing here is investment, legal or tax advice.
     </p>
     <p class="legal" id="report-disclaimer"></p>
   </div>
@@ -539,12 +390,12 @@
 
 <div id="modal-root"></div>
 
-<script src="assets/config.js?v=20261218g"></script>
-<script src="assets/util.js?v=20261218g"></script>
-<script src="assets/i18n-ko.js?v=20261218g"></script>
-<script src="assets/i18n.js?v=20261218g"></script>
-<script src="assets/billing.js?v=20261218g"></script>
-<script src="assets/landing.js?v=20261218g"></script>
-<script src="assets/report.js?v=20261218g"></script>
+<script src="assets/config.js?v=20261218h"></script>
+<script src="assets/util.js?v=20261218h"></script>
+<script src="assets/i18n-ko.js?v=20261218h"></script>
+<script src="assets/i18n.js?v=20261218h"></script>
+<script src="assets/billing.js?v=20261218h"></script>
+<script src="assets/landing.js?v=20261218h"></script>
+<script src="assets/report.js?v=20261218h"></script>
 </body>
 </html>

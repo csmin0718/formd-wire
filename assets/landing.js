@@ -1,4 +1,4 @@
-/* Landing page: hydrate live numbers, the latest-filings tape, the Form D capital chart and the radar status from data/meta.json. */
+/* Landing page: hydrate live numbers, the latest-filings tape and the Form D stated-offering chart from data/meta.json. */
 (function () {
   const U = window.FDWUtil;
   const I = window.FDWI18n;
@@ -11,23 +11,9 @@
   }
   function isKo() { return I ? I.getLang() === "ko" : false; }
 
-  // One-line "direction (read)" for a Form D row: where the capital is in its raise.
-  function flowDirection(r) {
-    const ko = isKo();
-    const ratio = (r.offering && r.sold) ? r.sold / r.offering : 0;
-    const open = (r.exemptions || []).indexOf("506C") >= 0;
-    if (r.is_amendment) return ko ? "정정 공시 — 기존 모집 업데이트" : "Amendment — update to an existing raise";
-    if (r.first_time && open) return ko ? "신생 운용사 공개 모집 — 가장 이른 유입 신호" : "New manager, openly raising — earliest inflow signal";
-    if (r.first_time) return ko ? "신생 운용사 — 첫 자금 모집" : "New manager — first capital raise";
-    if (ratio >= 0.8) return ko ? "마감 임박 — 자금 대부분 확보" : "Nearly closed — most capital already raised";
-    if (r.sold === 0) return ko ? "막 시작 — 아직 판매 전" : "Just opened — nothing sold yet";
-    if (r.tier === "A") return ko ? "A등급 — 자금 유입 가시성 높음" : "Tier A — high-visibility inflow";
-    return ko ? "모집 진행 중" : "Raising in progress";
-  }
-
   function esc(s) { return U.esc(s); }
 
-  // Simple horizontal SVG bar chart of stated capital by strategy.
+  // Simple horizontal SVG bar chart of stated offering amounts by sector.
   function strategyChart(rows) {
     const list = (rows || []).filter((r) => r.capital > 0).slice(0, 7);
     if (!list.length) return "";
@@ -35,7 +21,7 @@
     const max = Math.max.apply(null, list.map((r) => r.capital).concat([1]));
     const chartW = W - labelW - valW;
     const H = list.length * rowH + 6;
-    const chartLabel = isKo() ? "이번 주 분야별 자금조달 — SEC Form D" : "Capital raised by strategy this week — SEC Form D";
+    const chartLabel = isKo() ? "이번 주 분야별 신고 조달액 — SEC Form D" : "Stated offering amount by sector this week — SEC Form D";
     let out = '<svg class="hb" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + esc(chartLabel) + '" preserveAspectRatio="xMinYMin meet">';
     list.forEach((r, i) => {
       const y = i * rowH;
@@ -85,16 +71,16 @@
         .join("");
     }
 
-    // --- table preview (6 rows) with a direction reading ---
+    // --- table preview (6 rows) with factual filing flags ---
     const tbody = document.getElementById("tape-table");
     if (tbody && preview.length) {
       tbody.innerHTML = preview
         .slice(0, 6)
         .map((r) => {
-          const signals = [];
-          if (r.tier) signals.push('<span class="badge ' + r.tier + '" title="' + U.esc(T("landing.badgeTierTitle", { tier: r.tier })) + '">' + r.tier + "</span>");
-          if (r.first_time) signals.push('<span class="badge flag">' + U.esc(T("landing.badgeFirst")) + "</span>");
-          if ((r.exemptions || []).indexOf("506C") >= 0) signals.push('<span class="badge flag warm">' + U.esc(T("landing.badge506c")) + "</span>");
+          const flags = [];
+          if (r.tier) flags.push('<span class="badge ' + r.tier + '" title="' + U.esc(T("landing.badgeTierTitle", { tier: r.tier })) + '">' + U.esc(T("landing.badgeTierLabel", { tier: r.tier })) + "</span>");
+          if (r.first_time) flags.push('<span class="badge flag">' + U.esc(T("landing.badgeFirst")) + "</span>");
+          if ((r.exemptions || []).indexOf("506C") >= 0) flags.push('<span class="badge flag warm">' + U.esc(T("landing.badge506c")) + "</span>");
           return (
             "<tr>" +
             '<td><div class="cell-name">' + U.esc(r.entity_name) + "</div>" +
@@ -103,14 +89,13 @@
             '<td class="num">' + U.shortDate(r.filed) + "</td>" +
             '<td class="right num">' + U.money(r.offering) + "</td>" +
             '<td class="right num">' + U.money(r.sold, { zeroDash: true }) + "</td>" +
-            "<td>" + signals.join(" ") + "</td>" +
-            '<td><span class="sig">' + U.esc(flowDirection(r)) + "</span></td>" +
+            "<td>" + flags.join(" ") + "</td>" +
             "</tr>"
           );
         })
         .join("");
     }
-    // --- capital by strategy chart ---
+    // --- stated offering amount by sector chart ---
     const chart = document.getElementById("strategy-chart");
     if (chart) chart.innerHTML = strategyChart(stats.by_strategy);
 
@@ -123,30 +108,14 @@
       const caption = document.getElementById("tape-caption");
       if (caption) caption.textContent = T("landing.caption", { time: U.dateTime(window_.generated_at) });
     }
-
-    // --- monthly radar auto-refresh status ---
-    const radar = document.getElementById("radar-status");
-    if (radar && window_.generated_at) {
-      radar.innerHTML = T("radar.status", {
-        time: U.dateTime(window_.generated_at),
-        start: U.shortDate(window_.window_start),
-        end: U.shortDate(window_.window_end),
-        records: U.num(window_.records || stats.filings_total),
-        failures: U.num(window_.failures === undefined ? 0 : window_.failures)
-      });
-    }
   }
 
   function fallback() {
     const tbody = document.getElementById("tape-table");
     if (tbody) {
-      tbody.innerHTML = '<tr><td colspan="7" class="empty">' + T("landing.fallback") + "</td></tr>";
+      tbody.innerHTML = '<tr><td colspan="6" class="empty">' + T("landing.fallback") + "</td></tr>";
     }
     ["stat-funds", "stat-capital", "stat-emerging", "stat-median"].forEach((id) => setText(id, "—"));
-    const radar = document.getElementById("radar-status");
-    if (radar) radar.innerHTML = T("radar.status", {
-      time: "—", start: "—", end: "—", records: "—", failures: "—"
-    });
   }
 
   fetch("data/meta.json", { cache: "no-store" })

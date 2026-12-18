@@ -16,8 +16,8 @@
    "ko": "2026년 12월 17일(목) · 미국 정규장 마감 + 장후"
   },
   "summary": {
-   "en": "The actual U.S. market report for the Dec 17 session and after-hours, delivered Dec 18 KST: index closes and moves, today's leaders and after-hours movers, the macro, policy and options-flow drivers behind them, and the PE/VC money that actually moved — plus the live SEC Form D feed and the monthly momentum radar.",
-   "ko": "12월 18일(한국시간) 전달 기준, 12월 17일 미국 정규장 마감과 장후의 실제 시장 리포트입니다. 지수 마감가와 등락, 당일 주도주와 시간외 변동 종목, 그 배경이 된 거시·정책·옵션 수급, 실제로 움직인 PE·VC 자금을 담았고, 실시간 SEC Form D 공시 피드와 월간 모멘텀 레이더를 함께 싣습니다."
+   "en": "Fact-based U.S. and Korean market data for the Dec 17, 2026 U.S. session and after-hours, delivered Dec 18 KST: index closes and moves, sector moves, policy and central-bank dates, reported PE and VC deals, and the live SEC Form D filing feed. A data summary only — not investment advice.",
+   "ko": "2026년 12월 18일(한국시간) 전달 기준, 12월 17일 미국 정규장 마감과 장후의 사실 기반 시장 데이터입니다. 지수 마감가와 등락, 업종 등락, 정책·중앙은행 일정, 보도된 PE·VC 딜, 실시간 SEC Form D 공시 피드를 담았습니다. 데이터 요약이며 투자 자문이 아닙니다."
   },
   "source_file": "handoffs/📊-12-18-미국-증시-정책-pe-리포트-조사/report-2026-12-18.md",
   "disclaimer": {
@@ -75,10 +75,6 @@
    "note": {
     "en": "2nd-biggest daily gain of 2026 · first back-to-back 1%+ days since August · still −7.96% below the Oct 6 record of 7,818.93",
     "ko": "올해 두 번째로 큰 일간 상승 · 8월 이후 첫 1%+ 2일 연속 · 10월 6일 사상 최고(7,818.93) 대비 −7.96%"
-   },
-   "signal": {
-    "en": "Risk-on: short covering into record expiry; still 8% below the October high",
-    "ko": "위험 선호: 사상 최대 만기 앞 숏커버, 10월 고점 대비 아직 -8%"
    }
   },
   {
@@ -96,10 +92,6 @@
    "note": {
     "en": "2nd-biggest daily gain of 2026",
     "ko": "올해 두 번째로 큰 일간 상승"
-   },
-   "signal": {
-    "en": "Risk-on, tech-led",
-    "ko": "위험 선호, 기술주 주도"
    }
   },
   {
@@ -117,10 +109,6 @@
    "note": {
     "en": "Nvidia was again the biggest contributor",
     "ko": "엔비디아가 다시 최대 상승 기여"
-   },
-   "signal": {
-    "en": "Risk-on, broad",
-    "ko": "위험 선호, 전반 상승"
    }
   },
   {
@@ -138,10 +126,6 @@
    "note": {
     "en": "About $1.5T of market value added · still more than 12% below its record",
     "ko": "시가총액 약 1조 5,000억 달러 회복 · 사상 최고 대비 여전히 12% 이상 낮음"
-   },
-   "signal": {
-    "en": "Risk-on, large-cap AI",
-    "ko": "위험 선호, 대형 AI 집중"
    }
   },
   {
@@ -159,10 +143,6 @@
    "note": {
     "en": "Strongest index of the day · DRAM ETF +7.2%",
     "ko": "당일 최강 지수 · DRAM ETF +7.2%"
-   },
-   "signal": {
-    "en": "Strongest inflow of the day — semis lead",
-    "ko": "당일 가장 강한 유입 — 반도체 주도"
    }
   },
   {
@@ -180,10 +160,6 @@
    "note": {
     "en": "Small caps joined the rally",
     "ko": "중소형주도 동반 상승"
-   },
-   "signal": {
-    "en": "Breadth improving",
-    "ko": "상승 폭 확대"
    }
   },
   {
@@ -201,10 +177,6 @@
    "note": {
     "en": "Previous close 23.77 → back below the 50-day average (20.96)",
     "ko": "전일 23.77 → 50일 평균(20.96) 아래로 복귀"
-   },
-   "signal": {
-    "en": "Volatility falling — supports risk assets",
-    "ko": "변동성 하락 — 위험자산에 우호적"
    }
   },
   {
@@ -222,10 +194,6 @@
    "note": {
     "en": "Short maturities led the rise in yields",
     "ko": "단기금리가 금리 상승을 주도"
-   },
-   "signal": {
-    "en": "Yields up — headwind for long-duration growth",
-    "ko": "금리 상승 — 장기 성장주에 역풍"
    }
   },
   {
@@ -243,10 +211,6 @@
    "note": {
     "en": "Sources range 4.97–4.99% · approached 5.00% intraday",
     "ko": "출처별 4.97~4.99% · 장중 5.00% 근접"
-   },
-   "signal": {
-    "en": "Near 5% — pressure on equity multiples",
-    "ko": "5% 근접 — 주식 멀티플 압박"
    }
   },
   {
@@ -267,10 +231,6 @@
    "note": {
     "en": "Tightest in two years (Reuters)",
     "ko": "2년래 최평탄(로이터)"
-   },
-   "signal": {
-    "en": "Flattening — late-cycle signal",
-    "ko": "평탄화 — 사이클 후반 신호"
    }
   },
   {
@@ -288,10 +248,6 @@
    "note": {
     "en": "Backed off the 21-month high of 106.62",
     "ko": "21개월 고점(106.62)에서 후퇴"
-   },
-   "signal": {
-    "en": "Dollar softer — tailwind for risk and gold",
-    "ko": "달러 약세 — 위험자산·금에 순풍"
    }
   },
   {
@@ -308,10 +264,6 @@
    "dir": "up",
    "note": {
     "en": "Euro firmer after the ECB hike",
-    "ko": "ECB 인상 후 유로 강세"
-   },
-   "signal": {
-    "en": "Euro firmer after ECB",
     "ko": "ECB 인상 후 유로 강세"
    }
   },
@@ -330,10 +282,6 @@
    "note": {
     "en": "Slight pullback ahead of the BoJ",
     "ko": "BoJ 앞두고 소폭 되돌림"
-   },
-   "signal": {
-    "en": "Yen firm ahead of BoJ",
-    "ko": "BoJ 앞두고 엔 강세"
    }
   },
   {
@@ -351,10 +299,6 @@
    "note": {
     "en": "Highest area since July",
     "ko": "7월 이후 최고권"
-   },
-   "signal": {
-    "en": "Supply-risk premium — inflation negative",
-    "ko": "공급 리스크 프리미엄 — 인플레 부담"
    }
   },
   {
@@ -372,10 +316,6 @@
    "note": {
     "en": "Brent–WTI spread $8.15",
     "ko": "브렌트- WTI 스프레드 $8.15"
-   },
-   "signal": {
-    "en": "Supply-risk premium — inflation negative",
-    "ko": "공급 리스크 프리미엄 — 인플레 부담"
    }
   },
   {
@@ -393,10 +333,6 @@
    "note": {
     "en": "Bounced from a two-week low · COMEX futures $3,713.90 (+2.06%)",
     "ko": "2주 저점에서 반등 · COMEX 선물 $3,713.90(+2.06%)"
-   },
-   "signal": {
-    "en": "Safe-haven bid — real-asset direction",
-    "ko": "안전자산 매수 — 실물자산 방향"
    }
   },
   {
@@ -414,10 +350,6 @@
    "note": {
     "en": "Industrial demand + short covering",
     "ko": "산업 수요 + 숏커버"
-   },
-   "signal": {
-    "en": "Industrial demand",
-    "ko": "산업 수요"
    }
   },
   {
@@ -432,11 +364,7 @@
    "change": "+3.6%",
    "delta": "",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Growth-sensitive bid",
-    "ko": "경기 민감 매수"
-   }
+   "note": ""
   },
   {
    "symbol": "NATGAS",
@@ -453,10 +381,6 @@
    "note": {
     "en": "Fell despite friendly inventories",
     "ko": "재고는 우호적이었는데 하락"
-   },
-   "signal": {
-    "en": "Weak — out of favour",
-    "ko": "약세 — 소외"
    }
   },
   {
@@ -474,10 +398,6 @@
    "note": {
     "en": "Ended a four-day losing streak · spot-ETF outflows for a 5th straight day",
     "ko": "4일 하락 마감 · 현물 ETF 자금은 5일 연속 유출"
-   },
-   "signal": {
-    "en": "Short-covering bounce; ETF outflow continues",
-    "ko": "숏커버 반등, ETF 자금은 유출 지속"
    }
   },
   {
@@ -492,11 +412,7 @@
    "change": "+10.16%",
    "delta": "",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "High-beta bounce",
-    "ko": "고베타 반등"
-   }
+   "note": ""
   },
   {
    "symbol": "CRYPTO",
@@ -513,10 +429,6 @@
    "note": {
     "en": "SOL +7.70% · XRP +8.04%",
     "ko": "SOL +7.70% · XRP +8.04%"
-   },
-   "signal": {
-    "en": "Bounce, not inflow yet",
-    "ko": "반등이지 유입은 아님"
    }
   }
  ],
@@ -582,121 +494,77 @@
      "en": "Information Technology",
      "ko": "IT(정보기술)"
     },
-    "pct": 4.67,
-    "signal": {
-     "en": "Leadership — inflows",
-     "ko": "주도 — 자금 유입"
-    }
+    "pct": 4.67
    },
    {
     "name": {
      "en": "Energy",
      "ko": "에너지"
     },
-    "pct": 2.78,
-    "signal": {
-     "en": "Oil shock tailwind",
-     "ko": "유가 급등 수혜"
-    }
+    "pct": 2.78
    },
    {
     "name": {
      "en": "Financials",
      "ko": "금융"
     },
-    "pct": 1.97,
-    "signal": {
-     "en": "Yields up — margin tailwind",
-     "ko": "금리 상승 — 마진 순풍"
-    }
+    "pct": 1.97
    },
    {
     "name": {
      "en": "Industrials",
      "ko": "산업재"
     },
-    "pct": 1.83,
-    "signal": {
-     "en": "AI power / capex",
-     "ko": "AI 전력·설비투자"
-    }
+    "pct": 1.83
    },
    {
     "name": {
      "en": "Utilities",
      "ko": "유틸리티"
     },
-    "pct": 1.57,
-    "signal": {
-     "en": "AI power demand",
-     "ko": "AI 전력 수요"
-    }
+    "pct": 1.57
    },
    {
     "name": {
      "en": "Communication Services",
      "ko": "커뮤니케이션 서비스"
     },
-    "pct": 1.54,
-    "signal": {
-     "en": "AI mega-caps",
-     "ko": "AI 대형주"
-    }
+    "pct": 1.54
    },
    {
     "name": {
      "en": "Materials",
      "ko": "소재"
     },
-    "pct": 1.17,
-    "signal": {
-     "en": "Copper +3.6%",
-     "ko": "구리 +3.6%"
-    }
+    "pct": 1.17
    },
    {
     "name": {
      "en": "Real Estate",
      "ko": "부동산(리츠)"
     },
-    "pct": 0.93,
-    "signal": {
-     "en": "Rates weigh",
-     "ko": "금리가 부담"
-    }
+    "pct": 0.93
    },
    {
     "name": {
      "en": "Health Care",
      "ko": "헬스케어"
     },
-    "pct": 0.9,
-    "signal": {
-     "en": "Laggard",
-     "ko": "소외"
-    }
+    "pct": 0.9
    },
    {
     "name": {
      "en": "Consumer Discretionary",
      "ko": "경기소비재"
     },
-    "pct": 0.85,
-    "signal": {
-     "en": "Housing weak",
-     "ko": "주택 약세"
-    }
+    "pct": 0.85
    },
    {
     "name": {
      "en": "Consumer Staples",
      "ko": "필수소비재"
     },
-    "pct": 0.34,
-    "signal": {
-     "en": "Defensive — small gain",
-     "ko": "방어주 — 소폭 상승"
-    }
+    "pct": 0.34
    }
   ]
  },
@@ -710,10 +578,6 @@
    "note": {
     "en": "Top gainer among U.S. listings. Micron's $600M strategic collaboration: 300mm SiC co-development, $200M equity at a 20% premium, $125M NRE prepayment; Wolfspeed repays $723.7M of 2027 senior notes early and saves about $100M a year in interest (blended rate 8.3% → 4.0%).",
     "ko": "미국 상장사 당일 1위 상승. 마이크론과의 6억 달러 전략협력: 300mm SiC 공동개발, 20% 프리미엄 2억 달러 지분투자, 1억 2,500만 달러 NRE 선급. 울프스피드는 2027년 만기 선순위 채권 7억 2,370만 달러를 조기 상환해 연 이자 약 1억 달러를 절감(혼합금리 8.3%→4.0%)."
-   },
-   "signal": {
-    "en": "Deal-driven inflow (Micron stake)",
-    "ko": "딜 기반 유입(마이크론 지분)"
    }
   },
   {
@@ -725,10 +589,6 @@
    "note": {
     "en": "Top Nasdaq 100 gainer",
     "ko": "나스닥 100 최상위 상승"
-   },
-   "signal": {
-    "en": "AI interconnect inflow",
-    "ko": "AI 인터커넥트 유입"
    }
   },
   {
@@ -737,11 +597,7 @@
    "price": "—",
    "change": "+12.77%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Semiconductor inflow",
-    "ko": "반도체 유입"
-   }
+   "note": ""
   },
   {
    "ticker": "HOOD",
@@ -752,10 +608,6 @@
    "note": {
     "en": "Reason not confirmed (retail/crypto sympathy — unverified)",
     "ko": "상승 사유 미확인(가상자산·리테일 랠리 동조로 추정 — 미검증)"
-   },
-   "signal": {
-    "en": "Retail / crypto beta",
-    "ko": "리테일·가상자산 베타"
    }
   },
   {
@@ -767,10 +619,6 @@
    "note": {
     "en": "About $350B of market value added · $51.96B turnover · short covering after falling 40%+ from the Oct 6 high",
     "ko": "시가총액 약 3,500억 달러 증가 · 거래대금 519.6억 달러 · 10월 6일 고점 대비 40% 이상 빠진 뒤의 숏커버"
-   },
-   "signal": {
-    "en": "Short covering — policy relief",
-    "ko": "숏커버 — 규제 불확실성 해소"
    }
   },
   {
@@ -779,11 +627,7 @@
    "price": "$507.18",
    "change": "+11.60%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Semiconductor beta",
-    "ko": "반도체 동조"
-   }
+   "note": ""
   },
   {
    "ticker": "MPWR",
@@ -791,11 +635,7 @@
    "price": "—",
    "change": "+11.38%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Analog semis inflow",
-    "ko": "아날로그 반도체 유입"
-   }
+   "note": ""
   },
   {
    "ticker": "STX",
@@ -803,11 +643,7 @@
    "price": "—",
    "change": "+11.14%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "AI storage inflow",
-    "ko": "AI 저장장치 유입"
-   }
+   "note": ""
   },
   {
    "ticker": "MRVL",
@@ -815,11 +651,7 @@
    "price": "—",
    "change": "+11.02%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Custom AI silicon",
-    "ko": "커스텀 AI 실리콘"
-   }
+   "note": ""
   },
   {
    "ticker": "COHR",
@@ -827,11 +659,7 @@
    "price": "—",
    "change": "+10.96%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Optics inflow",
-    "ko": "광통신 유입"
-   }
+   "note": ""
   },
   {
    "ticker": "LITE",
@@ -839,11 +667,7 @@
    "price": "—",
    "change": "+10.94%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Optics inflow",
-    "ko": "광통신 유입"
-   }
+   "note": ""
   },
   {
    "ticker": "SKYD",
@@ -851,11 +675,7 @@
    "price": "—",
    "change": "+10.60%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Momentum",
-    "ko": "모멘텀"
-   }
+   "note": ""
   },
   {
    "ticker": "BE",
@@ -866,10 +686,6 @@
    "note": {
     "en": "AI power names lifted by the Oracle–FERC pipeline approval",
     "ko": "오라클-FERC 가스관 승인에 AI 전력주 동반 급등"
-   },
-   "signal": {
-    "en": "AI power inflow (FERC pipeline)",
-    "ko": "AI 전력 유입(FERC 가스관)"
    }
   },
   {
@@ -878,11 +694,7 @@
    "price": "—",
    "change": "+9.64%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Crypto beta",
-    "ko": "가상자산 동조"
-   }
+   "note": ""
   },
   {
    "ticker": "MRNA",
@@ -893,10 +705,6 @@
    "note": {
     "en": "52-week high · reason not confirmed",
     "ko": "52주 신고가 · 사유 미확인"
-   },
-   "signal": {
-    "en": "Biotech catalyst",
-    "ko": "바이오 재료"
    }
   },
   {
@@ -905,11 +713,7 @@
    "price": "—",
    "change": "+9.44%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "AI compute beta",
-    "ko": "AI 컴퓨팅 동조"
-   }
+   "note": ""
   },
   {
    "ticker": "INTC",
@@ -917,11 +721,7 @@
    "price": "—",
    "change": "+9.22%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Semis restructuring",
-    "ko": "반도체 구조조정 기대"
-   }
+   "note": ""
   },
   {
    "ticker": "ORCL",
@@ -932,10 +732,6 @@
    "note": {
     "en": "Not earnings: FERC approved (5–0) a 17.8-mile New Mexico gas pipeline for OpenAI's 'Project Jupiter' campus (up to $165B).",
     "ko": "실적이 아니라 FERC가 OpenAI용 '프로젝트 주피터' 캠퍼스(최대 1,650억 달러)의 뉴멕시코 17.8마일 가스관을 5-0로 승인한 것이 이유."
-   },
-   "signal": {
-    "en": "Policy catalyst (FERC)",
-    "ko": "정책 재료(FERC)"
    }
   },
   {
@@ -944,11 +740,7 @@
    "price": "—",
    "change": "+3.53%",
    "dir": "up",
-   "note": "",
-   "signal": {
-    "en": "Space",
-    "ko": "우주"
-   }
+   "note": ""
   }
  ],
  "decliners": [
@@ -961,10 +753,6 @@
    "note": {
     "en": "52-week low. Mortgage rates 6.85% (Q3) → 7.5% (Oct) → 7.2% (quarter-end); the median homeownership cost is 44% of median household income (normally 30%).",
     "ko": "52주 신저가. 모기지 평균 6.85%(3Q) → 7.5%(10월) → 7.2%(분기말), 중위 주택 보유비용이 중위 가계소득의 44%(기준 30%)."
-   },
-   "signal": {
-    "en": "Housing outflow",
-    "ko": "주택 자금 이탈"
    }
   },
   {
@@ -973,11 +761,7 @@
    "price": "—",
    "change": "−4.86%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   },
   {
    "ticker": "FICO",
@@ -985,11 +769,7 @@
    "price": "—",
    "change": "−3.78%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   },
   {
    "ticker": "ACN",
@@ -997,11 +777,7 @@
    "price": "—",
    "change": "−3.13%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   },
   {
    "ticker": "GDDY",
@@ -1009,11 +785,7 @@
    "price": "—",
    "change": "−2.74%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   },
   {
    "ticker": "CMG",
@@ -1021,11 +793,7 @@
    "price": "—",
    "change": "−2.45%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   },
   {
    "ticker": "FDS",
@@ -1033,11 +801,7 @@
    "price": "—",
    "change": "−2.38%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   },
   {
    "ticker": "HAS",
@@ -1045,11 +809,7 @@
    "price": "—",
    "change": "−2.33%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   },
   {
    "ticker": "LYV",
@@ -1057,11 +817,7 @@
    "price": "—",
    "change": "−2.28%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   },
   {
    "ticker": "NDSN",
@@ -1069,11 +825,7 @@
    "price": "—",
    "change": "−2.15%",
    "dir": "down",
-   "note": "",
-   "signal": {
-    "en": "Outflow",
-    "ko": "자금 이탈"
-   }
+   "note": ""
   }
  ],
  "decliners_note": {
@@ -1096,10 +848,6 @@
    "note": {
     "en": "Record FQ1-27: revenue $63.61B (+366% y/y), non-GAAP EPS $39.93, non-GAAP gross margin 87.0%; FQ2 guidance $68.0B ±$1.5B / $43.50 ±$1.00, above consensus. The stock fell anyway: CEO Mehrotra named export-control licenses, data-center regulation and financing, and consumer weakness that 'affected the demand outlook'.",
     "ko": "기록적인 FQ1-27: 매출 636.1억 달러(전년비 +366%), non-GAAP EPS 39.93달러, 매출총이익률 87.0%. FQ2 가이던스 680억 달러 ±15억 / 43.50달러 ±1.00로 컨센서스 상회. 그런데도 하락: 메흐로트라 CEO가 수출통제 라이선스, 데이터센터 규제·금융, 소비자 약세가 '수요 전망에 영향을 줬다'고 명시했다."
-   },
-   "signal": {
-    "en": "Guidance risk — watch the first regular session",
-    "ko": "가이던스 리스크 — 첫 정규장 주목"
    }
   }
  ],
@@ -1479,8 +1227,8 @@
    },
    "points": [
     {
-     "en": "Investment read: policy uncertainty has moved from 'direction' to 'speed'. That is friendly for equities (less direction risk) and unfriendly for bonds (more speed risk).",
-     "ko": "투자 함의: 정책 불확실성이 '방향'에서 '속도'로 이동했습니다. 주식에는 우호적(방향 불확실성 감소), 채권에는 비우호적(속도 불확실성)입니다."
+     "en": "Note: policy uncertainty has moved from 'direction' to 'speed'. That is friendly for equities (less direction risk) and unfriendly for bonds (more speed risk).",
+     "ko": "참고: 정책 불확실성이 '방향'에서 '속도'로 이동했습니다. 주식에는 우호적(방향 불확실성 감소), 채권에는 비우호적(속도 불확실성)입니다."
     }
    ],
    "links": [
@@ -1923,11 +1671,7 @@
        "label": "IFM",
        "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
       }
-     ],
-     "signal": {
-      "en": "Infrastructure consolidation — 49% → 100%",
-      "ko": "인프라 단독 소유화 — 49% → 100%"
-     }
+     ]
     },
     {
      "deal": {
@@ -1948,11 +1692,7 @@
        "label": "Warburg Pincus",
        "url": "https://warburgpincus.com/2026/12/16/warburg-pincus-and-the-founding-family-announce-proposed-privatisation-of-orbusneich/"
       }
-     ],
-     "signal": {
-      "en": "Asia take-private at a premium",
-      "ko": "아시아 비공개화 — 프리미엄"
-     }
+     ]
     },
     {
      "deal": {
@@ -1969,11 +1709,7 @@
        "label": "Buyout Desk",
        "url": "https://www.buyoutdesk.com/deals/enlight-agrees-to-acquire-eef-from-omnes-2026-12-17"
       }
-     ],
-     "signal": {
-      "en": "Renewables ownership transfer",
-      "ko": "재생에너지 소유권 이전"
-     }
+     ]
     },
     {
      "deal": {
@@ -1993,11 +1729,7 @@
        "label": "Buyout Desk",
        "url": "https://www.buyoutdesk.com/deals/carlyle-agrees-to-acquire-clevr-from-volpi-capital-2026-12-17"
       }
-     ],
-     "signal": {
-      "en": "Industrial AI / automation add-on",
-      "ko": "산업 AI·자동화 add-on"
-     }
+     ]
     },
     {
      "deal": {
@@ -2017,11 +1749,7 @@
        "label": "Buyout Desk",
        "url": "https://www.buyoutdesk.com/deals/altor-agrees-to-acquire-wellma-from-systematic-growth-2026-12-17"
       }
-     ],
-     "signal": {
-      "en": "Healthcare CDMO",
-      "ko": "헬스케어 CDMO"
-     }
+     ]
     },
     {
      "deal": {
@@ -2041,11 +1769,7 @@
        "label": "Buyout Desk",
        "url": "https://www.buyoutdesk.com/deals/mayfair-equity-partners-takes-majority-stake-in-simpleclub-2026-12-17"
       }
-     ],
-     "signal": {
-      "en": "Edtech majority",
-      "ko": "에듀테크 과반"
-     }
+     ]
     },
     {
      "deal": {
@@ -2065,11 +1789,7 @@
        "label": "Buyout Desk",
        "url": "https://www.buyoutdesk.com/deals/infrared-agrees-to-acquire-new-york-wind-portfolio-from-northland-power-2026-12-17"
       }
-     ],
-     "signal": {
-      "en": "U.S. wind infrastructure",
-      "ko": "미국 풍력 인프라"
-     }
+     ]
     },
     {
      "deal": {
@@ -2089,31 +1809,13 @@
        "label": "Buyout Desk",
        "url": "https://www.buyoutdesk.com/deals/la-caisse-acquires-qics-stake-in-renewa-2026-12-17"
       }
-     ],
-     "signal": {
-      "en": "Clean-energy project finance",
-      "ko": "청정에너지 프로젝트 금융"
-     }
+     ]
     }
    ],
    "tape_note": {
     "en": "Smaller Dec 17 tape: TJC's majority stake in OTR Solutions (Summit Partners keeps a minority) and add-ons across healthcare and industrial services.",
     "ko": "추가 12월 17일 테이프(중소형): TJC의 OTR 솔루션즈 과반 인수(서밋파트너스 마이너리티 유지), 헬스케어·산업 서비스 add-on 다수."
    },
-   "patterns": [
-    {
-     "en": "Sole ownership of infrastructure: IFM went from 49% to 100% of Aqualia. With high rates blocking new mega-buyouts, buying in the minority stake you already own is the surest path. €5.7B EV / €449M EBITDA ≈ 12.7x — reasonable with an infrastructure premium.",
-     "ko": "인프라의 '단독 소유화': IFM의 아쿠알리아는 49%→100%입니다. 고금리에 신규 대형 바이아웃이 어려워지자 이미 보유한 소수 지분을 100%로 만드는 것이 가장 확실한 수익 경로가 됐습니다. €57억 기업가치 / EBITDA €4.49억 ≈ 12.7배로 인프라 프리미엄을 감안하면 합리적 구간입니다."
-    },
-    {
-     "en": "Asia take-privates: Warburg's 84% premium for OrbusNeich vs 32% for AsuRa the day before — discounts on Asian mid-cap healthcare are wider, and the seller reinvesting up to 30% aligns interests.",
-     "ko": "아시아 상장사 비공개화: 워버그의 오르버스네이치는 +84% 프리미엄으로 전날 어수라(+32%)보다 훨씬 컸습니다 — 아시아 중소형 헬스케어의 할인 폭이 크고, 매도자(창업가문)가 최대 30%를 재투자해 이해관계를 맞췄습니다."
-    },
-    {
-     "en": "Carve-outs keep repeating: Carlyle–CLEVR (Siemens ecosystem services), after Trimble T&L and Invesivity APT on Dec 16 — 'non-core unit of a big company + industrial AI services'.",
-     "ko": "carve-out·분할 매수의 지속: 칼라일-CLEVR(지멘스 생태계 서비스)가 12월 16일 트림블 T&L·인베지비티 APT에 이어 반복됩니다 — '대기업 비핵심 사업부 + 산업 AI 서비스' 조합."
-    }
-   ],
    "sports": {
     "en": "Blackstone is preparing to put billions of dollars (equity plus debt) into U.S. pro sports franchises in 2027, is in talks for an NBA stake and expects league approval for institutional investors soon; media rights are also a target — 'AI can't replicate live sports'. Apollo is in talks for an NFL minority stake; its sports capital arm has deployed $13 billion since 2025.",
     "ko": "블랙스톤은 2027년 미국 프로스포츠 구단에 수십억 달러(지분+부채)를 배치하려 하며 NBA 구단 지분 인수 협상 중이고, 리그의 기관투자자 승인을 곧 받을 전망입니다. 미디어권리도 타깃으로 \"AI가 라이브 스포츠의 매력을 복제할 수 없다\"는 논리입니다. 아폴로도 NFL 구단 소수지분 협상 중이며 스포츠캐피털은 2025년 설립 후 130억 달러 규모 딜을 집행했습니다."
@@ -2165,10 +1867,6 @@
      "note": {
       "en": "Israeli-founded, New York HQ. Enterprise data security: finding sensitive data and enforcing policy as AI agents access databases.",
       "ko": "이스라엘 창업·뉴욕 본사. 엔터프라이즈 데이터 보안 — AI 에이전트가 데이터베이스에 접속하는 환경에서 민감정보 식별·정책 집행."
-     },
-     "signal": {
-      "en": "AI data security — largest inflow",
-      "ko": "AI 데이터 보안 — 최대 유입"
      }
     },
     {
@@ -2185,10 +1883,6 @@
      "note": {
       "en": "Spend management, AP and procurement-finance automation. ARR $2.5B+, payment volume $350B, 100K+ customers, ~$8B raised to date.",
       "ko": "지출관리·AP·조달 금융 자동화. ARR 25억 달러 이상, 결제볼륨 3,500억 달러, 고객 10만+, 누적 조달 약 80억 달러."
-     },
-     "signal": {
-      "en": "Financial automation",
-      "ko": "금융 자동화"
      }
     },
     {
@@ -2205,10 +1899,6 @@
      "note": {
       "en": "Austin. Directed-energy systems built on its own semiconductors.",
       "ko": "텍사스 오스틴. 자체 반도체 기반 지향성 에너지 시스템."
-     },
-     "signal": {
-      "en": "Defense / directed energy",
-      "ko": "방산·지향성 에너지"
      }
     },
     {
@@ -2222,10 +1912,6 @@
      "note": {
       "en": "Singapore commercial cleaning robots → embodied AI and humanoids.",
       "ko": "싱가포르 상업용 청소 로봇 → 엠바디드 AI·휴머노이드로 확장."
-     },
-     "signal": {
-      "en": "Robotics / embodied AI",
-      "ko": "로보틱스·엠바디드 AI"
      }
     },
     {
@@ -2239,10 +1925,6 @@
      "note": {
       "en": "AI care manager 'Sage' calling and texting patients to close care gaps.",
       "ko": "AI 케어 매니저 'Sage'가 환자에게 전화·문자로 케어 갭 해소."
-     },
-     "signal": {
-      "en": "Digital health",
-      "ko": "디지털 헬스"
      }
     },
     {
@@ -2256,10 +1938,6 @@
      "note": {
       "en": "Oxford spinout. Data-center-native photonic quantum computers.",
       "ko": "옥스퍼드 스핀아웃. 데이터센터 네이티브 광자 양자컴퓨터."
-     },
-     "signal": {
-      "en": "Quantum computing",
-      "ko": "양자컴퓨팅"
      }
     },
     {
@@ -2276,10 +1954,6 @@
      "note": {
       "en": "Payment infrastructure for AI agents.",
       "ko": "AI 에이전트 결제 인프라."
-     },
-     "signal": {
-      "en": "Agent payments",
-      "ko": "에이전트 결제"
      }
     },
     {
@@ -2293,10 +1967,6 @@
      "note": {
       "en": "Recycling retired solar modules with a chemical-free thermo-mechanical process.",
       "ko": "폐태양광 모듈 재활용(무화학 열기계 공정)."
-     },
-     "signal": {
-      "en": "Solar recycling",
-      "ko": "태양광 재활용"
      }
     },
     {
@@ -2310,846 +1980,13 @@
      "note": {
       "en": "LA-based organic condiments, sauces and chips in 10,000 stores.",
       "ko": "LA 유기농 조미료·소스·칩, 10,000개 매장."
-     },
-     "signal": {
-      "en": "Consumer brand",
-      "ko": "소비재 브랜드"
      }
     }
    ],
    "totals": {
     "en": "Totals: recentfunding counted 23 deals on Dec 17 with $301.75M disclosed (mostly small). Tech Startups' top 10 for Dec 16 06:15–Dec 17 06:15 totals $8.65B + €25M — Databricks $4B, Ramp $3B and Cyera $1B are 92.5% of it. Ribbit Capital is raising $1.5B across three funds ($500M each).",
     "ko": "집계: recentfunding 기준 12월 17일 하루 23건, 금액 공개분 3억 175만 달러(소형 다수). Tech Startups의 12/16 06:15~12/17 06:15 상위 10건은 86.5억 달러 + €2,500만으로, 데이터브릭스 40억·Ramp 30억·Cyera 10억이 92.5%를 차지합니다. Ribbit Capital은 3개 펀드로 15억 달러(각 5억)를 모집 중입니다."
-   },
-   "patterns": [
-    {
-     "en": "Security: Cyera ($20B), Irregular ($1.5B, Dec 16), Aurascape (Dec 16) — controlling what AI agents can reach has become its own category, and the most likely PE takeover pool (recurring revenue, regulatory demand, high switching costs).",
-     "ko": "보안: Cyera(200억 달러)·Irregular(15억 달러, 12/16)·Aurascape(12/16) — AI가 데이터에 접근하는 것을 통제하는 시장이 독립 카테고리로 확립됐고, PE 인수 타깃으로 가장 유력한 그룹(반복매출·규제수요·높은 전환비용)입니다."
-    },
-    {
-     "en": "Agent payments and execution: Coinflow, Daytona (Dec 16), Ramp — infrastructure for agents that spend money and run code.",
-     "ko": "에이전트 결제·실행: Coinflow, Daytona(12/16), Ramp — 에이전트가 돈을 쓰고 코드를 실행하는 인프라."
-    },
-    {
-     "en": "Defense and energy hardware: 1AU (directed energy), Solar Materials, ORCA — tied to two certain demand pools: U.S. defense budgets and AI power demand.",
-     "ko": "방산·에너지 하드웨어: 1AU(지향성 에너지), Solar Materials, ORCA — 미국 국방 예산과 AI 전력수요라는 두 확정 수요에 붙은 딜."
-    },
-    {
-     "en": "Fintech VC is back: Ribbit Capital's raise is one signal.",
-     "ko": "핀테크 VC의 복귀 신호: Ribbit Capital의 펀드 레이즈."
-    }
-   ],
-   "targets": [
-    {
-     "en": "Water and renewable infrastructure: Aqualia (IFM), EEF (Enlight), NY wind (Infrared), Renewa (La Caisse) — sole ownership of regulated-return assets at peak rates.",
-     "ko": "물·재생에너지 인프라: 아쿠알리아(IFM), EEF(인라이튼), 뉴욕 풍력(인프라레드), 리뉴아(라카이스) — 금리 고점에서 규제수익 자산의 단독 소유화가 반복."
-    },
-    {
-     "en": "Industrial automation and industrial AI services: CLEVR (Carlyle), AHEAD (Leonard Green, Dec 16) — backlogs survive a slowdown.",
-     "ko": "산업 자동화·산업 AI 서비스: CLEVR(칼라일), AHEAD(레너드그린, 12/16) — 경기 둔화에도 계약 잔고가 남습니다."
-    },
-    {
-     "en": "Healthcare CDMO and medtech: Wellma (Altor), OrbusNeich (Warburg) — regulatory barriers plus an Asia discount.",
-     "ko": "헬스케어 CDMO·의료기기: 웰마(알토르), 오르버스네이치(워버그) — 규제 장벽 + 아시아 할인."
-    },
-    {
-     "en": "Listed AI cybersecurity: Cyera's and Irregular's valuation jumps reprice CRWD, PANW and ZS — and mean PE has to pay up for private security firms.",
-     "ko": "AI 사이버보안 상장사: Cyera·Irregular의 밸류에이션 급등은 상장 보안주(CRWD·PANW·ZS)의 재평가 근거이자, PE가 비상장 보안사를 프리미엄에 인수해야 하는 상황을 뜻합니다."
-    },
-    {
-     "en": "Pro sports and media rights: Blackstone and Apollo — stable cash flow and immunity to AI.",
-     "ko": "프로스포츠·미디어권리: 블랙스톤·아폴로 — 현금흐름 안정성 + AI 내성."
-    }
-   ]
-  },
-  "positioning": {
-   "targets": [
-    {
-     "house": "Deutsche Bank (Binky Chadha)",
-     "target": "9,000",
-     "view": {
-      "en": "Supply and demand (investor demand vs equity supply)",
-      "ko": "수급(투자수요 vs 주식 공급)"
-     }
-    },
-    {
-     "house": "UBS",
-     "target": "8,900",
-     "view": {
-      "en": "Kept target; U.S. equities 'neutral'",
-      "ko": "목표 유지, 다만 미국 주식 '중립'"
-     }
-    },
-    {
-     "house": "Goldman Sachs (Ben Snider)",
-     "target": "8,700",
-     "view": {
-      "en": "2027 EPS +11%, forward P/E 18x; 'no overheated mania, unlike past bull markets'",
-      "ko": "2027 EPS +11%, 선행 P/E 18배. \"과열 광풍이 없다는 점이 과거 강세장과 다르다\""
-     }
-    },
-    {
-     "house": "Morgan Stanley (Mike Wilson)",
-     "target": {
-      "en": "8,700 (12-month)",
-      "ko": "8,700(12개월)"
-     },
-     "view": {
-      "en": "'Correction is ending, year-end rally momentum'; downside 7,100–7,300; buy quality cyclicals",
-      "ko": "\"조정이 끝나가고 연말 랠리 모멘텀\", 하방 7,100~7,300, 퀄리티 경기순환주 비중 확대"
-     }
-    },
-    {
-     "house": "Barclays",
-     "target": "8,700",
-     "view": "—"
-    },
-    {
-     "house": "HSBC (Nicole Inui)",
-     "target": "8,500",
-     "view": {
-      "en": "2027 EPS $425 (+16%); likes tech and industrials",
-      "ko": "2027 EPS $425(+16%), 기술·산업 선호"
-     }
-    },
-    {
-     "house": "BofA (Savita Subramanian)",
-     "target": "7,800",
-     "view": {
-      "en": "EPS +14%; aging retirees drain equity demand",
-      "ko": "EPS +14%. 고령화로 인한 은퇴자 유출이 주식 수요를 약화"
-     }
-    },
-    {
-     "house": "JPMorgan (Dubravko Lakos-Bujas)",
-     "target": "7,700",
-     "view": {
-      "en": "'Monetary policy is the biggest risk to our equity outlook'; bear case another 10% decline. Cut from 8,200",
-      "ko": "\"통화정책이 주식 전망의 최대 리스크\", \"AI 테마도 새 리스크와 성장통\". 추가 10% 하락(약세장) 가능성. 8,200 → 7,700 하향"
-     }
-    },
-    {
-     "house": {
-      "en": "Median of 42 analysts",
-      "ko": "애널리스트 42인 중위값"
-     },
-     "target": "8,150",
-     "view": "—"
-    }
-   ],
-   "targets_note": {
-    "en": "Goldman's Dec 18 note: 12-month S&P 500 target 8,700 (+13.7%), 3-month 8,000 / 6-month 8,300, 10-year yield 5% → 4.5% — betting on stocks up and bonds up together. Its economics team raised the 12-month recession probability from 15% to 20% and cut 2027 GDP to 2%.",
-    "ko": "골드만의 12월 18일 노트: S&P 500 12개월 목표 8,700(+13.7%), 3개월 8,000 / 6개월 8,300, 10년물 5%→4.5% 전망 — 주식 상승과 채권 강세를 동시에 베팅. 같은 골드만 경제팀은 12개월 침체확률을 15%→20%로 올리고 2027년 GDP를 2%로 낮췄습니다."
-   },
-   "rates": [
-    {
-     "house": "Goldman / HSBC",
-     "view": {
-      "en": "1 hike (Jan or Mar), then hold. Goldman: 2027 GDP 2%, 20% recession odds.",
-      "ko": "1회 25bp(1월 또는 3월) 후 정지. 골드만: 2027 GDP 2%, 침체확률 20%."
-     }
-    },
-    {
-     "house": "JPMorgan",
-     "view": {
-      "en": "2 hikes (Jan, Mar) → 4.50–4.75%; 10-year 4.95% at year-end; EUR/USD 1.05.",
-      "ko": "2회(1월·3월) → 4.50~4.75%. 10년물 연말 4.95%, EUR/USD 1.05."
-     }
-    },
-    {
-     "house": "Morgan Stanley",
-     "view": {
-      "en": "3 hikes (Jan, Mar, Apr) → 4.75–5.00%; 10-year 5.1%; DXY 107–108.",
-      "ko": "3회(1·3·4월) → 4.75~5.00%. 10년물 5.1%, DXY 107~108."
-     }
-    },
-    {
-     "house": {
-      "en": "Citi / BofA survey",
-      "ko": "씨티·BofA 서베이"
-     },
-     "view": {
-      "en": "59% expect hikes done within Q1.",
-      "ko": "응답자 59%가 1분기 내 인상 종료."
-     }
-    }
-   ],
-   "bullets": [
-    {
-     "en": "AI credit is becoming the bottleneck: Deutsche Bank puts BB-rated data-center project-finance spreads near 367bp, an average cost of capital of about 10%. JPMorgan's capital-goods team cut 2027 data-center growth by ~20%. West Virginia's Monarch Compute Campus halted construction for lack of funds; Siemens Energy turbine reservations expired.",
-     "ko": "AI 크레딧이 병목이 되고 있습니다: 도이체방크 기준 BB등급 데이터센터 프로젝트 파이낸싱 스프레드 약 367bp, 평균 자본비용 약 10%. JP모건 자본재팀은 2027년 데이터센터 성장 전망을 약 20% 하향했습니다. 웨스트버지니아 모나크 컴퓨트 캠퍼스는 자금 부족으로 공사 중단, 지멘스에너지 터빈 예약계약 만료."
-    },
-    {
-     "en": "Oracle shows the problem in numbers: FQ2 revenue $22.09B (+37.6%), OCI $10.04B (+146%), RPO $638B (+$115B), capex $30.82B → free cash flow −$24.42B; lease liabilities $53B plus future lease commitments $263B; $15.7B of Nvidia vendor financing. The stock rose 6.44% on FERC's pipeline approval, not earnings; Goldman (Gabriela Borges) keeps Buy and cuts the target $206 → $184.",
-     "ko": "오라클의 숫자가 문제를 다 보여줍니다: FQ2 매출 220.9억 달러(+37.6%), OCI 100.4억(+146%), RPO 6,380억(+1,150억), 분기 capex 308.2억 → FCF -244.2억 달러, 리스부채 530억 + 미래 리스약정 2,630억, 엔비디아 벤더파이낸싱 157억. 오늘 상승(+6.44%)은 실적이 아니라 FERC 가스관 승인 덕이고, 골드만(가브리엘라 보르헤스)은 매수 유지·목표가 $206→$184 하향."
-    },
-    {
-     "en": "Anthropic's first coverage: Morgan Stanley and JPMorgan Overweight at $175, Citi Buy $185, Goldman Buy $164, Bernstein Outperform $140 — mostly 10–13x 2028 EV/sales. Basis: $81B ARR (Oct 2026), 11,900+ customers spending $100K+, ~15x revenue per compute dollar vs 2023. Risk: $58.8–66.1B FCF burn in 2027. (Second-hand aggregation; original reports not read.)",
-     "ko": "앤스로픽 첫 커버리지: 모건스탠리·JP모건 아웃퍼폼 $175, 씨티 매수 $185, 골드만 매수 $164, 번스타인 아웃퍼폼 $140 — 대부분 2028년 EV/Sales 10~13배 기준. 근거: 2026년 10월 ARR 810억 달러, 10만 달러 이상 지출 대형고객 11,900개+, 컴퓨트 1달러당 매출 2023년 대비 약 15배. 리스크: 2027년 FCF 소진 588억~661억 달러. (2차 집계 기준, 원문 리포트 미확인)"
-    },
-    {
-     "en": "Retail is still bearish: WSB sentiment −0.30 (bearish; 200 posts, 2,358 comments) and Preston Analytics 32 (bearish); NVDA 65% positive mentions −17%, MU mentions +74~184% before earnings, MRNA +2,200%, WOLF +1,000%. Top post: 'I was tempted to buy but didn't, did you?' (28K upvotes) — after a +3.2% day, retail feels FOMO, not conviction.",
-     "ko": "개인 심리는 여전히 약세: WSB 종합 심리 -0.30(약세, 200글·2,358댓글), Preston Analytics 32(약세). NVDA 65% 긍정·멘션 -17%, MU 멘션 +74~184%(실적 전), MRNA +2,200%, WOLF +1,000%. 최상위 글은 \"사고 싶었는데 안 샀다. 너는 샀나?\"(업보트 2.8만) — +3.2% 급등 뒤 개인은 확신보다 소외 불안(FOMO)을 느끼고 있습니다."
-    }
-   ],
-   "note": {
-    "en": "BofA FMS, Citi EMP and bank rate forecasts are from Unhidea's 'Investment Banking Daily, Dec 17' (second-hand aggregation; original bank notes not read). Reddit access was blocked (403); sentiment and mention data come from public API aggregators (MarketGrep, Preston Analytics, ChartExchange, ApeWisdom, SentiStream) as of Dec 17 22:15 UTC.",
-    "ko": "BofA FMS·씨티 EMP·은행 금리 전망은 Unhidea 'Investment Banking Daily 12/17' 정리 자료 기준(2차 집계, 은행 원문 미확인). 레딧 직접 접속은 403 차단되어 심리·멘션 데이터는 공개 API 집계 서비스(MarketGrep, Preston Analytics, ChartExchange, ApeWisdom, SentiStream)의 12/17 22:15 UTC 스냅샷입니다."
    }
-  }
- },
- "investors": {
-  "intro": {
-   "en": "The ten below are ranked with public, verifiable data only: Q3 2026 Form 13F filings (the latest, mostly filed Nov 16, 2026) and 13F-basket returns price-marked from Jan 1 to Dec 17, 2026 by Mavefund and similar filing-based trackers. These are not the funds' official returns: a 13F leaves out short positions, cash, bonds, non-U.S. shares and trades inside the quarter, and it is a quarter-end snapshot filed up to 45 days later. Private accounts are not visible, so two individual champions are included on their documented contest records instead.",
-   "ko": "아래 10인은 공개적으로 검증 가능한 자료만으로 정리했습니다: 2026년 3분기 Form 13F 공시(최신, 대부분 2026년 11월 16일 제출)와 Mavefund 등 공시 기반 트래커가 2026년 1월 1일~12월 17일로 가격을 매긴 13F 바스켓 수익률입니다. 펀드의 공식 수익률이 아닙니다. 13F에는 공매도·현금·채권·비미국 주식·분기 중 매매가 빠지고, 분기 말 스냅샷이 최대 45일 늦게 공개됩니다. 비공개 계좌는 볼 수 없으므로, 개인 챔피언 2인은 공식 대회 기록으로 대신했습니다."
-  },
-  "list": [
-   {
-    "rank": 1,
-    "name": "David Tepper",
-    "firm": "Appaloosa Management",
-    "style": {
-     "en": "Opportunistic / macro, concentrated",
-     "ko": "기회주의·매크로, 집중"
-    },
-    "ytd": "+40.4%",
-    "ytd_note": {
-     "en": "13F basket, Jan 1 – Dec 17, 2026 (Mavefund); S&P 500 +5.1%",
-     "ko": "13F 바스켓, 2026년 1월 1일~12월 17일(마베펀드). S&P 500 +5.1%"
-    },
-    "holdings": "MU 17.6% · AMZN 14.7% · TSM 9.5% · SPCX 7.4% · UBER 6.6%",
-    "why": {
-     "en": "AI memory (HBM) shortage, AWS cloud growth and TSMC's near-monopoly in leading-edge foundry. He added MU on the Q3 dip while trimming AMZN and TSM.",
-     "ko": "AI 메모리(HBM) 부족, AWS 클라우드 성장, TSMC의 첨단 파운드리 독점. 3분기 조정에서 MU를 늘리고 AMZN·TSM을 줄였습니다."
-    },
-    "traits": {
-     "en": "Only 24 positions and $7.6B in the 13F, top five more than 55% of the book; 4 of the last 5 years beat the S&P 500 on this basket.",
-     "ko": "13F 기준 24개 종목·76억 달러로 상위 5개가 북의 55% 이상. 최근 5년 중 4년 S&P 500을 앞섰습니다."
-    },
-    "watch": {
-     "en": "Memory is cyclical — a turn in DRAM/HBM pricing hits the largest position hardest.",
-     "ko": "메모리는 사이클 업종 — DRAM·HBM 가격이 꺾이면 최대 비중 종목이 가장 크게 맞습니다."
-    },
-    "signal": {
-     "en": "Strongest AI-memory direction of the year",
-     "ko": "올해 가장 강한 AI 메모리 방향"
-    }
-   },
-   {
-    "rank": 2,
-    "name": "Philippe Laffont",
-    "firm": "Coatue Management",
-    "style": {
-     "en": "Growth / technology, concentrated",
-     "ko": "성장·기술주, 집중"
-    },
-    "ytd": "+37.7%",
-    "ytd_note": {
-     "en": "13F basket, Jan 1 – Dec 17, 2026 (Mavefund)",
-     "ko": "13F 바스켓, 2026년 1월 1일~12월 17일(마베펀드)"
-    },
-    "holdings": "TSM 7.9% · MU 6.4% · MSFT 6.1% · META 6.0% · LRCX 6.0%",
-    "why": {
-     "en": "A full-stack AI infrastructure bet: foundry, memory, equipment and cloud. In Q3 he added 120% to MSFT and 79% to META.",
-     "ko": "풀스택 AI 인프라 베팅: 파운드리·메모리·장비·클라우드. 3분기에 MSFT를 120%, META를 79% 늘렸습니다."
-    },
-    "traits": {
-     "en": "Diversified across 10–15 AI-linked leaders rather than one stock; high turnover as the AI cycle rotates.",
-     "ko": "한 종목보다 AI 연관 10~15개 리더에 분산, AI 사이클이 돌 때마다 회전율이 높습니다."
-    },
-    "watch": {
-     "en": "All the names move with AI capital spending — hyperscaler capex headlines hit the whole book.",
-     "ko": "모든 종목이 AI 설비투자와 함께 움직입니다 — 하이퍼스케일러 capex 뉴스가 북 전체에 영향을 줍니다."
-    },
-    "signal": {
-     "en": "Full-stack AI infrastructure inflows",
-     "ko": "AI 인프라 풀스택 유입"
-    }
-   },
-   {
-    "rank": 3,
-    "name": "Ken Griffin",
-    "firm": "Citadel Advisors",
-    "style": {
-     "en": "Multi-strategy, market-neutral, quant",
-     "ko": "멀티전략·시장중립·퀀트"
-    },
-    "ytd": "+16.1%",
-    "ytd_note": {
-     "en": "13F US long book, 1 year to Dec 17, 2026 (ExoStocks); firm-wide flagship return estimates around +28% on some trackers (unverified)",
-     "ko": "13F 미국 롱 북, 2026년 12월 17일까지 1년(엑소스톡스). 회사 전체 대표 펀드 수익률은 일부 트래커에서 약 +28% 추정(미검증)"
-    },
-    "holdings": "IVV 6.2% · MSFT 1.7% · NVDA 1.5% · SPY 1.4% · MA 1.2% · AAPL 0.8% · META 0.7%",
-    "why": {
-     "en": "Thousands of small hedged positions rather than a bet on one theme. Q3 added to MSFT (+55%), MA (+161%) and META (+64%), opened ARKK and a memory ETF (DRAM), and kept small MU and INTC stakes — while trimming IVV, NVDA and AAPL.",
-     "ko": "한 테마에 베팅하기보다 수천 개의 작고 헤지된 포지션을 굴립니다. 3분기에 MSFT(+55%)·MA(+161%)·META(+64%)를 늘리고 ARKK·메모리 ETF(DRAM)에 신규 진입, MU·INTC 소량 보유를 유지하는 한편 IVV·NVDA·AAPL은 줄였습니다."
-    },
-    "traits": {
-     "en": "6,400+ positions worth about $180B in the 13F; top 10 only 15.6% of the book. The 13F shows only the U.S. long slice of a fund that also runs shorts, macro and commodities.",
-     "ko": "13F에 6,400개 이상 포지션 약 1,800억 달러, 상위 10개가 15.6%뿐. 13F는 공매도·매크로·원자재까지 굴리는 펀드의 미국 롱 조각만 보여 줍니다."
-    },
-    "watch": {
-     "en": "Impossible to copy from a 13F — the edge is speed and hedging, not the disclosed holdings.",
-     "ko": "13F로 따라 하기 불가능 — 우위는 속도와 헤지이지 공시된 종목이 아닙니다."
-    },
-    "signal": {
-     "en": "Market-neutral — broad, hedged exposure",
-     "ko": "시장중립 — 광범위·헤지 노출"
-    }
-   },
-   {
-    "rank": 4,
-    "name": "Cathie Wood",
-    "firm": "ARK Invest",
-    "style": {
-     "en": "Innovation / long-duration growth",
-     "ko": "혁신·장기 성장"
-    },
-    "ytd": "+29.5%",
-    "ytd_note": {
-     "en": "13F basket, Jan 1 – Dec 17, 2026 (Mavefund)",
-     "ko": "13F 바스켓, 2026년 1월 1일~12월 17일(마베펀드)"
-    },
-    "holdings": "TSLA 11.1% (ARKK) · SPCX 9.3% · TEM (Tempus AI)",
-    "why": {
-     "en": "Robotaxis, space/Starlink and AI genomics — companies whose profit is years away. ARK models Tesla at $4,400 a share by 2031, with robotaxis the majority of the value.",
-     "ko": "로보택시, 우주·스타링크, AI 유전체 — 이익이 수년 뒤에 나오는 기업들. ARK는 2031년 테슬라를 주당 4,400달러로 모델링하며 가치 대부분을 로보택시로 봅니다."
-    },
-    "traits": {
-     "en": "Higher upside, far higher concentration and drawdown risk; daily holdings files are public, so the moves are easy to follow.",
-     "ko": "상방은 크지만 집중·낙폭 위험도 훨씬 큽니다. 일별 보유 파일이 공개돼 움직임을 따라가기는 쉽습니다."
-    },
-    "watch": {
-     "en": "Long-duration stocks fall hardest when yields rise — the 10-year near 5% is the main headwind.",
-     "ko": "장기 성장주는 금리가 오를 때 가장 크게 빠집니다 — 10년물 5% 근접이 최대 역풍."
-    },
-    "signal": {
-     "en": "High-beta innovation; high drawdown risk",
-     "ko": "고베타 혁신 — 낙폭 위험 큼"
-    }
-   },
-   {
-    "rank": 5,
-    "name": "Stanley Druckenmiller",
-    "firm": "Duquesne Family Office",
-    "style": {
-     "en": "Macro, concentrated, flexible",
-     "ko": "매크로, 집중, 유연"
-    },
-    "ytd": "+23.9%",
-    "ytd_note": {
-     "en": "13F basket, Jan 1 – Dec 17, 2026 (Mavefund); Dragon Hill's filing model +13.3% to Dec 16",
-     "ko": "13F 바스켓, 2026년 1월 1일~12월 17일(마베펀드). 드래곤힐 공시 모델 +13.3%(12/16까지)"
-    },
-    "holdings": "NTRA 29.3% · STX 7.1% · AMZN 4.3% · FOXA 4.3% · YPF 4.0%",
-    "why": {
-     "en": "Let winner Natera run, tripled Seagate (AI data storage) and added Amazon (AWS). In November 2026 he said he is 'basically staying away' from stocks to preserve capital, prefers AI use cases over infrastructure, and warned about the second half of 2027.",
-     "ko": "승자 나테라를 계속 들고 갔고, 씨게이트(AI 데이터 저장)를 3배로 늘리고 아마존(AWS)을 추가했습니다. 2026년 11월에는 자본 보전을 위해 \"주식에서 사실상 벗어나 있다\"고 말하며 인프라보다 AI 활용 사례를 선호하고 2027년 하반기를 경고했습니다."
-    },
-    "traits": {
-     "en": "65 positions, US long book only $4.1B — the 13F misses most of the bond, currency and short trades that drive a macro fund.",
-     "ko": "65개 종목, 미국 롱 북 41억 달러 — 매크로 펀드를 움직이는 채권·환율·공매도 대부분은 13F에 안 나옵니다."
-    },
-    "watch": {
-     "en": "His 13F shows conviction but not timing; the macro calls cannot be read from it.",
-     "ko": "13F는 확신을 보여 줄 뿐 타이밍은 알려 주지 않습니다. 매크로 판단은 읽을 수 없습니다."
-    },
-    "signal": {
-     "en": "Concentrated healthcare + storage; cautious on 2H 2027",
-     "ko": "헬스케어·저장장치 집중, 2027 하반기 경계"
-    }
-   },
-   {
-    "rank": 6,
-    "name": "Chris Hohn",
-    "firm": "TCI Fund Management",
-    "style": {
-     "en": "Quality compounders, concentrated activist",
-     "ko": "퀄리티 복리 성장주, 집중 행동주의"
-    },
-    "ytd": "+3.3%",
-    "ytd_note": {
-     "en": "Filing-based model return Jan 1 – Dec 16, 2026 (Dragon Hill); 1-year basket +7.3% (Stockcircle)",
-     "ko": "공시 기반 모델 수익률 2026년 1월 1일~12월 16일(드래곤힐). 1년 바스켓 +7.3%(스탁서클)"
-    },
-    "holdings": "GE 29.8% · V 22.0% · MCO 13.1% · SPGI 11.2% · CP 7.6% · GOOG 6.9%",
-    "why": {
-     "en": "Wide-moat businesses with pricing power, run for decades: jet engines (GE Aerospace), the payment rail (Visa), ratings and data (Moody's, S&P Global), railroads and Alphabet. Q3 added MLM (+37%), VMC (+13%) and Alphabet (+1.3%) — a materials/construction hedge.",
-     "ko": "가격 결정력 있는 넓은 해자 기업을 장기 보유: 항공엔진(GE 에어로스페이스), 결제망(비자), 신용평가·데이터(무디스·S&P 글로벌), 철도, 알파벳. 3분기에는 소재·건설(MLM +37%, VMC +13%)과 알파벳(+1.3%)을 늘렸습니다."
-    },
-    "traits": {
-     "en": "Only 12 positions, top 5 83.7%, top 10 98.6% — one of the most concentrated large books on file; holds names for years (Moody's since 2015 or earlier).",
-     "ko": "12개 종목, 상위 5개 83.7%, 상위 10개 98.6% — 공시된 대형 북 중 가장 집중된 편. 무디스는 2015년 이전부터 보유할 정도로 장기 보유."
-    },
-    "watch": {
-     "en": "A flat 2026 for the basket shows concentrated quality can lag a momentum year.",
-     "ko": "바스켓이 2026년 정체된 것은 집중형 퀄리티가 모멘텀 강세장에서 뒤처질 수 있음을 보여 줍니다."
-    },
-    "signal": {
-     "en": "Quality compounders — steady, concentrated",
-     "ko": "퀄리티 복리 — 꾸준하고 집중"
-    }
-   },
-   {
-    "rank": 7,
-    "name": "Warren Buffett",
-    "firm": "Berkshire Hathaway",
-    "style": {
-     "en": "Value / quality allocator",
-     "ko": "가치·퀄리티 배분"
-    },
-    "ytd": "+2.5%",
-    "ytd_note": {
-     "en": "13F basket, Jan 1 – Dec 17, 2026 (Mavefund); S&P 500 +5.1%",
-     "ko": "13F 바스켓, 2026년 1월 1일~12월 17일(마베펀드). S&P 500 +5.1%"
-    },
-    "holdings": "AAPL 25% · AXP 15.2% · GOOGL 12% · KO 11.3% · BAC 8.2%",
-    "why": {
-     "en": "Brands and franchises bought at a reasonable price — Apple's ecosystem, American Express's closed loop, Coca-Cola's distribution and Google's search monopoly — held with little trading.",
-     "ko": "합리적 가격의 브랜드·프랜차이즈 — 애플 생태계, 아멕스 폐쇄형 결제망, 코카콜라 유통, 구글 검색 독점 — 매매를 거의 하지 않고 보유."
-    },
-    "traits": {
-     "en": "30 positions worth $304B in the 13F, top 5 about 72%; 3 of 5 years beat the S&P 500. A 2026 laggard as mega-cap tech and memory led.",
-     "ko": "13F 기준 30개 종목 3,040억 달러, 상위 5개 약 72%. 5년 중 3년 S&P 500을 앞섰고, 2026년에는 대형 테크·메모리가 이끄는 장에서 뒤처졌습니다."
-    },
-    "watch": {
-     "en": "The 13F omits Berkshire's insurance float, wholly owned businesses and cash pile — most of the company.",
-     "ko": "13F에는 버크셔의 보험 플로트, 100% 자회사, 현금이 빠져 있습니다 — 회사의 대부분입니다."
-    },
-    "signal": {
-     "en": "Defensive value — lagged the 2026 AI rally",
-     "ko": "방어적 가치 — 2026 AI 랠리에서 뒤처짐"
-    }
-   },
-   {
-    "rank": 8,
-    "name": "Bill Ackman",
-    "firm": "Pershing Square",
-    "style": {
-     "en": "Concentrated activist",
-     "ko": "집중 행동주의"
-    },
-    "ytd": "−5.3%",
-    "ytd_note": {
-     "en": "13F basket, Jan 1 – Dec 17, 2026 (Mavefund); S&P 500 +5.1%",
-     "ko": "13F 바스켓, 2026년 1월 1일~12월 17일(마베펀드). S&P 500 +5.1%"
-    },
-    "holdings": "PS 33.5% · UBER 7.6% · AMZN 6.9% · MSFT 6.8% · META 6.7%",
-    "why": {
-     "en": "A handful of simple, predictable businesses where Pershing can push for change: its own listed vehicle (PS), Uber's network, Amazon's logistics, Microsoft's cloud and Meta's ads.",
-     "ko": "퍼싱이 변화를 요구할 수 있는 단순하고 예측 가능한 소수 기업: 자사 상장 차량(PS), 우버 네트워크, 아마존 물류, 마이크로소프트 클라우드, 메타 광고."
-    },
-    "traits": {
-     "en": "16 positions, top 5 about 61% — very concentrated. 2026 was a weak year for the disclosed basket (1 of 5 years beat the S&P), a reminder that conviction can be early or wrong.",
-     "ko": "16개 종목, 상위 5개 약 61% — 매우 집중. 2026년 공시 바스켓은 부진했습니다(5년 중 1년만 S&P 상회). 확신이 이르거나 틀릴 수 있음을 보여 줍니다."
-    },
-    "watch": {
-     "en": "Activist positions often carry private upside (takeovers, spin-offs) that a 13F snapshot cannot show.",
-     "ko": "행동주의 포지션에는 인수·분할 같은 비공개 상방이 숨어 있지만 13F에는 보이지 않습니다."
-    },
-    "signal": {
-     "en": "Concentrated activist — 2026 basket outflow",
-     "ko": "집중 행동주의 — 2026 바스켓 부진"
-    }
-   },
-   {
-    "rank": 9,
-    "name": "Mark Minervini",
-    "firm": "Independent trader · Minervini Private Access",
-    "style": {
-     "en": "Growth-stock swing trading (SEPA / VCP)",
-     "ko": "성장주 스윙 매매(SEPA·VCP)"
-    },
-    "ytd": {
-     "en": "Record",
-     "ko": "기록"
-    },
-    "ytd_note": {
-     "en": "Two-time U.S. Investing Championship winner: 1997 (155%) and 2021 ($1M+ stock division, +334.8%, a record at the time). Individual account, 2026 return not publicly filed.",
-     "ko": "미국 투자선수권 2회 우승: 1997년(+155%), 2021년(100만 달러+ 주식 부문 +334.8%, 당시 기록). 개인 계좌라 2026년 수익률 공시 없음."
-    },
-    "holdings": {
-     "en": "Not public (no 13F) — trades are disclosed only as education",
-     "ko": "비공개(13F 없음) — 매매는 교육용으로만 공개"
-    },
-    "why": {
-     "en": "Buys growth stocks breaking out of a volatility-contraction pattern (VCP) into a stage-2 uptrend, with strict 5–8% stops and an average holding of weeks.",
-     "ko": "변동성 수축 패턴(VCP)을 뚫고 2단계 상승 추세에 들어선 성장주를 5~8% 엄격한 손절로 매수해 수 주 보유합니다."
-    },
-    "traits": {
-     "en": "SEPA: trend, fundamentals (EPS acceleration), a low-risk entry and position sizing that limits any loss to a small percentage of the account. The 2025 USIC $1M enhanced-growth winner (Bob Weissman, +115.4%) was listed with Minervini Private Access.",
-     "ko": "SEPA: 추세, 실적(EPS 가속), 저위험 진입, 계좌의 작은 비율로 손실을 제한하는 비중 관리. 2025년 USIC 100만 달러+ enhanced growth 우승자(밥 와이스먼, +115.4%)가 Minervini Private Access 소속으로 기재됐습니다."
-    },
-    "watch": {
-     "en": "High turnover and concentrated growth bets make 30–50% drawdowns normal; not a buy-and-hold method.",
-     "ko": "회전율이 높고 집중 성장주 베팅이라 30~50% 낙폭이 흔합니다. 장기 보유 방식이 아닙니다."
-    },
-    "signal": {
-     "en": "Momentum swing — rules > picks",
-     "ko": "모멘텀 스윙 — 종목보다 규칙"
-    }
-   },
-   {
-    "rank": 10,
-    "name": "Kristjan Kullamägi",
-    "firm": "Qullamaggie · independent",
-    "style": {
-     "en": "Momentum breakouts, swing and parabolic trades",
-     "ko": "모멘텀 돌파·스윙·포물선 매매"
-    },
-    "ytd": {
-     "en": "Record",
-     "ko": "기록"
-    },
-    "ytd_note": {
-     "en": "Turned about $5,000 into a peak of around $100 million (documented in Market Wizards: The Next Generation); 2026 return not public",
-     "ko": "약 5,000달러를 약 1억 달러 정점까지 불린 트레이더(《마켓 위저즈: 넥스트 제너레이션》 수록). 2026년 수익률 비공개"
-    },
-    "holdings": {
-     "en": "Not public (no 13F) — 1,228 documented trades on his public playbook",
-     "ko": "비공개(13F 없음) — 공개 플레이북에 1,228건 매매 기록"
-    },
-    "why": {
-     "en": "Buys the fastest-moving stocks on breakout from a 10/20-day moving average or opening range, holds winners for weeks and cuts losers the same day (5–6% average daily range names, episodic pivots, parabolics).",
-     "ko": "10·20일 이동평균 또는 시가 범위를 돌파하는 가장 빠른 종목을 매수해 승자는 몇 주 보유, 패자는 당일 손절합니다(일 변동폭 5~6% 이상, 에피소딕 피벗, 포물선 구간)."
-    },
-    "traits": {
-     "en": "A handful of positions, 15–25% each, with cash when no setup appears; the whole edge is in the stop-loss and letting winners run.",
-     "ko": "소수 포지션(각 15~25%)과 셋업이 없을 때의 현금. 우위의 전부는 손절과 승자 보유에서 나옵니다."
-    },
-    "watch": {
-     "en": "2026's leaders were often overextended; buying after a 20% gap-up is where copycats lose.",
-     "ko": "2026년 주도주는 과열 상태가 많았고, 20% 갭업 뒤 추격 매수가 모방자들이 잃는 지점입니다."
-    },
-    "signal": {
-     "en": "Fastest breakouts — highest turnover",
-     "ko": "가장 빠른 돌파 — 최고 회전율"
-    }
-   }
-  ],
-  "note": {
-   "en": "Also documented this year: Jane Street (+39.2% 13F basket), Renaissance Technologies (+33.2%), D.E. Shaw (+24.3%) and Ray Dalio/Bridgewater (+23.5%) — Mavefund's Jan 1 – Dec 17, 2026 basket tracker. 2026 U.S. Investing Championship leaders include Martin Luk (+969.8% winner in 2025; +2,115.4% through Oct 2026) and Tom Doub (+1,038% through Aug 2026) — small accounts, verified by the organiser against brokerage statements, not a product you can buy. Past performance is not indicative of future results; nothing here is a recommendation.",
-   "ko": "2026년 추가 기록: 제인 스트리트(+39.2% 13F 바스켓), 르네상스 테크놀로지(+33.2%), D.E. Shaw(+24.3%), 레이 달리오/브리지워터(+23.5%) — 마베펀드 2026년 1월 1일~12월 17일 바스켓 트래커. 2026 미국 투자선수권 리더는 마틴 룩(2025년 +969.8% 우승, 2026년 10월까지 +2,115.4%)과 톰 다웁(2026년 8월까지 +1,038%) — 소액 계좌이며 주최 측이 증권사 명세로 검증한 기록이지 살 수 있는 상품은 아닙니다. 과거 성과가 미래 수익을 보장하지 않으며, 어떤 내용도 추천이 아닙니다."
-  }
- },
- "model_portfolios": {
-  "list": [
-   {
-    "id": "momentum",
-    "style": {
-     "en": "Momentum / swing",
-     "ko": "모멘텀·스윙형"
-    },
-    "inspired": {
-     "en": "Minervini · Kullamägi · Luk",
-     "ko": "미너비니·쿨라마기·룩"
-    },
-    "profile": {
-     "en": "4–6 positions, weeks-long holds, strict stops — the highest-return and highest-risk style",
-     "ko": "4~6개 종목, 수 주 보유, 엄격한 손절 — 수익률도 변동성도 가장 큰 스타일"
-    },
-    "weights": [
-     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "weight": 20
-     },
-     {
-      "ticker": "MU",
-      "name": "Micron",
-      "weight": 15
-     },
-     {
-      "ticker": "ALAB",
-      "name": "Astera Labs",
-      "weight": 15
-     },
-     {
-      "ticker": "MRVL",
-      "name": "Marvell",
-      "weight": 15
-     },
-     {
-      "ticker": "WOLF",
-      "name": "Wolfspeed",
-      "weight": 5
-     },
-     {
-      "ticker": "CASH",
-      "name": {
-       "en": "Cash / waiting for a setup",
-       "ko": "현금·셋업 대기"
-      },
-      "weight": 30
-     }
-    ],
-    "rules": [
-     {
-      "en": "Enter only on a breakout from a VCP or a 10/20-day MA pullback while the stock is above its 200-day line.",
-      "ko": "VCP 돌파 또는 10·20일선 눌림에서, 주가가 200일선 위일 때만 진입."
-     },
-     {
-      "en": "Initial stop 5–8% below entry; never average down; cut the same day if the setup fails.",
-      "ko": "진입가 아래 5~8%에 초기 손절, 물타기 금지, 셋업이 깨지면 당일 손절."
-     },
-     {
-      "en": "Take partial profits into a parabolic run (3–5 days straight up); keep cash when there is no setup.",
-      "ko": "포물선 급등(3~5일 연속 상승)에는 일부 차익 실현, 셋업이 없으면 현금."
-     }
-    ],
-    "risk": {
-     "en": "A single gap can wipe weeks of gains; expect 30%+ drawdowns. Position size as if you could lose 1% of the account per trade.",
-     "ko": "갭 하나로 수 주 수익이 사라질 수 있고 30% 이상 낙폭도 흔합니다. 거래당 계좌의 1%만 잃는다고 가정하고 비중을 정하세요."
-    },
-    "signal": {
-     "en": "High-beta: AI semis + memory, 30% cash buffer",
-     "ko": "고베타: AI 반도체·메모리, 현금 30% 완충"
-    }
-   },
-   {
-    "id": "quality",
-    "style": {
-     "en": "Quality concentrated",
-     "ko": "퀄리티 집중형"
-    },
-    "inspired": {
-     "en": "Chris Hohn · Tepper",
-     "ko": "크리스 혼·테퍼"
-    },
-    "profile": {
-     "en": "6–8 wide-moat leaders, top 5 about 60–80% of the book, held for years",
-     "ko": "넓은 해자의 리더 6~8개, 상위 5개가 60~80%, 수년 보유"
-    },
-    "weights": [
-     {
-      "ticker": "GE",
-      "name": "GE Aerospace",
-      "weight": 20
-     },
-     {
-      "ticker": "V",
-      "name": "Visa",
-      "weight": 15
-     },
-     {
-      "ticker": "SPGI",
-      "name": "S&P Global",
-      "weight": 12
-     },
-     {
-      "ticker": "MCO",
-      "name": "Moody's",
-      "weight": 10
-     },
-     {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "weight": 12
-     },
-     {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "weight": 11
-     },
-     {
-      "ticker": "CASH",
-      "name": {
-       "en": "Cash",
-       "ko": "현금"
-      },
-      "weight": 20
-     }
-    ],
-    "rules": [
-     {
-      "en": "Buy only businesses with a decade of pricing power and high returns on capital; check the free-cash-flow yield against the 10-year Treasury (4.98%).",
-      "ko": "10년 이상 가격 결정력과 높은 자본수익률을 가진 기업만 매수. 10년물 금리(4.98%)와 잉여현금흐름 수익률을 비교."
-     },
-     {
-      "en": "Review once a quarter with the 13F season; sell if the moat or management capital allocation breaks, not on price alone.",
-      "ko": "분기 13F 시즌마다 점검. 가격만으로 팔지 말고 해자나 경영진의 자본 배분이 깨질 때 매도."
-     },
-     {
-      "en": "Cap any single stock at 20–25%; keep 15–20% cash when the 10-year is near 5%.",
-      "ko": "한 종목 최대 20~25%, 10년물이 5% 근처면 현금 15~20%."
-     }
-    ],
-    "risk": {
-     "en": "Concentrated quality can lag for a full year, as 2026 showed for Hohn, Buffett and Ackman's baskets.",
-     "ko": "집중형 퀄리티는 2026년 혼·버핏·애크먼의 바스켓처럼 1년 내내 뒤처질 수도 있습니다."
-    },
-    "signal": {
-     "en": "AI-quality compounders + 20% cash",
-     "ko": "AI·퀄리티 복리주 + 현금 20%"
-    }
-   },
-   {
-    "id": "dividend_tech",
-    "style": {
-     "en": "Dividend + tech mix",
-     "ko": "배당+테크 혼합형"
-    },
-    "inspired": {
-     "en": "Buffett-style core",
-     "ko": "버핏 스타일 코어"
-    },
-    "profile": {
-     "en": "A defensive income base plus a smaller growth sleeve — lower swings, steadier compounding",
-     "ko": "방어적 인컴 기반 + 작은 성장 슬리브 — 낙폭은 작고 복리는 꾸준히"
-    },
-    "weights": [
-     {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "weight": 18
-     },
-     {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "weight": 12
-     },
-     {
-      "ticker": "AXP",
-      "name": "American Express",
-      "weight": 10
-     },
-     {
-      "ticker": "KO",
-      "name": "Coca-Cola",
-      "weight": 10
-     },
-     {
-      "ticker": "JNJ",
-      "name": "Johnson & Johnson",
-      "weight": 8
-     },
-     {
-      "ticker": "SCHD",
-      "name": {
-       "en": "Dividend ETF (proxy for a dividend basket)",
-       "ko": "배당 ETF(배당 바스켓 대용)"
-      },
-      "weight": 15
-     },
-     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "weight": 7
-     },
-     {
-      "ticker": "CASH",
-      "name": {
-       "en": "Cash / short Treasuries",
-       "ko": "현금·단기 국채"
-      },
-      "weight": 20
-     }
-    ],
-    "rules": [
-     {
-      "en": "Start from the dividend and balance-sheet strength (KO, JNJ, AXP, a dividend ETF), then add growth (AAPL, GOOGL, NVDA).",
-      "ko": "배당과 재무건전성(KO·JNJ·AXP·배당 ETF)에서 출발해 성장(AAPL·GOOGL·NVDA)을 얹습니다."
-     },
-     {
-      "en": "Rebalance once a year or when any weight moves more than 5 points from target.",
-      "ko": "연 1회, 또는 목표 비중에서 5%p 이상 벗어날 때 리밸런싱."
-     },
-     {
-      "en": "With the 10-year at 4.98%, short Treasuries are a real alternative to low-yield defensive stocks — keep the 20% cash working.",
-      "ko": "10년물 4.98% 환경에서는 단기 국채가 저수익 방어주의 실제 대안 — 현금 20%도 수익을 내게 운용."
-     }
-    ],
-    "risk": {
-     "en": "Dividend stocks still fall when yields rise; a 20% cash sleeve caps upside in a strong rally.",
-     "ko": "금리가 오르면 배당주도 빠지고, 현금 20%는 강한 랠리에서 상방을 제한합니다."
-    },
-    "signal": {
-     "en": "Income base + tech sleeve, 20% cash/T-bills",
-     "ko": "인컴 기반 + 테크 슬리브, 현금·단기국채 20%"
-    }
-   },
-   {
-    "id": "macro",
-    "style": {
-     "en": "Macro / barbell",
-     "ko": "매크로·바벨형"
-    },
-    "inspired": {
-     "en": "Druckenmiller · Dalio",
-     "ko": "드러켄밀러·달리오"
-    },
-    "profile": {
-     "en": "A few high-conviction growth leaders balanced with gold, bonds and cash as insurance",
-     "ko": "소수 고확신 성장주 + 금·채권·현금 보험"
-    },
-    "weights": [
-     {
-      "ticker": "NTRA",
-      "name": "Natera",
-      "weight": 12
-     },
-     {
-      "ticker": "STX",
-      "name": "Seagate",
-      "weight": 10
-     },
-     {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "weight": 10
-     },
-     {
-      "ticker": "GLD",
-      "name": {
-       "en": "Gold (spot $3,694.61, +1.00% today)",
-       "ko": "금(현물 $3,694.61, 오늘 +1.00%)"
-      },
-      "weight": 15
-     },
-     {
-      "ticker": "SHY",
-      "name": {
-       "en": "Short-term Treasuries",
-       "ko": "단기 국채"
-      },
-      "weight": 23
-     },
-     {
-      "ticker": "CASH",
-      "name": {
-       "en": "Cash",
-       "ko": "현금"
-      },
-      "weight": 30
-     }
-    ],
-    "rules": [
-     {
-      "en": "Pair high-momentum winners with assets that work when oil ($81.51) or the 10-year (4.98%) break out.",
-      "ko": "고모멘텀 승자를 유가(81.51달러)·10년물(4.98%)이 돌파할 때 작동하는 자산과 짝짓습니다."
-     },
-     {
-      "en": "Scale risk with the VIX (20.3): below 16 add exposure, above 28 cut it.",
-      "ko": "VIX(20.3)로 위험을 조절: 16 아래면 확대, 28 위면 축소."
-     },
-     {
-      "en": "Keep at least 30% dry powder — Druckenmiller's November stance was mostly cash to protect capital.",
-      "ko": "드라이파우더 30% 이상 유지 — 드러켄밀러의 11월 입장도 자본 보전을 위한 현금 위주였습니다."
-     }
-    ],
-    "risk": {
-     "en": "Holding cash and gold has an opportunity cost in a +4% Nasdaq day like Dec 17.",
-     "ko": "12월 17일처럼 나스닥이 +4% 오르는 날에는 현금·금의 기회비용이 큽니다."
-    },
-    "signal": {
-     "en": "Barbell: healthcare, storage, gold + 53% cash/T-bills",
-     "ko": "바벨: 헬스케어·저장장치·금 + 현금·단기국채 53%"
-    }
-   }
-  ],
-  "note": {
-   "en": "These four model portfolios are illustrative. The weights are not a recommendation and were not taken from any single manager's filing — they apply each style's documented practice (position counts, concentration, stop rules) to today's real tickers and prices. Before putting real money in, decide your own loss limit and horizon.",
-   "ko": "이 4개 모델 포트폴리오는 예시입니다. 비중은 추천이 아니며 특정 운용사 공시 그대로가 아니라, 각 스타일의 검증된 원칙(종목 수·집중도·손절 규칙)을 오늘의 실제 티커와 가격에 적용한 것입니다. 실제 돈을 넣기 전에 본인만의 손실 한도와 기간을 먼저 정하세요."
   }
  },
  "korea": {
@@ -3176,10 +2013,6 @@
     "note": {
      "en": "Prev close 5,153.66 · high 5,236.44 (+1.61%) · low 5,113.76 (−0.77%) · 3rd down day",
      "ko": "전일 5,153.66 · 고가 5,236.44(+1.61%) · 저가 5,113.76(-0.77%) · 3거래일 만에 하락"
-    },
-    "signal": {
-     "en": "Foreign selling caps index; institutions support the floor",
-     "ko": "외국인 매도가 상단 제한, 기관이 하단 지지"
     }
    },
    {
@@ -3195,10 +2028,6 @@
     "note": {
      "en": "Prev close 743.46 · high 756.89 · 2nd straight gain · +5.52% vs Dec 11 (707.88)",
      "ko": "전일 743.46 · 고가 756.89 · 2거래일 연속 상승 · 12월 11일(707.88) 대비 +5.52%"
-    },
-    "signal": {
-     "en": "Foreign + institutional buying — 2nd day up",
-     "ko": "외국인+기관 매수 — 2일 연속 상승"
     }
    },
    {
@@ -3214,10 +2043,6 @@
     "note": {
      "en": "92 up / 102 down",
      "ko": "92개 상승 / 102개 하락"
-    },
-    "signal": {
-     "en": "Flat — large caps stalled",
-     "ko": "보합 — 대형주 정체"
     }
    },
    {
@@ -3236,10 +2061,6 @@
     "note": {
      "en": "Prev 1,344.8 · 2-day drop 11.9 won after Thursday's 1,356 spike",
      "ko": "전일 1,344.8 · 전날 장중 1,356원 급등 뒤 2거래일 -11.9원"
-    },
-    "signal": {
-     "en": "Won stronger — foreign outflow easing signal",
-     "ko": "원화 강세 — 외국인 이탈 완화 신호"
     }
    },
    {
@@ -3252,11 +2073,7 @@
     "change": "+3.3 bp",
     "delta": "",
     "dir": "up",
-    "note": "",
-    "signal": {
-     "en": "Yields up with U.S. — headwind for growth",
-     "ko": "미국과 함께 금리 상승 — 성장주 역풍"
-    }
+    "note": ""
    },
    {
     "symbol": "KR5Y",
@@ -3268,11 +2085,7 @@
     "change": "+5.1 bp",
     "delta": "",
     "dir": "up",
-    "note": "",
-    "signal": {
-     "en": "Yields up with U.S. — headwind for growth",
-     "ko": "미국과 함께 금리 상승 — 성장주 역풍"
-    }
+    "note": ""
    }
   ],
   "flows": {
@@ -3480,10 +2293,6 @@
     "note": {
      "en": "Announced a 30 billion won share buyback trust with Samsung Securities the day before.",
      "ko": "전날 삼성증권과 300억원 규모 자사주 취득 신탁계약 체결을 공시."
-    },
-    "signal": {
-     "en": "Buyback-driven inflow",
-     "ko": "자사주 매입 기반 유입"
     }
    },
    {
@@ -3497,10 +2306,6 @@
     "note": {
      "en": "Shipbuilding chain — Peru submarine and commercial ship cooperation.",
      "ko": "조선 체인 — 페루 잠수함·상선 협력."
-    },
-    "signal": {
-     "en": "Shipbuilding rotation",
-     "ko": "조선 순환매"
     }
    },
    {
@@ -3514,10 +2319,6 @@
     "note": {
      "en": "Peru's SIMA shipyard: agreement to jointly build two 1,600-ton submarines (est. ~2 trillion won) and a commercial-ship MOU; Korea–U.S. summit on Dec 19.",
      "ko": "페루 SIMA조선소와 1,600톤급 잠수함 2척 공동 건조 협력 연장 합의(약 2조원 추산)와 상선 MOU, 12월 19일 한미 정상회담 기대."
-    },
-    "signal": {
-     "en": "Shipbuilding / defense order inflow",
-     "ko": "조선·방산 수주 유입"
     }
    },
    {
@@ -3531,10 +2332,6 @@
     "note": {
      "en": "Proceeding with the spin-off of its lamp business into a wholly owned subsidiary and cancelling most of the repurchased shares next year.",
      "ko": "램프 사업부 물적분할 강행, 취득 자사주 대부분 내년 중 소각 방침."
-    },
-    "signal": {
-     "en": "Spin-off + buyback inflow",
-     "ko": "물적분할·자사주 유입"
     }
    },
    {
@@ -3548,10 +2345,6 @@
     "note": {
      "en": "Selected for the Bucheon Jungdong urban housing project; 2026 urban-renewal orders top 15.1 trillion won.",
      "ko": "부천 중동역 복합사업 민간참여사업자 선정, 올해 도시정비사업 누적 수주 15조 1,081억원 돌파."
-    },
-    "signal": {
-     "en": "Construction order inflow",
-     "ko": "건설 수주 유입"
     }
    },
    {
@@ -3565,10 +2358,6 @@
     "note": {
      "en": "Samsung C&T's Singapore gas-fired power plant order lifted the construction/nuclear chain.",
      "ko": "삼성물산의 싱가포르 가스복합발전 수주가 건설·원전 체인을 끌어올림."
-    },
-    "signal": {
-     "en": "Construction / nuclear rotation",
-     "ko": "건설·원전 순환매"
     }
    },
    {
@@ -3582,10 +2371,6 @@
     "note": {
      "en": "Nuclear power equipment — U.S. order expectations ahead of the summit.",
      "ko": "원전 기자재 — 정상회담 앞둔 대미 수주 기대."
-    },
-    "signal": {
-     "en": "Nuclear order expectations",
-     "ko": "원전 수주 기대"
     }
    },
    {
@@ -3596,11 +2381,7 @@
     "price": "—",
     "change": "+4.55%",
     "dir": "up",
-    "note": "",
-    "signal": {
-     "en": "Shipbuilding rotation",
-     "ko": "조선 순환매"
-    }
+    "note": ""
    },
    {
     "name": {
@@ -3610,11 +2391,7 @@
     "price": "—",
     "change": "+3.65%",
     "dir": "up",
-    "note": "",
-    "signal": {
-     "en": "Shipbuilding rotation",
-     "ko": "조선 순환매"
-    }
+    "note": ""
    },
    {
     "name": {
@@ -3624,11 +2401,7 @@
     "price": "—",
     "change": "+3.28%",
     "dir": "up",
-    "note": "",
-    "signal": {
-     "en": "Nuclear / power rotation",
-     "ko": "원전·전력 순환매"
-    }
+    "note": ""
    },
    {
     "name": {
@@ -3641,10 +2414,6 @@
     "note": {
      "en": "Bargain buying in autos; Kia +1.16%.",
      "ko": "자동차 저가 매수, 기아 +1.16%."
-    },
-    "signal": {
-     "en": "Auto bargain buying",
-     "ko": "자동차 저가 매수"
     }
    },
    {
@@ -3658,10 +2427,6 @@
     "note": {
      "en": "Progress in the Merck/Moderna cancer-vaccine combination trial.",
      "ko": "MSD·모더나 암 백신 병용 임상 진전."
-    },
-    "signal": {
-     "en": "Biotech catalyst",
-     "ko": "바이오 재료"
     }
    },
    {
@@ -3672,11 +2437,7 @@
     "price": "150,900",
     "change": "+1.14%",
     "dir": "up",
-    "note": "",
-    "signal": {
-     "en": "Platform inflow",
-     "ko": "플랫폼 유입"
-    }
+    "note": ""
    },
    {
     "name": {
@@ -3689,10 +2450,6 @@
     "note": {
      "en": "Closed higher on a late surge; 20 trillion won second buyback completed.",
      "ko": "장 막판 극적 반등, 20조원 2차 자사주 매입 완료."
-    },
-    "signal": {
-     "en": "Late buyback-supported bounce",
-     "ko": "자사주 매입에 막판 반등"
     }
    },
    {
@@ -3706,10 +2463,6 @@
     "note": {
      "en": "Profit-taking after Micron's cautious guidance.",
      "ko": "마이크론의 조심스러운 가이던스에 차익 실현."
-    },
-    "signal": {
-     "en": "Semis profit-taking",
-     "ko": "반도체 차익 실현"
     }
    },
    {
@@ -3720,11 +2473,7 @@
     "price": "352,500",
     "change": "−1.67%",
     "dir": "down",
-    "note": "",
-    "signal": {
-     "en": "Secondary battery outflow",
-     "ko": "2차전지 자금 이탈"
-    }
+    "note": ""
    },
    {
     "name": {
@@ -3734,11 +2483,7 @@
     "price": "1,377,000",
     "change": "−1.99%",
     "dir": "down",
-    "note": "",
-    "signal": {
-     "en": "Biotech outflow",
-     "ko": "바이오 자금 이탈"
-    }
+    "note": ""
    },
    {
     "name": {
@@ -3751,10 +2496,6 @@
     "note": {
      "en": "Led the electric & gas sector lower (−4.18%).",
      "ko": "전기·가스 업종(-4.18%) 하락을 이끌었다."
-    },
-    "signal": {
-     "en": "Electric & gas outflow",
-     "ko": "전기·가스 자금 이탈"
     }
    }
   ],
@@ -3930,8 +2671,8 @@
   },
   {
    "group": {
-    "en": "Private equity, venture capital & positioning",
-    "ko": "사모펀드·벤처·포지셔닝"
+    "en": "Private equity, venture capital & private credit",
+    "ko": "사모펀드·벤처·사모대출"
    },
    "links": [
     {
