@@ -35,7 +35,8 @@
     const max = Math.max.apply(null, list.map((r) => r.capital).concat([1]));
     const chartW = W - labelW - valW;
     const H = list.length * rowH + 6;
-    let out = '<svg class="hb" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + esc(T("live.chartTitle")) + '" preserveAspectRatio="xMinYMin meet">';
+    const chartLabel = isKo() ? "이번 주 분야별 자금조달 — SEC Form D" : "Capital raised by strategy this week — SEC Form D";
+    let out = '<svg class="hb" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + esc(chartLabel) + '" preserveAspectRatio="xMinYMin meet">';
     list.forEach((r, i) => {
       const y = i * rowH;
       const bw = Math.max(2, Math.round(r.capital / max * chartW));

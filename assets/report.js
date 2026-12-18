@@ -24,7 +24,7 @@
       when: "When (KST)", event: "Event", whyMatters: "Why it matters",
       pe: "Private equity deals — Dec 17", deal: "Deal", size: "Size",
       pePatterns: "What PE is buying and selling", credit: "Private credit — liquidity warning",
-      vc: "Venture capital rounds — Dec 17", round: "Round", valuation: "Valuation", investors: "Investors", whatItDoes: "What it does",
+      vc: "Venture capital rounds — Dec 17", round: "Round", valuation: "Valuation", investorsCol: "Investors", whatItDoes: "What it does",
       vcPatterns: "Where VC money is going", vcTargets: "PE targets this points to",
       targets: "Wall Street 2027 S&P 500 targets", house: "House", target: "2027 target", view: "View",
       rates: "Rate camps — 2027 hikes", positioning: "Positioning & AI credit",
@@ -56,7 +56,7 @@
       when: "시점(KST)", event: "이벤트", whyMatters: "왜 중요한가",
       pe: "사모펀드(PE) 딜 — 12월 17일", deal: "딜", size: "규모",
       pePatterns: "PE가 사고파는 것", credit: "사모크레딧 — 유동성 경고",
-      vc: "벤처캐피털(VC) 라운드 — 12월 17일", round: "라운드", valuation: "기업가치", investors: "투자자", whatItDoes: "하는 일",
+      vc: "벤처캐피털(VC) 라운드 — 12월 17일", round: "라운드", valuation: "기업가치", investorsCol: "투자자", whatItDoes: "하는 일",
       vcPatterns: "VC 자금이 가는 곳", vcTargets: "PE 인수 타깃으로 이어지는 곳",
       targets: "월가 2027년 S&P 500 목표치", house: "하우스", target: "2027 목표", view: "근거",
       rates: "금리 캠프 — 2027년 인상 전망", positioning: "포지셔닝·AI 크레딧",
@@ -323,7 +323,7 @@
 
     // VC
     out += subhead(ui("vc"), L(ins.vc.lead));
-    out += table([ui("company"), ui("round"), ">" + ui("valuation"), ui("direction"), ui("investors"), ui("whatItDoes")], ins.vc.rounds.map(function (r) {
+    out += table([ui("company"), ui("round"), ">" + ui("valuation"), ui("direction"), ui("investorsCol"), ui("whatItDoes")], ins.vc.rounds.map(function (r) {
       return [
         "<strong>" + esc(r.company) + "</strong>",
         esc(L(r.round)),
@@ -340,13 +340,13 @@
     // positioning
     out += subhead(ui("targets"));
     out += table([ui("house"), ">" + ui("target"), ui("view")], ins.positioning.targets.map(function (r) {
-      return ["<strong>" + esc(r.house) + "</strong>", '<span class="num"><strong>' + esc(L(r.target)) + "</strong></span>", '<span class="small">' + esc(L(r.view)) + "</span>"];
+      return ["<strong>" + esc(L(r.house)) + "</strong>", '<span class="num"><strong>' + esc(L(r.target)) + "</strong></span>", '<span class="small">' + esc(L(r.view)) + "</span>"];
     }));
     out += '<div class="note-box">' + esc(L(ins.positioning.targets_note)) + "</div>";
 
     out += '<h4 class="tbl-title">' + esc(ui("rates")) + "</h4>";
     out += table([ui("house"), ui("view")], ins.positioning.rates.map(function (r) {
-      return ["<strong>" + esc(r.house) + "</strong>", '<span class="small">' + esc(L(r.view)) + "</span>"];
+      return ["<strong>" + esc(L(r.house)) + "</strong>", '<span class="small">' + esc(L(r.view)) + "</span>"];
     }));
 
     out += '<h4 class="tbl-title">' + esc(ui("positioning")) + "</h4>";
@@ -381,7 +381,7 @@
         '<span class="num">' + r.rank + "</span>",
         "<strong>" + esc(r.name) + '</strong><span class="tick">' + esc(r.firm) + "</span>",
         '<span class="small">' + esc(L(r.style)) + "</span>",
-        '<span class="chg">' + esc(r.ytd) + '</span><span class="ytd-note">' + esc(L(r.ytd_note)) + "</span>",
+        '<span class="chg">' + esc(L(r.ytd)) + '</span><span class="ytd-note">' + esc(L(r.ytd_note)) + "</span>",
         '<span class="sig">' + esc(L(r.signal) || "—") + "</span>",
         '<span class="small mono">' + esc(L(r.holdings)) + "</span>",
         '<span class="small"><strong>Why:</strong> ' + esc(L(r.why)) + " <strong>Watch:</strong> " + esc(L(r.watch)) + "</span>"
