@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /app.html
+Disallow: /formd-wire/app.html
 
-Sitemap: https://formdwire.com/sitemap.xml
+Sitemap: https://csmin0718.github.io/formd-wire/sitemap.xml

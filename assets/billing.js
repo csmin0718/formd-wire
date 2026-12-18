@@ -1,8 +1,8 @@
 /* ==========================================================================
-   Checkout + paywall hooks.
-   Works with any hosted checkout URL (Paddle, Polar, Creem, Stripe Payment
-   Links, Toss Payments). With no URL configured and demoMode on, the CTA opens a
-   clearly-labelled preview instead of pretending to charge anyone.
+   결제·페이월 훅.
+   호스팅 결제 페이지 URL(Paddle, Polar, Creem, Stripe Payment Links, Toss
+   Payments)과 연동됩니다. URL이 비어 있고 demoMode가 켜져 있으면, 결제를
+   흉내 내지 않고 '미리보기' 화면만 열어 줍니다.
    ========================================================================== */
 (function () {
   const KEY = "fdw:plan";
@@ -50,8 +50,8 @@
     if (!root) return;
     root.innerHTML =
       '<div class="modal-backdrop" data-close="1">' +
-      '<div class="modal" role="dialog" aria-modal="true" aria-label="' + (opts.title || "Dialog") + '">' +
-      '<button class="close" type="button" aria-label="Close" data-close="1">×</button>' +
+      '<div class="modal" role="dialog" aria-modal="true" aria-label="' + (opts.title || "안내") + '">' +
+      '<button class="close" type="button" aria-label="닫기" data-close="1">×</button>' +
       "<h3>" + opts.title + "</h3>" +
       opts.body +
       (opts.actions ? '<div class="modal-actions">' + opts.actions + "</div>" : "") +
@@ -83,33 +83,33 @@
       window.location.href = link.toString();
       return;
     }
-    // No checkout URL configured yet: explain, never fake a charge.
+    // 아직 결제 URL이 없을 때: 결제를 흉내 내지 않고 안내만 합니다.
     const price = plan[billingPeriod];
     modal({
-      title: "Checkout is not wired up yet",
+      title: "아직 결제 연동 전입니다",
       body:
-        "<p>This build ships without live payment links so nothing can be charged by accident. " +
-        "The plan you picked is <strong>" + plan.name + " · $" + price +
-        (billingPeriod === "annual" ? "/year" : "/month") + "</strong>.</p>" +
-        "<p>To turn this button into a real checkout:</p>" +
+        "<p>이 시연 버전에는 실제 결제 링크가 연결되어 있지 않아, 실수로 금액이 청구되지 않습니다. " +
+        "선택하신 요금제는 <strong>" + plan.name + " · $" + price +
+        (billingPeriod === "annual" ? "/년" : "/월") + "</strong>입니다.</p>" +
+        "<p>이 버튼을 실제 결제로 바꾸려면:</p>" +
         "<ol>" +
-        "<li>Create a product for this price at Paddle, Polar, Creem or Stripe Payment Links.</li>" +
-        "<li>Copy its hosted checkout URL.</li>" +
-        "<li>Paste it into <code>assets/config.js</code> under <code>plans." + planId + ".checkout." + billingPeriod + "</code>.</li>" +
+        "<li>Paddle, Polar, Creem 또는 Stripe 결제 페이지에서 이 요금의 상품을 만듭니다.</li>" +
+        "<li>호스팅 결제 페이지 URL을 복사합니다.</li>" +
+        "<li><code>assets/config.js</code>의 <code>plans." + planId + ".checkout." + billingPeriod + "</code>에 붙여 넣습니다.</li>" +
         "</ol>" +
-        "<p>Until then you can open the full Pro view in preview mode — no payment, nothing stored but a flag in this browser.</p>",
+        "<p>그 전까지는 결제 없이 이 브라우저에서만 Pro 화면을 미리 열어 볼 수 있습니다.</p>",
       actions:
         (cfg.demoMode
-          ? '<button class="btn accent" type="button" data-preview="' + planId + '">Preview the Pro view</button>'
+          ? '<button class="btn accent" type="button" data-preview="' + planId + '">Pro 화면 미리보기</button>'
           : "") +
-        '<button class="btn ghost" type="button" data-close="1">Close</button>',
+        '<button class="btn ghost" type="button" data-close="1">닫기</button>',
     });
     const previewBtn = document.querySelector("[data-preview]");
     if (previewBtn) {
       previewBtn.addEventListener("click", () => {
         setPlan(previewBtn.getAttribute("data-preview"));
         closeModal();
-        toast("Preview mode on — Pro view unlocked in this browser only.");
+        toast("미리보기 모드가 켜졌습니다 — 이 브라우저에서만 Pro 화면이 열립니다.");
         document.dispatchEvent(new CustomEvent("fdw:plan", { detail: { plan: getPlan(), preview: true } }));
       });
     }
@@ -133,7 +133,7 @@
           const amount = node.querySelector("[data-amount]");
           const suffix = node.querySelector("[data-suffix]");
           if (amount) amount.textContent = "$" + plan[period].toLocaleString("en-US");
-          if (suffix) suffix.textContent = period === "annual" ? "/yr" : "/mo";
+          if (suffix) suffix.textContent = period === "annual" ? "/년" : "/월";
         });
         document.querySelectorAll("[data-note]").forEach((node) => {
           const planId = node.getAttribute("data-note");
@@ -141,8 +141,8 @@
           if (!plan) return;
           node.textContent =
             period === "annual"
-              ? "Billed yearly — $" + plan.monthly * 12 + " list, you save $" + (plan.monthly * 12 - plan.annual)
-              : "Billed monthly, cancel anytime";
+              ? "연 결제 — 정가 $" + plan.monthly * 12 + " 대비 $" + (plan.monthly * 12 - plan.annual) + " 절약"
+              : "월 결제, 언제든 해지";
         });
       });
     });
@@ -159,7 +159,7 @@
         window.location.href = "app.html";
       });
     });
-    // restore the saved period on load
+    // 저장해 둔 결제 주기를 불러옵니다.
     const saved = getPeriod();
     const active = document.querySelector('[data-period="' + saved + '"]');
     if (active && !active.classList.contains("active")) active.click();
