@@ -27,10 +27,10 @@
 window.FDW = {
   brand: "FormD Wire",
   contact: "hello@formdwire.com",
-  demoMode: true,
+  demoMode: false,
   trialDays: 7,
   licenseApi: "", // e.g. "/api/license" — serverless function, see README
-  checkoutProvider: "paddle",
+  checkoutProvider: "polar",
   plans: {
     free: { name: "Free", monthly: 0, annual: 0, checkout: { monthly: "", annual: "" } },
     pro: {
@@ -38,8 +38,8 @@ window.FDW = {
       monthly: 79,
       annual: 790,
       checkout: {
-        monthly: "", // paste the hosted checkout URL here
-        annual: "",
+        monthly: "https://buy.polar.sh/polar_cl_94qrL5skWYoasAPBpHsh6MpaH4aSLd1tAEhYg4LIr9c",
+        annual: "https://buy.polar.sh/polar_cl_5z4bHitLgSDl4mcLBprp37W6aG9sBGxzuMKAr1R9Epa",
       },
     },
     studio: {
@@ -47,8 +47,8 @@ window.FDW = {
       monthly: 249,
       annual: 2490,
       checkout: {
-        monthly: "",
-        annual: "",
+        monthly: "https://buy.polar.sh/polar_cl_W7yBl6vejxLnaq8nf6u8oMWMfkyxUJjgMJ8Mk0oW2Ta",
+        annual: "https://buy.polar.sh/polar_cl_LHCp4O7V2s55agjsJ7B73aXXqyAjR14XeezBp3cu7sh",
       },
     },
   },

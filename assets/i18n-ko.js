@@ -60,7 +60,7 @@ window.FDW_STATIC_KO = {
   "pricing.studio.tag": "데이터를 자기 도구에 연결해 쓰는 팀과 파워유저에게.",
   "pricing.studio.list": "<li>Pro의 모든 기능</li><li>읽기 전용 JSON API + 새 공시 웹훅</li><li>좌석 5개, 저장 필터 무제한</li><li>과거 36개월 데이터 제공</li><li>내부 사용을 위한 상업적 데이터 라이선스</li>",
   "pricing.studio.btn": "7일 무료 체험 시작",
-  "pricing.note": "가격은 미국 달러(USD) 기준이며 부가세는 별도일 수 있습니다. 지금은 결제 링크가 없는 시연 버전이라 아무 금액도 청구되지 않으며, 요금제를 누르면 Pro 화면 미리보기가 열립니다. 결제 URL은 assets/config.js에서 설정합니다.",
+  "pricing.note": "가격은 미국 달러(USD) 기준이며 부가세는 별도일 수 있습니다. 결제는 Polar(판매 대행)가 USD로 처리하며, 요금제를 누르면 Polar 결제 페이지가 열립니다. 언제든 해지할 수 있습니다.",
   "faq.eyebrow": "자주 묻는 질문",
   "faq.title": "이것이 무엇이고,<br>무엇이 아닌지.",
   "faq.lead": "짧고 솔직한 답입니다. 헷갈리면 원문 공시나 출처가 한 번의 클릭 거리에 있습니다.",
