@@ -1,7 +1,7 @@
 # FormD Wire — 자동 수익화 Micro-SaaS 기획·구축
 
 > **현행 상태 (2026-12-18 기준 — 라이브 사이트가 기준)**
-> - 판매 중: **Pro $79/월 · $790/년** (Polar 실결제 연결). Free는 이번 주 피드 12행 + 무료 샘플 CSV(`data/sample-100.csv`, 최신 신규 Form D 100건·10컬럼, `scripts/make_sample_csv.py`가 `data/data.json`에서 생성).
+> - 판매 중: **Pro $79/월 · $790/년** (Polar 실결제 연결). Free는 이번 주 피드 12행 + 무료 샘플 워크북(`data/sample-100.xlsx` 5탭 — Summary & Guide / All 100 Filings / Venture & Tech / Funds & PE / Real Estate & Other, `data/sample-100.csv` 동시 생성, 최신 신규 Form D 100건·10컬럼, `scripts/make_sample_csv.py`가 `data/data.json`에서 매 갱신 때 자동 생성).
 > - **Studio $249/월은 Coming soon** — 아래 기획안의 JSON API·웹훅·5석·36개월 백필은 아직 구현되지 않았고 사이트에서도 예정 기능으로만 표시한다(체크아웃 비활성).
 > - 아래 본문의 월요일 다이제스트·7일 지연 피드·워치리스트 이메일 알림·7일 무료 체험 서술은 초기 기획안이며, 실제 사이트 문구는 `index.html`·`assets/i18n.js`·`assets/i18n-ko.js`가 기준이다.
 

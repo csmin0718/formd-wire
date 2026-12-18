@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261218k">
+<link rel="stylesheet" href="assets/styles.css?v=20261218l">
 </head>
 <body>
 
@@ -64,11 +64,12 @@
           moves and policy dates for the U.S. and Korea.
         </p>
         <div class="hero-cta">
-          <a class="btn accent" href="#report" data-i18n="hero.cta1">Read the market data snapshot →</a>
+          <a class="btn accent" href="data/sample-100.xlsx" download data-i18n="hero.cta3">Free Sample Excel (.xlsx, 100 rows)</a>
+          <a class="btn ghost" href="#report" data-i18n="hero.cta1">Read the market data snapshot →</a>
           <a class="btn ghost" href="#tape" data-i18n="hero.cta2">See the live SEC Form D feed</a>
-          <a class="btn ghost" href="data/sample-100.csv" download data-i18n="hero.cta3">Free Sample CSV (100 rows)</a>
         </div>
         <p class="hero-note" data-i18n="hero.note">Free tier needs no card · Public SEC EDGAR data only · Not investment advice.</p>
+        <p class="hero-note"><a href="data/sample-100.csv" download data-i18n="hero.csvLink">Prefer plain CSV? Download the free CSV (100 rows)</a></p>
       </div>
 
       <aside class="tape" aria-label="Latest filings">
@@ -209,26 +210,27 @@
     </div>
   </section>
 
-  <!-- FREE SAMPLE CSV -->
+  <!-- FREE SAMPLE (Excel workbook + CSV) -->
   <section class="section" id="sample">
     <div class="wrap">
       <div class="section-head">
         <div>
           <div class="eyebrow" data-i18n="sample.eyebrow">Free data sample · no card</div>
-          <h2 data-i18n="sample.title">Free sample CSV — the latest 100 new Form D filings</h2>
+          <h2 data-i18n="sample.title">Free sample Excel — the latest 100 new Form D filings</h2>
         </div>
-        <p data-i18n="sample.lead">A real slice of this week's SEC EDGAR feed: the 100 most recent new Form D filings, parsed into 10 columns you can open in Excel or Google Sheets. Download it straight from this page — no card and no sign-up.</p>
+        <p data-i18n="sample.lead">A real slice of this week's SEC EDGAR feed: the 100 most recent new Form D filings in a beginner-friendly 5-tab Excel workbook — Summary &amp; Guide, All 100 Filings, Venture &amp; Tech, Funds &amp; PE, Real Estate &amp; Other — with easy headers, $ formatted amounts and clickable SEC links. Download it straight from this page — no card and no sign-up. Prefer plain CSV? It's one click away.</p>
       </div>
       <div class="sample-grid">
         <div class="plan">
-          <h3>sample-100.csv</h3>
-          <p class="tagline" data-i18n="sample.card1.tag">100 newest new filings · 10 columns · this week's window</p>
+          <h3>sample-100.xlsx</h3>
+          <p class="tagline" data-i18n="sample.card1.tag">5 tabs · 100 newest new filings · beginner-friendly headers &amp; guide</p>
           <ul data-i18n="sample.card1.list">
-            <li>entity_name, filed, form, is_pooled, strategy</li>
-            <li>state, offering, sold, exemptions, edgar_url</li>
-            <li>Amounts as filed (self-reported); every row links to the original EDGAR filing</li>
+            <li>1. Summary &amp; Guide — key numbers, strategy table and a plain-English column guide</li>
+            <li>2. All 100 Filings · 3. Venture &amp; Tech · 4. Funds &amp; PE · 5. Real Estate &amp; Other</li>
+            <li>$ formatted amounts, Yes/No fund flags, clickable Official SEC links, filters &amp; frozen headers</li>
           </ul>
-          <a class="btn accent" href="data/sample-100.csv" download data-i18n="sample.card1.btn">Download Free Sample CSV (100 rows)</a>
+          <a class="btn accent" href="data/sample-100.xlsx" download data-i18n="sample.card1.btn">Download Free Sample Excel (.xlsx, 100 rows)</a>
+          <p class="hero-note" style="margin-top:10px"><a href="data/sample-100.csv" download data-i18n="sample.card1.csv">Prefer CSV? Download the free CSV (100 rows)</a></p>
         </div>
         <div class="plan featured">
           <h3 data-i18n="sample.card2.title">Need the whole week?</h3>
@@ -355,7 +357,7 @@
         </details>
         <details data-i18n="faq.q6">
           <summary>How can I get the data in CSV or JSON?</summary>
-          <p>On Pro, the feed page exports the current filtered view as CSV — 19 parsed columns. A free sample of the latest 100 new filings (10 columns) is at <code>data/sample-100.csv</code>. The public weekly summary files are <code>data/meta.json</code> and <code>data/data.json</code>. A read-only JSON API, webhooks and 36 months of history are planned for Studio (coming soon).</p>
+          <p>On Pro, the feed page exports the current filtered view as CSV — 19 parsed columns. A free sample of the latest 100 new filings is available as a beginner-friendly 5-tab Excel workbook at <code>data/sample-100.xlsx</code> (plain CSV: <code>data/sample-100.csv</code>). The public weekly summary files are <code>data/meta.json</code> and <code>data/data.json</code>. A read-only JSON API, webhooks and 36 months of history are planned for Studio (coming soon).</p>
         </details>
         <details data-i18n="faq.q7">
           <summary>Do you sell emails or phone numbers?</summary>
@@ -411,7 +413,8 @@
       <div>
         <h4 data-i18n="footer.data">Data</h4>
         <ul>
-          <li><a href="data/sample-100.csv" download data-i18n="footer.sample">Free sample CSV (100 rows)</a></li>
+          <li><a href="data/sample-100.xlsx" download data-i18n="footer.sample">Free sample Excel (.xlsx, 100 rows)</a></li>
+          <li><a href="data/sample-100.csv" download data-i18n="footer.sampleCsv">Free sample CSV (100 rows)</a></li>
           <li><a href="data/market-report.json" data-i18n="footer.report">Today's snapshot (JSON)</a></li>
           <li><a href="data/meta.json" data-i18n="footer.meta">Feed metadata (JSON)</a></li>
           <li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">EDGAR full-text search</a></li>
@@ -436,12 +439,12 @@
 
 <div id="modal-root"></div>
 
-<script src="assets/config.js?v=20261218k"></script>
+<script src="assets/config.js?v=20261218l"></script>
 <script src="assets/util.js?v=20261218i"></script>
-<script src="assets/i18n-ko.js?v=20261218k"></script>
-<script src="assets/i18n.js?v=20261218k"></script>
-<script src="assets/billing.js?v=20261218k"></script>
-<script src="assets/landing.js?v=20261218k"></script>
+<script src="assets/i18n-ko.js?v=20261218l"></script>
+<script src="assets/i18n.js?v=20261218l"></script>
+<script src="assets/billing.js?v=20261218l"></script>
+<script src="assets/landing.js?v=20261218l"></script>
 <script src="assets/report.js?v=20261218i"></script>
 </body>
 </html>
