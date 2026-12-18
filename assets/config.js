@@ -14,10 +14,13 @@
       any URL that opens a hosted checkout page.
 
    2. LICENSING
-      A static site cannot keep a secret. Real gating needs a tiny serverless
-      function that validates the licence key the checkout provider issues
-      (Paddle / Polar / Creem all expose a licence or subscription API; see
-      README, "Wiring the paywall"). `licenseApi` is the endpoint the app calls.
+      Polar's License Key benefits issue a key for every Pro and Studio
+      purchase. The app validates the key the customer pastes in with Polar's
+      public, unauthenticated customer-portal endpoint (no secret is shipped):
+        POST https://api.polar.sh/v1/customer-portal/license-keys/validate
+      No serverless function is needed. `polar.proBenefitId` unlocks Pro,
+      `polar.studioBenefitId` unlocks Studio; a key that is invalid, revoked
+      or expired comes back 404 and the browser drops back to the Free tier.
 
    3. DEMO MODE
       When a plan link is empty, demoMode lets a visitor preview the Pro view
@@ -26,11 +29,16 @@
 
 window.FDW = {
   brand: "FormD Wire",
-  contact: "hello@formdwire.com",
+  contact: "csmin0718@gmail.com",
   demoMode: false,
   trialDays: 7,
-  licenseApi: "", // e.g. "/api/license" — serverless function, see README
+  licenseApi: "https://api.polar.sh/v1/customer-portal/license-keys/validate",
   checkoutProvider: "polar",
+  polar: {
+    organizationId: "8c33f820-3e46-430d-abf9-94e7ab1b8566",
+    proBenefitId: "0f4faeca-8e5e-4a01-bbf0-bade91bac8e7",
+    studioBenefitId: "5d1a480e-f6de-4459-a6bb-5d7d67167d00",
+  },
   plans: {
     free: { name: "Free", monthly: 0, annual: 0, checkout: { monthly: "", annual: "" } },
     pro: {

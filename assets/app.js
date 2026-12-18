@@ -9,6 +9,8 @@
   const T = (key, vars) => (I ? I.t(key, vars) : key);
   const cfg = window.FDW || {};
   const FREE_LIMIT = cfg.freeRowLimit || 12;
+  const LICENSE_STORE = "fdw:license";
+  const LICENSE_ENDPOINT = cfg.licenseApi || "https://api.polar.sh/v1/customer-portal/license-keys/validate";
 
   const state = {
     data: null,
@@ -33,6 +35,143 @@
   }
   const isPro = () => (window.FDWBilling ? window.FDWBilling.isPro() : false);
 
+  /* ------------------------------------------------------------- license */
+  // Polar issues a license key for every Pro and Studio purchase (License Key
+  // benefit). The key is checked against Polar's public, unauthenticated
+  // customer-portal endpoint — nothing secret lives in this static site.
+  function loadLicense() {
+    try { return localStorage.getItem(LICENSE_STORE) || ""; } catch (e) { return ""; }
+  }
+  function saveLicense(key) {
+    try {
+      if (key) localStorage.setItem(LICENSE_STORE, key);
+      else localStorage.removeItem(LICENSE_STORE);
+    } catch (e) {}
+  }
+  function normalizeKey(raw) {
+    return String(raw || "").trim().toUpperCase().replace(/\s+/g, "");
+  }
+  function maskKey(key) {
+    if (!key) return "";
+    const parts = key.split("-");
+    return parts.length > 1
+      ? parts[0] + "-" + parts.slice(1).map(() => "••••").join("-")
+      : key.slice(0, 4) + "••••";
+  }
+  function validateWithBenefit(key, benefitId) {
+    const polar = cfg.polar || {};
+    if (!polar.organizationId || !benefitId) return Promise.resolve({ ok: false, reason: "not_configured" });
+    return fetch(LICENSE_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ key: key, organization_id: polar.organizationId, benefit_id: benefitId }),
+    }).then((res) => {
+      if (res.status === 404) return { ok: false, reason: "not_found" };
+      if (!res.ok) return { ok: false, reason: "http", status: res.status };
+      return res.json().then((data) =>
+        data && data.status === "granted" ? { ok: true, data: data } : { ok: false, reason: "not_found" }
+      );
+    }).catch(() => ({ ok: false, reason: "network" }));
+  }
+  // Studio keys are checked first, then Pro keys. An invalid, revoked or
+  // expired key answers 404 from the public endpoint.
+  function validateLicenseKey(key) {
+    const polar = cfg.polar || {};
+    return validateWithBenefit(key, polar.studioBenefitId).then((studio) => {
+      if (studio.ok) return { ok: true, plan: "studio", data: studio.data };
+      if (studio.reason === "network" || studio.reason === "not_configured") return studio;
+      return validateWithBenefit(key, polar.proBenefitId).then((pro) => {
+        if (pro.ok) return { ok: true, plan: "pro", data: pro.data };
+        return pro;
+      });
+    });
+  }
+  function licenseErrorText(result) {
+    if (result.reason === "network") return T("app.license.network");
+    if (result.reason === "http") return T("app.license.error", { status: result.status });
+    if (result.reason === "not_configured") return T("app.license.error", { status: "config" });
+    return T("app.license.invalid");
+  }
+  function openLicenseModal() {
+    const plan = B.getPlan();
+    const active = plan === "pro" || plan === "studio";
+    const saved = loadLicense();
+    const activeLine = active && saved
+      ? '<p class="hero-note" style="margin:0 0 12px">' +
+        U.esc(T("app.license.active", { plan: T(plan === "studio" ? "app.planStudio" : "app.planPro"), key: maskKey(saved) })) + "</p>"
+      : "";
+    B.modal({
+      title: T("app.license.title"),
+      body: activeLine +
+        "<p>" + U.esc(T("app.license.hint")) + "</p>" +
+        '<input id="license-key-input" class="search" type="text" style="width:100%;font-family:var(--mono);letter-spacing:.02em" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="' +
+        U.esc(T("app.license.placeholder")) + '" value="' + U.esc(saved) + '">' +
+        '<p id="license-error" role="alert" style="display:none;color:#b42318;margin:10px 0 0;font-size:13px"></p>' +
+        '<p class="hero-note" style="margin:10px 0 0">' + U.esc(T("app.license.help", { email: cfg.contact || "" })) + "</p>",
+      actions:
+        '<button class="btn accent" type="button" id="license-submit">' + U.esc(T("app.license.submit")) + "</button>" +
+        '<button class="btn ghost" type="button" data-close="1">' + U.esc(T("billing.closeBtn")) + "</button>",
+    });
+    const input = document.getElementById("license-key-input");
+    const submit = document.getElementById("license-submit");
+    const errBox = document.getElementById("license-error");
+    if (!input || !submit) return;
+    let busy = false;
+    const showError = (msg) => { errBox.textContent = msg || ""; errBox.style.display = msg ? "" : "none"; };
+    const run = () => {
+      if (busy) return;
+      const key = normalizeKey(input.value);
+      if (!key) { showError(T("app.license.empty")); input.focus(); return; }
+      busy = true;
+      showError("");
+      const label = submit.textContent;
+      submit.disabled = true;
+      submit.textContent = T("app.license.checking");
+      validateLicenseKey(key).then((result) => {
+        busy = false;
+        submit.disabled = false;
+        submit.textContent = label;
+        if (!result.ok) { showError(licenseErrorText(result)); input.focus(); return; }
+        saveLicense(key);
+        B.closeModal();
+        B.setPlan(result.plan);
+        B.toast(T("app.license.unlocked", { plan: T(result.plan === "studio" ? "app.planStudio" : "app.planPro") }), 3600);
+        render();
+      });
+    };
+    submit.addEventListener("click", run);
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); run(); } });
+    input.focus();
+    input.select();
+  }
+  // Re-check a saved key in the background on load; a cancelled or expired
+  // subscription answers 404 and drops the browser back to the Free tier.
+  function revalidateSavedLicense() {
+    const key = loadLicense();
+    const current = B.getPlan();
+    if (!key) {
+      if (!cfg.demoMode && (current === "pro" || current === "studio")) {
+        B.setPlan("free");
+        render();
+      }
+      return;
+    }
+    if (current !== "pro" && current !== "studio") return;
+    validateLicenseKey(key).then((result) => {
+      if (result.ok) {
+        if (result.plan !== current) { B.setPlan(result.plan); render(); }
+        return;
+      }
+      if (result.reason === "not_found") {
+        saveLicense("");
+        B.setPlan("free");
+        render();
+        B.toast(T("app.license.expired"), 4200);
+      }
+      // network / server errors: keep the current plan and retry on the next load.
+    });
+  }
+
   /* ---------------------------------------------------------------- data */
   function boot() {
     fetch("data/data.json", { cache: "no-store" })
@@ -42,6 +181,7 @@
         hydrateSelects();
         bindEvents();
         render();
+        revalidateSavedLicense();
       })
       .catch((err) => {
         document.getElementById("rows").innerHTML =
@@ -301,11 +441,15 @@
         "<p>" + U.esc(T("app.gate.p")) + "</p>" +
         '<div class="row"><button class="btn accent" type="button" data-checkout="pro">' +
         U.esc(T("app.gate.cta", { price: cfg.plans.pro ? cfg.plans.pro.monthly : 79 })) + "</button>" +
-        '<button class="btn ghost" type="button" id="gate-preview">' + U.esc(T("app.gate.preview")) + "</button>" +
-        '<a class="btn ghost" href="index.html#pricing">' + U.esc(T("app.gate.compare")) + "</a></div></div>";
-      document.getElementById("gate-preview").addEventListener("click", () => {
+        (cfg.demoMode ? '<button class="btn ghost" type="button" id="gate-preview">' + U.esc(T("app.gate.preview")) + "</button>" : "") +
+        '<a class="btn ghost" href="index.html#pricing">' + U.esc(T("app.gate.compare")) + "</a></div>" +
+        '<div class="hero-note" style="margin-top:12px">' + U.esc(T("app.license.gateHint")) + " " +
+        '<button class="btn ghost tiny" type="button" id="gate-license">' + U.esc(T("app.license.gate")) + "</button></div></div>";
+      const previewBtn = document.getElementById("gate-preview");
+      if (previewBtn) previewBtn.addEventListener("click", () => {
         B.setPlan("pro"); render(); B.toast(T("app.gate.previewOn"));
       });
+      document.getElementById("gate-license").addEventListener("click", openLicenseModal);
       const checkoutBtn = gate.querySelector("[data-checkout]");
       if (checkoutBtn) checkoutBtn.addEventListener("click", () => B.startCheckout("pro"));
       pager.innerHTML = "";
@@ -524,6 +668,11 @@
       hydrateSelects();
       render();
     });
+    document.addEventListener("fdw:plan", () => {
+      if (state.data) render();
+    });
+    const licenseBtn = document.getElementById("license-btn");
+    if (licenseBtn) licenseBtn.addEventListener("click", openLicenseModal);
   }
 
   function summaryText(r) {
@@ -568,11 +717,14 @@
       B.modal({
         title: T("app.export.title"),
         body: T("app.export.body"),
-        actions: '<button class="btn accent" type="button" id="csv-preview">' + T("app.export.btn") + "</button>" +
+        actions: (cfg.demoMode ? '<button class="btn ghost" type="button" id="csv-preview">' + T("app.export.btn") + "</button>" : "") +
+          '<button class="btn accent" type="button" id="csv-license">' + T("app.license.exportBtn") + "</button>" +
           '<button class="btn ghost" type="button" data-close="1">' + T("app.export.close") + "</button>",
       });
       const btn = document.getElementById("csv-preview");
       if (btn) btn.addEventListener("click", () => { B.setPlan("pro"); B.closeModal(); render(); B.toast(T("app.export.on")); setTimeout(exportCsv, 60); });
+      const licBtn = document.getElementById("csv-license");
+      if (licBtn) licBtn.addEventListener("click", openLicenseModal);
       return;
     }
     const rows = filtered();
