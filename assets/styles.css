@@ -209,9 +209,10 @@ p { margin: 0; }
 .plan { background: var(--paper-2); border: 1px solid var(--rule); border-radius: 14px; padding: 28px; display: flex; flex-direction: column; }
 .plan.featured { border-color: var(--ink); box-shadow: var(--shadow); position: relative; }
 .plan.featured::before {
-  content: "가장 인기"; position: absolute; top: -11px; left: 24px; background: var(--accent); color: #fff;
+  content: "Most popular"; position: absolute; top: -11px; left: 24px; background: var(--accent); color: #fff;
   font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px;
 }
+html[data-lang="ko"] .plan.featured::before { content: "가장 인기"; }
 .plan h3 { font-size: 20px; }
 .plan .tagline { font-size: 13.5px; color: var(--muted); min-height: 40px; margin-top: 4px; }
 .plan .price { font-family: var(--mono); font-size: 40px; letter-spacing: -0.03em; margin: 14px 0 2px; }
