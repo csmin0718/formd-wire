@@ -602,3 +602,9 @@ svg.hb { width: 100%; height: auto; display: block; max-width: 760px; }
   .mkt-grid, .flow-cols { grid-template-columns: 1fr; }
   .driver-card, .model-card { padding: 16px; }
 }
+
+/* model cards: keep wide tables inside the card (no page-level horizontal scroll) */
+.model-grid > * { min-width: 0; }
+.model-card { min-width: 0; }
+.model-card .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.model-card .data-table.compact { min-width: 0; }
