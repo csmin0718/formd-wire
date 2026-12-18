@@ -1,0 +1,1026 @@
+{
+ "meta": {
+  "product": "FormD Wire",
+  "generated_at": "2026-12-03T18:09:38+00:00",
+  "window_start": "2026-11-27",
+  "window_end": "2026-12-03",
+  "days": 7,
+  "records": 961,
+  "failures": 0,
+  "source": "SEC EDGAR Form D filings (efts.sec.gov, data.sec.gov, sec.gov/Archives)",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D",
+  "disclaimer": "Form D is a notice of a private offering, not a closing or a performance record. Amounts are self-reported. Not investment advice."
+ },
+ "stats": {
+  "filings_total": 961,
+  "new_filings": 697,
+  "amendments": 264,
+  "pooled_new": 408,
+  "operating_new": 289,
+  "emerging_managers": 384,
+  "general_solicitation": 20,
+  "external_marketer": 16,
+  "stated_capital": 14991341871,
+  "pooled_capital": 11018992980,
+  "median_offering": 1133500,
+  "by_strategy": [
+   {
+    "label": "Venture capital",
+    "count": 179,
+    "capital": 8436005841
+   },
+   {
+    "label": "Other pooled",
+    "count": 75,
+    "capital": 1315822435
+   },
+   {
+    "label": "Co-investment",
+    "count": 15,
+    "capital": 760000000
+   },
+   {
+    "label": "Private credit",
+    "count": 15,
+    "capital": 300000000
+   },
+   {
+    "label": "Private equity",
+    "count": 82,
+    "capital": 207164704
+   },
+   {
+    "label": "Hedge fund",
+    "count": 32,
+    "capital": 0
+   },
+   {
+    "label": "Real estate",
+    "count": 4,
+    "capital": 0
+   },
+   {
+    "label": "Infrastructure",
+    "count": 3,
+    "capital": 0
+   },
+   {
+    "label": "Secondaries",
+    "count": 3,
+    "capital": 0
+   }
+  ],
+  "by_industry": [
+   {
+    "label": "Other Technology",
+    "count": 69,
+    "capital": 1972112272
+   },
+   {
+    "label": "Oil and Gas",
+    "count": 2,
+    "capital": 401750000
+   },
+   {
+    "label": "Other",
+    "count": 45,
+    "capital": 358573656
+   },
+   {
+    "label": "Other Real Estate",
+    "count": 16,
+    "capital": 195048991
+   },
+   {
+    "label": "Residential",
+    "count": 15,
+    "capital": 174852373
+   },
+   {
+    "label": "Commercial",
+    "count": 18,
+    "capital": 174584498
+   },
+   {
+    "label": "Investing",
+    "count": 13,
+    "capital": 163000038
+   },
+   {
+    "label": "Other Banking and Financial Services",
+    "count": 5,
+    "capital": 155061941
+   }
+  ],
+  "by_state": [
+   {
+    "label": "CA",
+    "count": 126,
+    "capital": 7143201311
+   },
+   {
+    "label": "WA",
+    "count": 71,
+    "capital": 1477211503
+   },
+   {
+    "label": "NY",
+    "count": 91,
+    "capital": 1227646122
+   },
+   {
+    "label": "IL",
+    "count": 18,
+    "capital": 1107475945
+   },
+   {
+    "label": "TX",
+    "count": 46,
+    "capital": 691687996
+   },
+   {
+    "label": "NC",
+    "count": 13,
+    "capital": 444494266
+   },
+   {
+    "label": "2M",
+    "count": 2,
+    "capital": 435412000
+   },
+   {
+    "label": "MA",
+    "count": 26,
+    "capital": 361497216
+   },
+   {
+    "label": "TN",
+    "count": 5,
+    "capital": 293559994
+   },
+   {
+    "label": "GA",
+    "count": 13,
+    "capital": 275573373
+   },
+   {
+    "label": "FL",
+    "count": 29,
+    "capital": 274707477
+   },
+   {
+    "label": "DC",
+    "count": 4,
+    "capital": 197687213
+   }
+  ],
+  "by_exemption": [
+   {
+    "label": "3(c) fund",
+    "count": 390
+   },
+   {
+    "label": "Rule 506(b)",
+    "count": 384
+   },
+   {
+    "label": "3(c)(1) fund",
+    "count": 258
+   },
+   {
+    "label": "3(c)(7) fund",
+    "count": 165
+   },
+   {
+    "label": "Rule 506(c) general solicitation",
+    "count": 20
+   },
+   {
+    "label": "3C.5",
+    "count": 4
+   }
+  ],
+  "size_mix": [
+   {
+    "label": "Under $1M",
+    "count": 92
+   },
+   {
+    "label": "$1M-$5M",
+    "count": 49
+   },
+   {
+    "label": "$5M-$25M",
+    "count": 31
+   },
+   {
+    "label": "$25M-$100M",
+    "count": 8
+   },
+   {
+    "label": "$100M+",
+    "count": 18
+   },
+   {
+    "label": "Not stated",
+    "count": 210
+   }
+  ],
+  "tiers": {
+   "A": 21,
+   "B": 106,
+   "C": 570
+  }
+ },
+ "trend": [
+  {
+   "date": "2026-11-12",
+   "filings": 447
+  },
+  {
+   "date": "2026-11-13",
+   "filings": 448
+  },
+  {
+   "date": "2026-11-16",
+   "filings": 349
+  },
+  {
+   "date": "2026-11-17",
+   "filings": 321
+  },
+  {
+   "date": "2026-11-18",
+   "filings": 336
+  },
+  {
+   "date": "2026-11-19",
+   "filings": 438
+  },
+  {
+   "date": "2026-11-20",
+   "filings": 333
+  },
+  {
+   "date": "2026-11-23",
+   "filings": 294
+  },
+  {
+   "date": "2026-11-24",
+   "filings": 434
+  },
+  {
+   "date": "2026-11-25",
+   "filings": 410
+  },
+  {
+   "date": "2026-11-27",
+   "filings": 170
+  },
+  {
+   "date": "2026-11-30",
+   "filings": 228
+  },
+  {
+   "date": "2026-12-01",
+   "filings": 355
+  },
+  {
+   "date": "2026-12-02",
+   "filings": 342
+  },
+  {
+   "date": "2026-12-03",
+   "filings": 132
+  }
+ ],
+ "preview": [
+  {
+   "accession": "0002163465-26-000001",
+   "cik": "0002163465",
+   "entity_name": "USEDC Opportunity Zone V LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Fort Worth",
+   "state": "TX",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Oil and Gas",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 400000000,
+   "sold": 0,
+   "remaining": 400000000,
+   "investors": 0,
+   "min_investment": 100000,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": true,
+   "strategy": "Oil and Gas",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "usedc zone",
+   "principal": "N/A U.S. Energy Development Corporation",
+   "persons": [
+    {
+     "name": "N/A U.S. Energy Development Corporation",
+     "roles": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Matthew Iak",
+     "roles": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Jordan Jayson",
+     "roles": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    }
+   ],
+   "signer_title": "President of Capital Markets of the Managing General Partner",
+   "score": 88,
+   "tier": "A",
+   "headline": "Oil and Gas offering, targeting $400M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-12-02",
+   "form": "D",
+   "location": "Fort Worth, TX",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2163465/000216346526000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2163465/000216346526000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002168190-26-000001",
+   "cik": "0002168190",
+   "entity_name": "Madison Corporate Bond, LLC",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2026",
+   "city": "Charlotte",
+   "state": "NC",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Other Real Estate",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 150000000,
+   "sold": 0,
+   "remaining": 150000000,
+   "investors": 0,
+   "min_investment": 25000,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": true,
+   "strategy": "Other Real Estate",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "madison corporate bond",
+   "principal": "Ryan Hanks",
+   "persons": [
+    {
+     "name": "Ryan Hanks",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Manager",
+   "score": 88,
+   "tier": "A",
+   "headline": "Other Real Estate offering, targeting $150M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-12-02",
+   "form": "D",
+   "location": "Charlotte, NC",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168190/000216819026000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168190/000216819026000001/",
+   "non_accredited": false,
+   "sibling_filings": 1
+  },
+  {
+   "accession": "0002155949-26-000001",
+   "cik": "0002155949",
+   "entity_name": "M13 Inflection I, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Los Angeles",
+   "state": "CA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Venture Capital Fund",
+   "is_pooled": true,
+   "offering": 350000000,
+   "sold": 0,
+   "remaining": 350000000,
+   "investors": 0,
+   "min_investment": 0,
+   "exemptions": [
+    "506C",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Venture capital",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "m13 inflection",
+   "principal": "N/A M13 Ventures Management, LLC",
+   "persons": [
+    {
+     "name": "N/A M13 Ventures Management, LLC",
+     "roles": [
+      "Promoter"
+     ]
+    },
+    {
+     "name": "N/A M13 Inflection I GP, LLC",
+     "roles": [
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Carter Reum",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Manager of the General Partner of the Issuer",
+   "score": 82,
+   "tier": "A",
+   "headline": "Venture capital fund, targeting $350M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-11-30",
+   "form": "D",
+   "location": "Los Angeles, CA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2155949/000215594926000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2155949/000215594926000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002167345-26-000001",
+   "cik": "0002167345",
+   "entity_name": "HearthStone Anchor Fund LLC",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2026",
+   "city": "Scottsdale",
+   "state": "AZ",
+   "jurisdiction": "WYOMING",
+   "industry_group": "Other",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 100000000,
+   "sold": 0,
+   "remaining": 100000000,
+   "investors": 0,
+   "min_investment": 200000,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Other",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "hearthstone anchor",
+   "principal": "William Barron II",
+   "persons": [
+    {
+     "name": "William Barron II",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Brad Ahrens",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Manager of Manager",
+   "score": 82,
+   "tier": "A",
+   "headline": "Other offering, targeting $100M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-11-27",
+   "form": "D",
+   "location": "Scottsdale, AZ",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2167345/000216734526000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2167345/000216734526000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002168209-26-000001",
+   "cik": "0002168209",
+   "entity_name": "Woodies Corporate Bond, LLC",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2026",
+   "city": "Charlotte",
+   "state": "NC",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Commercial",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 50000000,
+   "sold": 0,
+   "remaining": 50000000,
+   "investors": 0,
+   "min_investment": 100000,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": true,
+   "strategy": "Commercial",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "woodies corporate bond",
+   "principal": "Ryan Hanks",
+   "persons": [
+    {
+     "name": "Ryan Hanks",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Manager",
+   "score": 82,
+   "tier": "A",
+   "headline": "Commercial offering, targeting $50.0M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-12-02",
+   "form": "D",
+   "location": "Charlotte, NC",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168209/000216820926000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168209/000216820926000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002165070-26-000003",
+   "cik": "0002165070",
+   "entity_name": "PROSPICIENT CAPITAL PARTNERS, LLC",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2026",
+   "city": "New York",
+   "state": "NY",
+   "jurisdiction": "NEW YORK",
+   "industry_group": "Investing",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 100000000,
+   "sold": 0,
+   "remaining": 100000000,
+   "investors": 0,
+   "min_investment": 100,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": true,
+   "strategy": "Investing",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "prospicient",
+   "principal": "DOMINICK MC GRAIL KING",
+   "persons": [
+    {
+     "name": "DOMINICK MC GRAIL KING",
+     "roles": [
+      "Director"
+     ]
+    }
+   ],
+   "signer_title": "Director",
+   "score": 80,
+   "tier": "A",
+   "headline": "Investing offering, targeting $100M, first Form D on record, 506(c) general solicitation",
+   "filed": "2026-12-03",
+   "form": "D",
+   "location": "New York, NY",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2165070/000216507026000003/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2165070/000216507026000003/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002167051-26-000001",
+   "cik": "0002167051",
+   "entity_name": "Woodies Coastal Bridge Fund, LLC",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2026",
+   "city": "Charlotte",
+   "state": "NC",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Commercial",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 75000000,
+   "sold": 0,
+   "remaining": 75000000,
+   "investors": 0,
+   "min_investment": 100000,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Commercial",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "woodies coastal bridge",
+   "principal": "Ryan Hanks",
+   "persons": [
+    {
+     "name": "Ryan Hanks",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Manager",
+   "score": 76,
+   "tier": "A",
+   "headline": "Commercial offering, targeting $75.0M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-11-30",
+   "form": "D",
+   "location": "Charlotte, NC",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2167051/000216705126000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2167051/000216705126000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002166468-26-000001",
+   "cik": "0002166468",
+   "entity_name": "Palm Springs Coastal Investors LLC",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2026",
+   "city": "Seattle",
+   "state": "WA",
+   "jurisdiction": "WASHINGTON",
+   "industry_group": "Investing",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 48800000,
+   "sold": 0,
+   "remaining": 48800000,
+   "investors": 0,
+   "min_investment": 800000,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Investing",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "palm springs coastal investors",
+   "principal": "N/A Palm Springs Coastal Manager, LLC",
+   "persons": [
+    {
+     "name": "N/A Palm Springs Coastal Manager, LLC",
+     "roles": [
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Stephen Smith",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Attorney for Issuer",
+   "score": 76,
+   "tier": "A",
+   "headline": "Investing offering, targeting $48.8M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-11-30",
+   "form": "D",
+   "location": "Seattle, WA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2166468/000216646826000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2166468/000216646826000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  }
+ ],
+ "latest": [
+  {
+   "accession": "0001949099-26-000002",
+   "cik": "0001949099",
+   "entity_name": "DIGITAL ECONOMY REAL ESTATE PARTNERS DATA CENTER FUND I-B LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2022",
+   "city": "San Antonio",
+   "state": "TX",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Other Investment Fund",
+   "is_pooled": true,
+   "offering": 1500000000,
+   "sold": 935500000,
+   "remaining": 564500000,
+   "investors": 0,
+   "min_investment": 0,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.1",
+    "3C.5",
+    "3C.7"
+   ],
+   "is_amendment": true,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Real estate",
+   "strategy_source": "name",
+   "first_time": false,
+   "prior_form_d_count": 4,
+   "last_prior_filing": "2025-12-22",
+   "manager_key": "digital economy real estate data center",
+   "principal": "RACHEL DONNELLY",
+   "persons": [
+    {
+     "name": "RACHEL DONNELLY",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "MICKEY MIRABAL",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "LEONARD O'DONNELL",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "MICHAEL BOYD",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "BAHRAM MOTAMEDIAN",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "GLOBAL CHIEF COMPLIANCE OFFICER & DEPUTY GENERAL COUNSEL",
+   "score": 22,
+   "tier": "C",
+   "headline": "Real estate fund, targeting $1.50B, $936M already sold",
+   "filed": "2026-12-03",
+   "form": "D/A",
+   "location": "San Antonio, TX",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1949099/000194909926000002/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1949099/000194909926000002/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002140632-26-000001",
+   "cik": "0002140632",
+   "entity_name": "GCG Investors VII, LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Chicago",
+   "state": "IL",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Other Investment Fund",
+   "is_pooled": true,
+   "offering": 350000000,
+   "sold": 0,
+   "remaining": 350000000,
+   "investors": 0,
+   "min_investment": 1,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Other pooled",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "gcg investors",
+   "principal": "Jeffery Birch",
+   "persons": [
+    {
+     "name": "Jeffery Birch",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Samuel Snyder",
+     "roles": [
+      "Executive Officer",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Steven Dempsey",
+     "roles": [
+      "Executive Officer",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Daniel Kapnick",
+     "roles": [
+      "Executive Officer",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Paul Shufro",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Chief Financial Officer of Issuer's General Partner",
+   "score": 67,
+   "tier": "A",
+   "headline": "Other pooled fund, targeting $350M, first Form D on record, first sale not yet made",
+   "filed": "2026-12-03",
+   "form": "D",
+   "location": "Chicago, IL",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2140632/000214063226000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2140632/000214063226000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002168289-26-000001",
+   "cik": "0002168289",
+   "entity_name": "Nomi Fund II LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "New York",
+   "state": "NY",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Venture Capital Fund",
+   "is_pooled": true,
+   "offering": 200000000,
+   "sold": 0,
+   "remaining": 200000000,
+   "investors": 0,
+   "min_investment": 250000,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Venture capital",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "nomi",
+   "principal": "Jason Zins",
+   "persons": [
+    {
+     "name": "Jason Zins",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Managing Member of the General Partner",
+   "score": 67,
+   "tier": "A",
+   "headline": "Venture capital fund, targeting $200M, first Form D on record, first sale not yet made",
+   "filed": "2026-12-03",
+   "form": "D",
+   "location": "New York, NY",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168289/000216828926000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168289/000216828926000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0000914062-26-000060",
+   "cik": "0002160072",
+   "entity_name": "Infinity Real Estate Credit Fund II, LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Atlanta",
+   "state": "GA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Private Equity Fund",
+   "is_pooled": true,
+   "offering": 200000000,
+   "sold": 100000,
+   "remaining": 199900000,
+   "investors": 1,
+   "min_investment": 0,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.1",
+    "3C.5"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Private credit",
+   "strategy_source": "name",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "infinity real estate credit",
+   "principal": "N/A Infinity Credit GP II, LLC",
+   "persons": [
+    {
+     "name": "N/A Infinity Credit GP II, LLC",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Benjamin Easterlin V",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Dolly Laubach",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "N/A Infinity Credit Advisory, LLC",
+     "roles": [
+      "Director"
+     ]
+    }
+   ],
+   "signer_title": "Manager of General Partner",
+   "score": 59,
+   "tier": "B",
+   "headline": "Private credit fund, targeting $200M, first Form D on record, $100K already sold",
+   "filed": "2026-12-03",
+   "form": "D",
+   "location": "Atlanta, GA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2160072/000091406226000060/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2160072/000091406226000060/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  }
+ ]
+}

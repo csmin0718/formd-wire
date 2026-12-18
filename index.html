@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FormD Wire — every new private fund, decoded from the filing</title>
+<meta name="description" content="FormD Wire reads every SEC Form D filing, flags first-time fund managers, scores fresh mandates and delivers the weekly private-capital feed that fund administrators, placement agents and LPs act on.">
+<meta name="theme-color" content="#f4f1e9">
+<link rel="canonical" href="https://formdwire.com/">
+<meta property="og:site_name" content="FormD Wire">
+<meta property="og:title" content="FormD Wire — every new private fund, decoded from the filing">
+<meta property="og:description" content="1,200 Form D filings a week, parsed into a ranked feed of new funds, first-time managers and capital still to be raised.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://formdwire.com/">
+<meta property="og:image" content="https://formdwire.com/assets/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FormD Wire — every new private fund, decoded from the filing that announces it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FormD Wire — every new private fund, decoded from the filing">
+<meta name="twitter:description" content="1,200 Form D filings a week, parsed into a ranked feed of new funds, first-time managers and capital still to be raised.">
+<meta name="twitter:image" content="https://formdwire.com/assets/og-image.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">F</span>
+      <span class="brand-name">FormD Wire</span>
+    </a>
+    <nav class="nav">
+      <a href="#product">Product</a>
+      <a href="#tape">This week</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn ghost small hide-xs" href="app.html">Open the feed</a>
+      <a class="btn small" href="#pricing">Start free</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>SEC EDGAR · Form D &amp; D/A · <span id="hero-updated">updated every weekday</span></div>
+        <h1>Every new private fund, <em>decoded</em> from the filing that announces it.</h1>
+        <p class="hero-sub">
+          About 1,200 Form D notices land in EDGAR every week. FormD Wire parses each one,
+          separates first-time managers from serial funds, and ranks the ones with fresh money
+          and an unfilled mandate — before the round is public anywhere else.
+        </p>
+        <div class="hero-cta">
+          <a class="btn accent" href="app.html">See this week’s feed →</a>
+          <a class="btn ghost" href="#pricing">Get the free weekly digest</a>
+        </div>
+        <p class="hero-note">No card for the free tier. Public records only. Not investment advice.</p>
+      </div>
+
+      <aside class="tape" aria-label="Latest filings">
+        <div class="tape-head"><span><span class="dot"></span>Latest filings</span><span id="tape-window">—</span></div>
+        <div id="tape-rows">
+          <div class="tape-row"><div class="tape-name">Loading live filings…</div><div class="tape-amt">—</div></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="wrap">
+    <div class="stats" id="stats">
+      <div class="stat">
+        <div class="stat-label">New funds this week</div>
+        <div class="stat-value" id="stat-funds">—</div>
+        <div class="stat-sub" id="stat-funds-sub">Form D notices, amendments excluded</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Stated capital</div>
+        <div class="stat-value" id="stat-capital">—</div>
+        <div class="stat-sub">Total offering amount as filed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">First-time filers</div>
+        <div class="stat-value" id="stat-emerging">—</div>
+        <div class="stat-sub">No prior Form D on record</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Median offering</div>
+        <div class="stat-value" id="stat-median">—</div>
+        <div class="stat-sub">Pooled funds, stated size</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="section" id="product">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">The blind spot</div>
+          <h2>Fund formation is public.<br>It is just unreadable.</h2>
+        </div>
+        <p>
+          A new fund announces itself in an XML file nobody opens, fifteen days after its first sale.
+          By the time it shows up in a database or a news story, the administrator, the auditor and the
+          prime broker have already been chosen.
+        </p>
+      </div>
+      <div class="problem">
+        <div class="problem-item">
+          <div class="k">01 / volume</div>
+          <h3>1,200 filings a week</h3>
+          <p>Form D and D/A notices arrive as raw XML across nearly 150 pages of EDGAR search results. There is no “new funds only” view, no manager grouping, no way to follow one sponsor across vehicles.</p>
+        </div>
+        <div class="problem-item">
+          <div class="k">02 / noise</div>
+          <h3>Amendments hide the news</h3>
+          <p>More than a quarter of all filings are amendments. The actual event — a first-time manager opening a fund, or a $300M target with nothing sold — is buried between them.</p>
+        </div>
+        <div class="problem-item">
+          <div class="k">03 / timing</div>
+          <h3>The first 15 days decide</h3>
+          <p>Service providers get picked in the first weeks of a fund’s life. After that, the mandate is gone. A quarterly database cannot win that window; a daily read of the tape can.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">What you get</div>
+          <h2>A reading of the tape,<br>not another directory.</h2>
+        </div>
+        <p>Every row is a real filing, linked to its source document. Everything below is computed from the filing itself — no estimates, no scraped contact lists.</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="idx">01</div>
+          <h3>First-time manager flag</h3>
+          <p>We check each issuer’s CIK against its own filing history. If there is no prior Form D, the row is marked — the earliest possible signal that a new sponsor is raising.</p>
+        </div>
+        <div class="feature">
+          <div class="idx">02</div>
+          <h3>Mandate score A / B / C</h3>
+          <p>A transparent 0–100 fit score built from stated size, first-time status, general solicitation, first-sale timing, external marketers and entity age. The formula is published in the app.</p>
+        </div>
+        <div class="feature">
+          <div class="idx">03</div>
+          <h3>Capital still to raise</h3>
+          <p>Offering, sold and remaining amounts side by side, so you can tell a fund that opened last week from one that is 80% closed.</p>
+        </div>
+        <div class="feature">
+          <div class="idx">04</div>
+          <h3>506(c) marketing signal</h3>
+          <p>Funds relying on general solicitation are openly looking for investors. Flagged separately — the clearest buying signal in the whole dataset.</p>
+        </div>
+        <div class="feature">
+          <div class="idx">05</div>
+          <h3>The people on the filing</h3>
+          <p>Related persons and their roles exactly as reported — the executive officer, the general partner, the signer’s title. No guessed emails, no purchased lists.</p>
+        </div>
+        <div class="feature">
+          <div class="idx">06</div>
+          <h3>Daily refresh, weekly digest</h3>
+          <p>The pipeline re-reads EDGAR every weekday morning. Pro users get the full feed and watchlist alerts; the free tier gets a Monday digest of the top ten.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE TAPE -->
+  <section class="section" id="tape">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Live from EDGAR</div>
+          <h2>This week’s tape.</h2>
+        </div>
+        <p id="tape-caption">Pulled from the same feed the app runs on. Amounts are as filed and often self-reported; “not stated” means the manager left it blank.</p>
+      </div>
+      <div class="table-shell">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Issuer</th>
+              <th>Strategy</th>
+              <th>Filed</th>
+              <th class="right">Offering</th>
+              <th class="right">Sold</th>
+              <th>Signal</th>
+            </tr>
+          </thead>
+          <tbody id="tape-table">
+            <tr><td colspan="6" class="empty">Loading the latest filings…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;flex-wrap:wrap">
+        <p class="hero-note" id="tape-count">—</p>
+        <a class="btn ghost small" href="app.html">Filter the full feed →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">How it works</div>
+          <h2>Three steps, no analyst in the loop.</h2>
+        </div>
+        <p>The whole pipeline is a single Python script on a schedule. It is the same code that produced the table above, and it runs without an API key.</p>
+      </div>
+      <div class="how">
+        <div class="how-step">
+          <h3>Index</h3>
+          <p>Every weekday the collector queries EDGAR’s full-text index for Form D and D/A filings over a rolling window, following pagination to the last page.</p>
+        </div>
+        <div class="how-step">
+          <h3>Parse &amp; decode</h3>
+          <p>Each document is downloaded, parsed field by field, then grouped by manager, checked against the issuer’s filing history and scored for mandate fit.</p>
+        </div>
+        <div class="how-step">
+          <h3>Publish</h3>
+          <p>The feed is written to a static JSON file, deployed with the site. No database, no server to keep alive, nothing that can quietly stop working.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Pricing</div>
+          <h2>Priced like a tool,<br>sold like a list.</h2>
+        </div>
+        <div>
+          <p>One new mandate pays for a year. Cancel in two clicks; the files you exported stay yours.</p>
+          <div class="pricing-toggle" role="group" aria-label="Billing period" style="margin-top:16px">
+            <button type="button" data-period="monthly" class="active">Monthly</button>
+            <button type="button" data-period="annual">Annual · 2 months free</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <p class="tagline">For the once-a-week check-in.</p>
+          <div class="price" data-price="free">$0</div>
+          <div class="price-note">No card required</div>
+          <ul>
+            <li>Monday digest: this week's top 10 funds</li>
+            <li>Weekly totals and strategy mix</li>
+            <li>7-day delayed feed, 12 rows per day</li>
+            <li>Every row links to the EDGAR filing</li>
+          </ul>
+          <a class="btn ghost" href="#signup" data-plan="free">Start free</a>
+        </div>
+
+        <div class="plan featured">
+          <h3>Pro</h3>
+          <p class="tagline">For fund administrators, placement agents and formation lawyers.</p>
+          <div class="price" data-price="pro"><span data-amount>$79</span><span data-suffix>/mo</span></div>
+          <div class="price-note" data-note="pro">Billed monthly, cancel anytime</div>
+          <ul>
+            <li>Full feed — every new fund and amendment</li>
+            <li>Filters by strategy, state, size, 506(c), tier</li>
+            <li>Watchlist with email alerts on new filings</li>
+            <li>CSV export of any view</li>
+            <li>Two seats, shared watchlist</li>
+          </ul>
+          <button class="btn accent" data-checkout="pro">Start 7-day trial</button>
+        </div>
+
+        <div class="plan">
+          <h3>Studio</h3>
+          <p class="tagline">For teams that pipe the feed into a CRM.</p>
+          <div class="price" data-price="studio"><span data-amount>$249</span><span data-suffix>/mo</span></div>
+          <div class="price-note" data-note="studio">Billed monthly, cancel anytime</div>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>Read-only JSON API + webhook on new filing</li>
+            <li>Five seats, unlimited saved views</li>
+            <li>Historical backfill (36 months)</li>
+            <li>Commercial data licence for internal use</li>
+          </ul>
+          <button class="btn ghost" data-checkout="studio">Start 7-day trial</button>
+        </div>
+      </div>
+      <p class="hero-note" style="margin-top:16px">
+        Prices in USD, excluding VAT where applicable. The prototype ships with checkout hooks for any hosted checkout —
+        Paddle, Polar, Creem, Stripe or Toss Payments — see <code>assets/config.js</code>.
+      </p>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Who buys this</div>
+          <h2>The people who get paid<br>when a fund is born.</h2>
+        </div>
+        <p>Four jobs share one need: knowing which manager is raising, how much, and whether anyone is already in.</p>
+      </div>
+      <div class="who">
+        <div class="who-item">
+          <h3>Fund administrators</h3>
+          <p>New funds need a home for their books. A first-time manager filing in your state is a warm call, not a cold one.</p>
+        </div>
+        <div class="who-item">
+          <h3>Placement agents</h3>
+          <p>506(c) funds are already marketing. Filter to them, check the capital still to raise, and you have a pitch with a number in it.</p>
+        </div>
+        <div class="who-item">
+          <h3>Formation lawyers &amp; auditors</h3>
+          <p>The filing date is the moment the entity exists. Reach the sponsor while the LPA is still a draft.</p>
+        </div>
+        <div class="who-item">
+          <h3>LPs &amp; scouts</h3>
+          <p>Emerging managers are cheap early and oversubscribed late. Track first-time filers by strategy before the track record is obvious.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">FAQ</div>
+          <h2>What this is, and what it isn’t.</h2>
+        </div>
+        <p>Short answers, no hedging. If something here is wrong, the source filing is one click away in the app.</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Where does the data come from?</summary>
+          <p>SEC EDGAR: the full-text index (<code>efts.sec.gov</code>), each filing’s <code>primary_doc.xml</code>, and the issuer’s own filing history (<code>data.sec.gov</code>). All public. Every row links to the original document.</p>
+        </details>
+        <details>
+          <summary>What exactly is a Form D?</summary>
+          <p>A notice that a company or fund is selling securities in a private offering under Regulation D. It must be filed within 15 days of the first sale. It is not a closing, not a performance record, and the amounts are self-reported.</p>
+        </details>
+        <details>
+          <summary>How is a “first-time manager” defined?</summary>
+          <p>The issuer’s CIK has no earlier Form D or D/A in its filing history. It is an issuer-level test: a new legal entity from an experienced sponsor also counts as first-time, which is why the row also shows the prior filing count.</p>
+        </details>
+        <details>
+          <summary>How is the A/B/C score calculated?</summary>
+          <p>Additive and published: stated size (up to 28 points), first-time status (25), 506(c) general solicitation (15), first sale still pending (8), external marketer (6), entity age under three years (6), amendments −10. A ≥ 65, B ≥ 45, otherwise C.</p>
+        </details>
+        <details>
+          <summary>Do you sell emails or phone numbers?</summary>
+          <p>No. We publish what the filing reports: issuer, address, related persons, roles and the signer’s title. Buying scraped contact lists is a different, dirtier business and we are not in it.</p>
+        </details>
+        <details>
+          <summary>Is this investment advice?</summary>
+          <p>No. FormD Wire is a document-reading tool for public filings. It is not affiliated with the SEC and it makes no recommendation about any fund or security.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap">
+    <div class="cta-band">
+      <h2>Read this week’s filings before your competitors open their inbox.</h2>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn accent" href="app.html">Open the feed →</a>
+        <a class="btn ghost" href="#pricing">Start free</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark">F</span><span class="brand-name">FormD Wire</span></a>
+        <p style="margin-top:12px;max-width:34ch">A daily reading of every Form D filed in the United States, built for the people who serve new funds.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="app.html">The feed</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#tape">This week’s tape</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Data</h4>
+        <ul>
+          <li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">EDGAR full-text search</a></li>
+          <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;type=D" target="_blank" rel="noopener">Form D filings</a></li>
+          <li><a href="data/meta.json">Feed metadata (JSON)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#faq">Terms &amp; disclaimer</a></li>
+          <li><a href="#faq">Privacy</a></li>
+          <li><a href="mailto:hello@formdwire.com">hello@formdwire.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">
+      © <span id="year">2026</span> FormD Wire. Data derived from public SEC EDGAR filings; amounts and descriptions are
+      self-reported by filers and may be incomplete. FormD Wire is not affiliated with, endorsed by or acting on behalf of
+      the U.S. Securities and Exchange Commission, and nothing here is investment, legal or tax advice.
+    </p>
+  </div>
+</footer>
+
+<div id="modal-root"></div>
+
+<script src="assets/config.js"></script>
+<script src="assets/util.js"></script>
+<script src="assets/billing.js"></script>
+<script src="assets/landing.js"></script>
+</body>
+</html>

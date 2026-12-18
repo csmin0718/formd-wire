@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feed — FormD Wire</title>
+<meta name="description" content="Every new private fund, ranked. Filter Form D filings by strategy, state, size, first-time manager and general solicitation.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4f1e9">
+<meta property="og:site_name" content="FormD Wire">
+<meta property="og:title" content="The FormD Wire feed — every new private fund, ranked">
+<meta property="og:description" content="Filter SEC Form D filings by strategy, state, size, first-time manager and 506(c) general solicitation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://formdwire.com/app.html">
+<meta property="og:image" content="https://formdwire.com/assets/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FormD Wire — every new private fund, decoded from the filing that announces it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The FormD Wire feed — every new private fund, ranked">
+<meta name="twitter:description" content="Filter SEC Form D filings by strategy, state, size, first-time manager and 506(c) general solicitation.">
+<meta name="twitter:image" content="https://formdwire.com/assets/og-image.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="app-body">
+
+<header class="topbar app-topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">F</span>
+      <span class="brand-name">FormD Wire</span>
+    </a>
+    <span class="window-chip" id="window-chip">loading window…</span>
+    <div class="topbar-actions">
+      <span class="window-chip hide-xs" id="plan-chip">Free tier</span>
+      <a class="btn ghost small hide-sm" href="index.html#pricing">Pricing</a>
+      <button class="btn small accent" type="button" data-checkout="pro" id="upgrade-btn">Upgrade to Pro</button>
+      <div class="avatar" title="Your account">SC</div>
+    </div>
+  </div>
+</header>
+
+<div class="app-shell">
+  <!-- FILTER RAIL -->
+  <aside class="rail" aria-label="Filters">
+    <div class="rail-card">
+      <div class="rail-title">Search</div>
+      <input class="search" id="q" type="search" placeholder="Issuer, principal, city…" autocomplete="off">
+      <div class="seg" role="group" aria-label="Segment" style="margin-top:10px">
+        <button type="button" data-seg="all" class="active">All</button>
+        <button type="button" data-seg="pooled">Funds</button>
+        <button type="button" data-seg="operating">Companies</button>
+      </div>
+      <label class="check"><input type="checkbox" id="only-watch"> Only my watchlist <span class="count" id="watch-count">0</span></label>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">Fund strategy</div>
+      <div id="strategy-list"></div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">Location &amp; size</div>
+      <div class="field">
+        <label for="state">State of the issuer</label>
+        <select id="state"><option value="">All states</option></select>
+      </div>
+      <div class="field">
+        <label for="size">Stated offering size</label>
+        <select id="size">
+          <option value="">Any size</option>
+          <option value="0-1000000">Under $1M</option>
+          <option value="1000000-5000000">$1M – $5M</option>
+          <option value="5000000-25000000">$5M – $25M</option>
+          <option value="25000000-100000000">$25M – $100M</option>
+          <option value="100000000-">$100M and up</option>
+          <option value="unstated">Not stated</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">Signals</div>
+      <label class="check"><input type="checkbox" data-flag="first"> First-time manager</label>
+      <label class="check"><input type="checkbox" data-flag="506c"> 506(c) general solicitation</label>
+      <label class="check"><input type="checkbox" data-flag="marketer"> Uses external marketer</label>
+      <label class="check"><input type="checkbox" data-flag="pending"> First sale not yet made</label>
+      <label class="check"><input type="checkbox" data-flag="tierA"> Tier A only</label>
+      <label class="check"><input type="checkbox" data-flag="fresh"> Nothing sold yet</label>
+      <button class="btn ghost small rail-reset" type="button" id="reset">Clear all filters</button>
+    </div>
+
+    <p class="rail-summary" id="rail-summary"></p>
+  </aside>
+
+  <!-- FEED -->
+  <main class="feed">
+    <div id="preview-banner"></div>
+
+    <section class="kpis" id="kpis" aria-label="Summary for the current filter"></section>
+
+    <section class="charts">
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title">Filings per day</span>
+          <span class="right hero-note" id="trend-note">—</span>
+        </div>
+        <div class="chart-body">
+          <div class="spark" id="trend"></div>
+          <div class="spark-x"><span id="trend-start">—</span><span id="trend-end">—</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><span class="panel-title">Strategy mix</span><span class="right hero-note">by count</span></div>
+        <div class="chart-body" id="mix"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <span class="count" id="result-count">loading…</span>
+        <span class="count hide-sm" id="sort-note"></span>
+        <span class="spacer"></span>
+        <button class="btn ghost small" type="button" id="export">Export CSV</button>
+        <button class="btn small" type="button" id="saved-view">Watchlist</button>
+      </div>
+      <div style="overflow-x:auto">
+        <table class="feed-table" id="table">
+          <thead>
+            <tr>
+              <th style="width:26px" aria-label="Watch"></th>
+              <th data-sort="name">Issuer</th>
+              <th data-sort="strategy" class="hide-sm">Strategy</th>
+              <th data-sort="filed" class="sorted">Filed</th>
+              <th data-sort="offering" class="right">Offering</th>
+              <th data-sort="sold" class="right hide-sm">Sold</th>
+              <th class="right hide-sm">Left</th>
+              <th class="right hide-sm">Investors</th>
+              <th data-sort="score" class="right">Score</th>
+            </tr>
+          </thead>
+          <tbody id="rows"><tr><td colspan="9" class="empty">Loading the Form D feed…</td></tr></tbody>
+        </table>
+      </div>
+      <div id="gate"></div>
+      <div class="pager" id="pager"></div>
+    </section>
+
+    <p class="hero-note" id="foot-note" style="margin-top:4px"></p>
+  </main>
+</div>
+
+<div id="modal-root"></div>
+
+<script src="assets/config.js"></script>
+<script src="assets/util.js"></script>
+<script src="assets/billing.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
