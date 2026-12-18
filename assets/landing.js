@@ -1,4 +1,4 @@
-/* Landing page: hydrate live numbers, the latest-filings tape and the radar status from data/meta.json. */
+/* Landing page: hydrate live numbers, the latest-filings tape, the Form D capital chart and the radar status from data/meta.json. */
 (function () {
   const U = window.FDWUtil;
   const I = window.FDWI18n;
@@ -9,6 +9,43 @@
     const el = document.getElementById(id);
     if (el) el.textContent = text;
   }
+  function isKo() { return I ? I.getLang() === "ko" : false; }
+
+  // One-line "direction (read)" for a Form D row: where the capital is in its raise.
+  function flowDirection(r) {
+    const ko = isKo();
+    const ratio = (r.offering && r.sold) ? r.sold / r.offering : 0;
+    const open = (r.exemptions || []).indexOf("506C") >= 0;
+    if (r.is_amendment) return ko ? "정정 공시 — 기존 모집 업데이트" : "Amendment — update to an existing raise";
+    if (r.first_time && open) return ko ? "신생 운용사 공개 모집 — 가장 이른 유입 신호" : "New manager, openly raising — earliest inflow signal";
+    if (r.first_time) return ko ? "신생 운용사 — 첫 자금 모집" : "New manager — first capital raise";
+    if (ratio >= 0.8) return ko ? "마감 임박 — 자금 대부분 확보" : "Nearly closed — most capital already raised";
+    if (r.sold === 0) return ko ? "막 시작 — 아직 판매 전" : "Just opened — nothing sold yet";
+    if (r.tier === "A") return ko ? "A등급 — 자금 유입 가시성 높음" : "Tier A — high-visibility inflow";
+    return ko ? "모집 진행 중" : "Raising in progress";
+  }
+
+  function esc(s) { return U.esc(s); }
+
+  // Simple horizontal SVG bar chart of stated capital by strategy.
+  function strategyChart(rows) {
+    const list = (rows || []).filter((r) => r.capital > 0).slice(0, 7);
+    if (!list.length) return "";
+    const rowH = 24, labelW = 150, valW = 72, W = 620;
+    const max = Math.max.apply(null, list.map((r) => r.capital).concat([1]));
+    const chartW = W - labelW - valW;
+    const H = list.length * rowH + 6;
+    let out = '<svg class="hb" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + esc(T("live.chartTitle")) + '" preserveAspectRatio="xMinYMin meet">';
+    list.forEach((r, i) => {
+      const y = i * rowH;
+      const bw = Math.max(2, Math.round(r.capital / max * chartW));
+      out += '<text class="hb-label" x="' + (labelW - 8) + '" y="' + (y + 16) + '" text-anchor="end">' + esc(U.strategyLabel(r.label)) + "</text>";
+      out += '<rect class="hb-pos" x="' + labelW + '" y="' + (y + 5) + '" width="' + bw + '" height="12" rx="2"></rect>';
+      out += '<text class="hb-val" x="' + (labelW + bw + 6) + '" y="' + (y + 16) + '">' + esc(U.money(r.capital)) + "</text>";
+    });
+    out += "</svg>";
+    return out;
+  }
 
   function mount(meta) {
     lastMeta = meta;
@@ -16,11 +53,6 @@
     const window_ = meta.meta || {};
     setText("year", new Date().getFullYear());
     if (window_.window_start) {
-      setText("hero-updated", T("landing.heroUpdated", {
-        days: window_.days || 7,
-        start: U.shortDate(window_.window_start),
-        end: U.shortDate(window_.window_end)
-      }));
       setText("tape-window", U.shortDate(window_.window_start) + " – " + U.shortDate(window_.window_end));
     }
     setText("stat-funds", U.num(stats.pooled_new || stats.new_filings));
@@ -52,7 +84,7 @@
         .join("");
     }
 
-    // --- table preview (6 rows) ---
+    // --- table preview (6 rows) with a direction reading ---
     const tbody = document.getElementById("tape-table");
     if (tbody && preview.length) {
       tbody.innerHTML = preview
@@ -71,11 +103,16 @@
             '<td class="right num">' + U.money(r.offering) + "</td>" +
             '<td class="right num">' + U.money(r.sold, { zeroDash: true }) + "</td>" +
             "<td>" + signals.join(" ") + "</td>" +
+            '<td><span class="sig">' + U.esc(flowDirection(r)) + "</span></td>" +
             "</tr>"
           );
         })
         .join("");
     }
+    // --- capital by strategy chart ---
+    const chart = document.getElementById("strategy-chart");
+    if (chart) chart.innerHTML = strategyChart(stats.by_strategy);
+
     setText("tape-count", T("landing.tapeCount", {
       n: U.num(stats.new_filings),
       pooled: U.num(stats.pooled_new),
@@ -102,7 +139,7 @@
   function fallback() {
     const tbody = document.getElementById("tape-table");
     if (tbody) {
-      tbody.innerHTML = '<tr><td colspan="6" class="empty">' + T("landing.fallback") + "</td></tr>";
+      tbody.innerHTML = '<tr><td colspan="7" class="empty">' + T("landing.fallback") + "</td></tr>";
     }
     ["stat-funds", "stat-capital", "stat-emerging", "stat-median"].forEach((id) => setText(id, "—"));
     const radar = document.getElementById("radar-status");
