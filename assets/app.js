@@ -172,8 +172,27 @@
     });
   }
 
+  // Direct link for customers: app.html?license=1 (or app.html#license) opens
+  // the license key modal on load, unless this browser is already unlocked.
+  function licenseRequestedInUrl() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      if (params.has("license")) {
+        const v = String(params.get("license") || "").trim().toLowerCase();
+        if (v !== "0" && v !== "false" && v !== "no") return true;
+      }
+    } catch (e) {}
+    return /^#license(?:$|[=&?])/i.test(window.location.hash || "");
+  }
+  function openLicenseFromUrl() {
+    if (!licenseRequestedInUrl()) return;
+    if (isPro()) return;
+    openLicenseModal();
+  }
+
   /* ---------------------------------------------------------------- data */
   function boot() {
+    openLicenseFromUrl();
     fetch("data/data.json", { cache: "no-store" })
       .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then((data) => {
@@ -286,6 +305,7 @@
 
   /* -------------------------------------------------------------- render */
   function render() {
+    if (!state.data) return;
     const rows = filtered();
     renderKpis(rows);
     renderTrend();
