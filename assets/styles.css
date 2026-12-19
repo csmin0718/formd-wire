@@ -1092,6 +1092,8 @@ body.t20-open { overflow: hidden; }
   .t20-body.detail-open .t20-detail { display: block; }
   .t20-back { display: inline-flex; }
   .t20-stats { grid-template-columns: 1fr 1fr; }
+  .t20-stat .v { font-size: 15.5px; }
+  .t20-stat .v.t20-v-sm { font-size: 14px; }
   .t20-cols { grid-template-columns: 1fr; gap: 0; }
   .t20-d-name { font-size: 22px; }
   .t20-sig li { grid-template-columns: 48px minmax(0, 1fr) auto; }
