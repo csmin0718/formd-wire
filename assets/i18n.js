@@ -196,7 +196,19 @@
       "app.license.help": "Key not working? Write to {email}.",
       "app.license.gateHint": "Already paid?",
       "app.license.gate": "Enter your license key",
-      "app.license.exportBtn": "Enter license key"
+      "app.license.exportBtn": "Enter license key",
+      // side-menu.js — right-side data menu snapshot
+      "side.loading": "Loading today's data…",
+      "side.snap13fLabel": "BlackRock 13F",
+      "side.snap13fValue": "{value} · top {ticker}",
+      "side.snapFuturesLabel": "Futures & options",
+      "side.snapFuturesValue": "ES {es} · NQ {nq}",
+      "side.snapVixLabel": "VIX",
+      "side.snapVixValue": "{vix} ({chg})",
+      "side.snapVcpeLabel": "VC & PE flows",
+      "side.snapVcpeValue": "{n} Form D · {cap} new",
+      "side.snapCatLabel": "Put/call & sentiment",
+      "side.snapCatValue": "Fear & Greed {fg} · P/C {pc}"
     },
     ko: {
       "landing.heroUpdated": "최근 {days}일 · {start} – {end}",
@@ -382,7 +394,19 @@
       "app.license.help": "키가 열리지 않으면 {email} 주소로 문의해 주세요.",
       "app.license.gateHint": "이미 결제하셨나요?",
       "app.license.gate": "라이선스 키 입력",
-      "app.license.exportBtn": "라이선스 키 입력"
+      "app.license.exportBtn": "라이선스 키 입력",
+      // side-menu.js — right-side data menu snapshot
+      "side.loading": "오늘의 데이터를 불러오는 중…",
+      "side.snap13fLabel": "블랙록 13F",
+      "side.snap13fValue": "{value} · 최대 {ticker}",
+      "side.snapFuturesLabel": "선물·옵션",
+      "side.snapFuturesValue": "ES {es} · NQ {nq}",
+      "side.snapVixLabel": "VIX",
+      "side.snapVixValue": "{vix} ({chg})",
+      "side.snapVcpeLabel": "VC·PE 자금 흐름",
+      "side.snapVcpeValue": "Form D {n}건 · 신규 {cap}",
+      "side.snapCatLabel": "풋/콜·심리",
+      "side.snapCatValue": "공포탐욕 {fg} · 풋/콜 {pc}"
     }
   };
 

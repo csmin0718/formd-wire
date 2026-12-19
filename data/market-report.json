@@ -1973,6 +1973,1655 @@
    }
   }
  },
+ "sec_13f": {
+  "as_of": {
+   "en": "SEC EDGAR Form 13F-HR · Q3 2026 (period 2026-09-30) · retrieved 2026-12-19",
+   "ko": "SEC EDGAR Form 13F-HR · 2026년 3분기(기준일 2026-09-30) · 2026-12-19 조회"
+  },
+  "disclaimer": {
+   "en": "Public SEC 13F filing data only · Not investment advice",
+   "ko": "미국 SEC 13F 공개 공시 데이터만 사용 · 투자 추천이 아닙니다"
+  },
+  "lag_note": {
+   "en": "13F reporting lag: Form 13F-HR is due within 45 days after quarter-end. BlackRock's Q3 2026 filing (period Sep 30, 2026) was filed Nov 13, 2026 — 44 days after the quarter ended and 36 days before this Dec 19, 2026 snapshot. The holdings are quarter-end positions, not a live portfolio, and nothing here is a recommendation.",
+   "ko": "13F 공시 시차: Form 13F-HR는 분기 종료 후 45일 이내 제출합니다. 블랙록의 2026년 3분기 공시(기준일 2026-09-30)는 2026-11-13 제출 — 분기 종료 44일 후이며, 이 2026-12-19 스냅샷보다 36일 앞선 자료입니다. 보유 현황은 분기 말 시점의 포지션이며 실시간 포트폴리오가 아니고, 이 내용은 투자 추천이 아닙니다."
+  },
+  "value_note": {
+   "en": "Values are U.S. dollar market values at the quarter-end close as reported in each Form 13F information table. Share counts are reported shares (common/ordinary lines; PUT/CALL option lines and principal-amount notes are excluded from share totals).",
+   "ko": "가치는 각 Form 13F 정보표에 신고된 분기 말 미국 달러 시가입니다. 주식 수는 신고된 주식(보통주) 기준이며, PUT/CALL 옵션 행과 원금(PRN) 채권 행은 주식 합계에서 제외했습니다."
+  },
+  "sources": [
+   {
+    "label": "SEC EDGAR — BlackRock, Inc. Form 13F-HR (filed 2026-11-13, period 2026-09-30)",
+    "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/"
+   },
+   {
+    "label": "SEC EDGAR — BlackRock, Inc. Form 13F-HR information table (XML)",
+    "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/form13fInfoTable.xml"
+   },
+   {
+    "label": "SEC EDGAR — BlackRock, Inc. Form 13F-HR Q2 2026 (filed 2026-08-07, period 2026-06-30)",
+    "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003238/"
+   },
+   {
+    "label": "SEC EDGAR — State Street Corp Form 13F-HR (filed 2026-11-12, period 2026-09-30)",
+    "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000747/"
+   },
+   {
+    "label": "SEC EDGAR — JPMorgan Chase & Co Form 13F-HR (filed 2026-11-12, period 2026-09-30)",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000404/"
+   },
+   {
+    "label": "SEC EDGAR — Form 13F filings search",
+    "url": "https://www.sec.gov/edgar/search/"
+   }
+  ],
+  "filers": [
+   {
+    "id": "blackrock",
+    "label": {
+     "en": "BlackRock, Inc.",
+     "ko": "블랙록"
+    },
+    "short": {
+     "en": "BlackRock",
+     "ko": "블랙록"
+    },
+    "role": {
+     "en": "World's largest asset manager, filing a 13F combination report covering 30 included managers.",
+     "ko": "세계 최대 자산운용사로, 30개 포함 운용사를 묶은 13F 통합 보고(COMBINATION REPORT)를 제출합니다."
+    },
+    "cik": "0002012383",
+    "accession": "0002012383-26-003985",
+    "filed": "2026-11-13",
+    "period": "2026-09-30",
+    "report_type": "13F COMBINATION REPORT",
+    "total_value": 6791591104981,
+    "total_value_q2": 6729538649155,
+    "total_value_change_pct": 0.9,
+    "table_entries": 50911,
+    "other_managers": 30,
+    "top_n": 10,
+    "top_share_pct": 30.6,
+    "q2_filed": "2026-08-07",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/",
+    "primary_doc_url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/primary_doc.xml",
+    "info_table_url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/form13fInfoTable.xml",
+    "q2_filing_url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003238/",
+    "holdings": [
+     {
+      "ticker": "NVDA",
+      "name": "NVIDIA CORPORATION",
+      "name_ko": "엔비디아",
+      "class": "COM",
+      "cusip": "67066G104",
+      "value": 443259525419,
+      "shares": 1940885915,
+      "q2_value": 388558449933,
+      "q2_shares": 1941918386,
+      "dq_value": 54701075486,
+      "dq_shares": -1032471,
+      "dq_shares_pct": -0.05,
+      "dq_value_pct": 14.08,
+      "share_pct": 6.53
+     },
+     {
+      "ticker": "AAPL",
+      "name": "APPLE INC",
+      "name_ko": "애플",
+      "class": "COM",
+      "cusip": "037833100",
+      "value": 385329896040,
+      "shares": 1157077341,
+      "q2_value": 336524794350,
+      "q2_shares": 1162996939,
+      "dq_value": 48805101690,
+      "dq_shares": -5919598,
+      "dq_shares_pct": -0.51,
+      "dq_value_pct": 14.5,
+      "share_pct": 5.67
+     },
+     {
+      "ticker": "MSFT",
+      "name": "MICROSOFT CORP",
+      "name_ko": "마이크로소프트",
+      "class": "COM",
+      "cusip": "594918104",
+      "value": 311391427892,
+      "shares": 607119181,
+      "q2_value": 226560080545,
+      "q2_shares": 607367113,
+      "dq_value": 84831347347,
+      "dq_shares": -247932,
+      "dq_shares_pct": -0.04,
+      "dq_value_pct": 37.44,
+      "share_pct": 4.58
+     },
+     {
+      "ticker": "AMZN",
+      "name": "AMAZON COM INC",
+      "name_ko": "아마존",
+      "class": "COM",
+      "cusip": "023135106",
+      "value": 186334498272,
+      "shares": 747880787,
+      "q2_value": 178374499401,
+      "q2_shares": 748403539,
+      "dq_value": 7959998871,
+      "dq_shares": -522752,
+      "dq_shares_pct": -0.07,
+      "dq_value_pct": 4.46,
+      "share_pct": 2.74
+     },
+     {
+      "ticker": "GOOGL",
+      "name": "ALPHABET INC",
+      "name_ko": "알파벳",
+      "class": "CAP STK CL A",
+      "cusip": "02079K305",
+      "value": 157941946213,
+      "shares": 459026815,
+      "q2_value": 164737850334,
+      "q2_shares": 460972803,
+      "dq_value": -6795904121,
+      "dq_shares": -1945988,
+      "dq_shares_pct": -0.42,
+      "dq_value_pct": -4.13,
+      "share_pct": 2.33
+     },
+     {
+      "ticker": "AVGO",
+      "name": "BROADCOM INC",
+      "name_ko": "브로드컴",
+      "class": "COM",
+      "cusip": "11135F101",
+      "value": 138917430867,
+      "shares": 395562035,
+      "q2_value": 150425272865,
+      "q2_shares": 398213826,
+      "dq_value": -11507841998,
+      "dq_shares": -2651791,
+      "dq_shares_pct": -0.67,
+      "dq_value_pct": -7.65,
+      "share_pct": 2.05
+     },
+     {
+      "ticker": "META",
+      "name": "META PLATFORMS INC",
+      "name_ko": "메타",
+      "class": "CL A",
+      "cusip": "30303M102",
+      "value": 125916171056,
+      "shares": 173634368,
+      "q2_value": 97672782359,
+      "q2_shares": 173396976,
+      "dq_value": 28243388697,
+      "dq_shares": 237392,
+      "dq_shares_pct": 0.14,
+      "dq_value_pct": 28.92,
+      "share_pct": 1.85
+     },
+     {
+      "ticker": "GOOG",
+      "name": "ALPHABET INC",
+      "name_ko": "알파벳",
+      "class": "CAP STK CL C",
+      "cusip": "02079K107",
+      "value": 124757490119,
+      "shares": 366136908,
+      "q2_value": 130704717750,
+      "q2_shares": 369922502,
+      "dq_value": -5947227631,
+      "dq_shares": -3785594,
+      "dq_shares_pct": -1.02,
+      "dq_value_pct": -4.55,
+      "share_pct": 1.84
+     },
+     {
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY INC",
+      "name_ko": "마이크론",
+      "class": "COM",
+      "cusip": "595112103",
+      "value": 111672046491,
+      "shares": 104845553,
+      "q2_value": 121001011030,
+      "q2_shares": 104827219,
+      "dq_value": -9328964539,
+      "dq_shares": 18334,
+      "dq_shares_pct": 0.02,
+      "dq_value_pct": -7.71,
+      "share_pct": 1.64
+     },
+     {
+      "ticker": "AMD",
+      "name": "ADVANCED MICRO DEVICES INC",
+      "name_ko": "AMD",
+      "class": "COM",
+      "cusip": "007903107",
+      "value": 93288378164,
+      "shares": 152491791,
+      "q2_value": 87311650335,
+      "q2_shares": 150301510,
+      "dq_value": 5976727829,
+      "dq_shares": 2190281,
+      "dq_shares_pct": 1.46,
+      "dq_value_pct": 6.85,
+      "share_pct": 1.37
+     }
+    ]
+   },
+   {
+    "id": "statestreet",
+    "label": {
+     "en": "State Street Corp",
+     "ko": "스테이트 스트리트"
+    },
+    "short": {
+     "en": "State Street",
+     "ko": "스테이트 스트리트"
+    },
+    "role": {
+     "en": "Custodian bank and asset manager; files a 13F holdings report covering 11 included managers.",
+     "ko": "수탁은행 겸 자산운용사로, 11개 포함 운용사를 묶은 13F 보유 보고(HOLDINGS REPORT)를 제출합니다."
+    },
+    "cik": "0000093751",
+    "accession": "0000093751-26-000747",
+    "filed": "2026-11-12",
+    "period": "2026-09-30",
+    "report_type": "13F HOLDINGS REPORT",
+    "total_value": 3435560457924,
+    "total_value_q2": 3371239854465,
+    "total_value_change_pct": 1.9,
+    "table_entries": 4310,
+    "other_managers": 11,
+    "top_n": 5,
+    "top_share_pct": 23.0,
+    "q2_filed": "2026-08-07",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000747/",
+    "primary_doc_url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000747/primary_doc.xml",
+    "info_table_url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000747/XML_Infotable.xml",
+    "q2_filing_url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000507/",
+    "holdings": [
+     {
+      "ticker": "NVDA",
+      "name": "NVIDIA CORPORATION",
+      "name_ko": "엔비디아",
+      "class": "COM",
+      "cusip": "67066G104",
+      "value": 234355573846,
+      "shares": 1025075347,
+      "q2_value": 202047567909,
+      "q2_shares": 1009783437,
+      "dq_value": 32308005937,
+      "dq_shares": 15291910,
+      "dq_shares_pct": 1.51,
+      "dq_value_pct": 15.99,
+      "share_pct": 6.82
+     },
+     {
+      "ticker": "AAPL",
+      "name": "APPLE INC",
+      "name_ko": "애플",
+      "class": "COM",
+      "cusip": "037833100",
+      "value": 207307440324,
+      "shares": 622507478,
+      "q2_value": 177993996255,
+      "q2_shares": 615129929,
+      "dq_value": 29313444069,
+      "dq_shares": 7377549,
+      "dq_shares_pct": 1.2,
+      "dq_value_pct": 16.47,
+      "share_pct": 6.03
+     },
+     {
+      "ticker": "MSFT",
+      "name": "MICROSOFT CORP",
+      "name_ko": "마이크로소프트",
+      "class": "COM",
+      "cusip": "594918104",
+      "value": 164495234861,
+      "shares": 320715997,
+      "q2_value": 117744958902,
+      "q2_shares": 315653206,
+      "dq_value": 46750275959,
+      "dq_shares": 5062791,
+      "dq_shares_pct": 1.6,
+      "dq_value_pct": 39.7,
+      "share_pct": 4.79
+     },
+     {
+      "ticker": "AMZN",
+      "name": "AMAZON COM INC",
+      "name_ko": "아마존",
+      "class": "COM",
+      "cusip": "023135106",
+      "value": 99782491359,
+      "shares": 400491637,
+      "q2_value": 94665539570,
+      "q2_shares": 397186958,
+      "dq_value": 5116951789,
+      "dq_shares": 3304679,
+      "dq_shares_pct": 0.83,
+      "dq_value_pct": 5.41,
+      "share_pct": 2.9
+     },
+     {
+      "ticker": "GOOGL",
+      "name": "ALPHABET INC",
+      "name_ko": "알파벳",
+      "class": "CAP STK CL A",
+      "cusip": "02079K305",
+      "value": 83356483602,
+      "shares": 242259020,
+      "q2_value": 85403303049,
+      "q2_shares": 238977259,
+      "dq_value": -2046819447,
+      "dq_shares": 3281761,
+      "dq_shares_pct": 1.37,
+      "dq_value_pct": -2.4,
+      "share_pct": 2.43
+     }
+    ]
+   },
+   {
+    "id": "jpmorgan",
+    "label": {
+     "en": "JPMorgan Chase & Co",
+     "ko": "JP모건 체이스"
+    },
+    "short": {
+     "en": "JPMorgan",
+     "ko": "JP모건"
+    },
+    "role": {
+     "en": "Largest U.S. bank; files a 13F holdings report covering 17 included managers.",
+     "ko": "미국 최대 은행으로, 17개 포함 운용사를 묶은 13F 보유 보고(HOLDINGS REPORT)를 제출합니다."
+    },
+    "cik": "0000019617",
+    "accession": "0000019617-26-000404",
+    "filed": "2026-11-12",
+    "period": "2026-09-30",
+    "report_type": "13F HOLDINGS REPORT",
+    "total_value": 1842872896476,
+    "total_value_q2": 1807041234839,
+    "total_value_change_pct": 2.0,
+    "table_entries": 35990,
+    "other_managers": 17,
+    "top_n": 5,
+    "top_share_pct": 19.0,
+    "q2_filed": "2026-08-12",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000404/",
+    "primary_doc_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000404/primary_doc.xml",
+    "info_table_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000404/Information_Table_09.30.2026.xml",
+    "q2_filing_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000325/",
+    "holdings": [
+     {
+      "ticker": "NVDA",
+      "name": "NVIDIA CORPORATION",
+      "name_ko": "엔비디아",
+      "class": "COMMON",
+      "cusip": "67066G104",
+      "value": 105008191161,
+      "shares": 462163595,
+      "q2_value": 87620410963,
+      "q2_shares": 449404578,
+      "dq_value": 17387780198,
+      "dq_shares": 12759017,
+      "dq_shares_pct": 2.84,
+      "dq_value_pct": 19.84,
+      "share_pct": 5.7
+     },
+     {
+      "ticker": "MSFT",
+      "name": "MICROSOFT CORP",
+      "name_ko": "마이크로소프트",
+      "class": "COMMON",
+      "cusip": "594918104",
+      "value": 80402431158,
+      "shares": 157973965,
+      "q2_value": 49820903974,
+      "q2_shares": 135173516,
+      "dq_value": 30581527184,
+      "dq_shares": 22800449,
+      "dq_shares_pct": 16.87,
+      "dq_value_pct": 61.38,
+      "share_pct": 4.36
+     },
+     {
+      "ticker": "AAPL",
+      "name": "APPLE INC",
+      "name_ko": "애플",
+      "class": "COMMON",
+      "cusip": "037833100",
+      "value": 74016494144,
+      "shares": 224700949,
+      "q2_value": 64451408654,
+      "q2_shares": 228762008,
+      "dq_value": 9565085490,
+      "dq_shares": -4061059,
+      "dq_shares_pct": -1.78,
+      "dq_value_pct": 14.84,
+      "share_pct": 4.02
+     },
+     {
+      "ticker": "GOOGL",
+      "name": "ALPHABET INC",
+      "name_ko": "알파벳",
+      "class": "COMMON",
+      "cusip": "02079K107",
+      "value": 46574541215,
+      "shares": 138072277,
+      "q2_value": 48418066184,
+      "q2_shares": 137833254,
+      "dq_value": -1843524969,
+      "dq_shares": 239023,
+      "dq_shares_pct": 0.17,
+      "dq_value_pct": -3.81,
+      "share_pct": 2.53
+     },
+     {
+      "ticker": "AMZN",
+      "name": "AMAZON COM INC",
+      "name_ko": "아마존",
+      "class": "COMMON",
+      "cusip": "023135106",
+      "value": 44258134195,
+      "shares": 179422440,
+      "q2_value": 40338513277,
+      "q2_shares": 167979147,
+      "dq_value": 3919620918,
+      "dq_shares": 11443293,
+      "dq_shares_pct": 6.81,
+      "dq_value_pct": 9.72,
+      "share_pct": 2.4
+     }
+    ]
+   }
+  ]
+ },
+ "futures_options": {
+  "as_of": {
+   "en": "Fri, Dec 18, 2026 · U.S. session close",
+   "ko": "2026년 12월 18일(금) · 미국 정규장 마감"
+  },
+  "session_date": "2026-12-18",
+  "note": {
+   "en": "Settlement prices and session statistics for the Dec 18, 2026 U.S. session. E-mini futures shown are the March 2027 contracts (ESH27, NQH27), the front month after the December contract expired on Dec 18. VIX is the Cboe cash index close. Factual market data only — not investment advice.",
+   "ko": "2026년 12월 18일 미국 세션의 정산가와 거래 통계입니다. 표시한 E-mini 선물은 12월물 만기 이후 최근월물이 된 2027년 3월물(ESH27, NQH27)입니다. VIX는 CBOE 현물지수 종가입니다. 사실 기반 시장 데이터만 담았으며 투자 추천이 아닙니다."
+  },
+  "futures": [
+   {
+    "code": "ES",
+    "symbol": "ESH27",
+    "name": {
+     "en": "E-mini S&P 500 futures (Mar 2027)",
+     "ko": "E-mini S&P 500 선물(2027년 3월물)"
+    },
+    "settle": 7372.0,
+    "prev_settle": 7260.75,
+    "change": 111.25,
+    "change_pct": 1.53,
+    "dir": "up",
+    "open": 7251.25,
+    "high": 7383.75,
+    "low": 7218.5,
+    "volume": 1747118,
+    "open_interest": 1952856,
+    "point_value_usd": 50
+   },
+   {
+    "code": "NQ",
+    "symbol": "NQH27",
+    "name": {
+     "en": "E-mini Nasdaq-100 futures (Mar 2027)",
+     "ko": "E-mini Nasdaq-100 선물(2027년 3월물)"
+    },
+    "settle": 28118.25,
+    "prev_settle": 27668.0,
+    "change": 450.25,
+    "change_pct": 1.63,
+    "dir": "up",
+    "open": 27539.5,
+    "high": 28153.25,
+    "low": 27371.0,
+    "volume": 652958,
+    "open_interest": 251288,
+    "point_value_usd": 20
+   }
+  ],
+  "vix": {
+   "symbol": "VIX",
+   "name": {
+    "en": "Cboe Volatility Index (VIX)",
+    "ko": "CBOE 변동성지수(VIX)"
+   },
+   "value": 17.39,
+   "change": "−14.67%",
+   "change_pct": -14.67,
+   "dir": "down",
+   "note": {
+    "en": "Cboe VIX cash index close — the market's gauge of expected S&P 500 volatility over the next 30 days.",
+    "ko": "CBOE VIX 현물지수 종가 — 향후 30일 S&P 500 변동성 기대를 나타내는 지표입니다."
+   }
+  },
+  "expiry": {
+   "title": {
+    "en": "Dec 18 quadruple witching — record options expiry",
+    "ko": "12월 18일 쿼드러플 위칭 — 사상 최대 옵션 만기"
+   },
+   "notional_range_trillion_usd": [
+    7.6,
+    9.0
+   ],
+   "notional_note": {
+    "en": "Estimates differ by methodology and are not comparable or additive: Citigroup about $7.6T; Asym Research about $8.3T; SpotGamma $9T+ (as of Nov 17). Wells Fargo estimated the expiry covered over 30% of S&P 500 options open interest and over 40% of gross gamma, with net gamma of about −$23B.",
+    "ko": "추정치는 산정 방식이 달라 비교하거나 합산할 수 없습니다: 씨티 약 7조 6,000억 달러, Asym Research 약 8조 3,000억 달러, SpotGamma 9조 달러+(11/17 기준). 웰스파고는 이번 만기가 S&P 500 옵션 미결제약정의 30% 이상, 그로스 감마의 40% 이상이며 순 감마는 약 -230억 달러로 추정했습니다."
+   },
+   "facts": [
+    {
+     "en": "Quadruple witching: stock index futures, stock index options, single-stock options and single-stock futures expired together on Friday, Dec 18 — the same day as the S&P 500 quarterly rebalance and the annual Nasdaq-100 reconstitution.",
+     "ko": "쿼드러플 위칭: 주가지수 선물, 주가지수 옵션, 개별주식 옵션, 개별주식 선물이 12월 18일(금) 동시에 만기됐고, 같은 날 S&P 500 분기 리밸런스와 나스닥 100 연례 개편도 겹쳤습니다."
+    },
+    {
+     "en": "Options notional expiring: about $7.6T (Citigroup) to $9T+ (SpotGamma); Asym Research put it near $8.3T — the largest options expiry on record by notional value.",
+     "ko": "만기 옵션 명목가치: 씨티 약 7조 6,000억 달러에서 SpotGamma 9조 달러+까지, Asym Research는 약 8조 3,000억 달러로 추산했습니다 — 명목가치 기준 사상 최대 옵션 만기입니다."
+    },
+    {
+     "en": "Share volume: 26.99 billion shares traded, 1.33× the 20-day average of 20.23 billion.",
+     "ko": "거래량: 269.9억 주로 20일 평균(202.3억 주)의 1.33배였습니다."
+    },
+    {
+     "en": "The S&P 500 was pinned between the 7,300 put wall and the 7,305 call wall, closing at 7,301.33 (+1.46%) after an intraday high of 7,305.73 (+1.52%).",
+     "ko": "S&P 500은 7,300 풋월과 7,305 콜월 사이에 끼인 채 장중 고점 7,305.73(+1.52%)에서 밀려 7,301.33(+1.46%)에 마감했습니다."
+    },
+    {
+     "en": "VIX closed at 17.39, down 14.67% for the day, as the quarterly expiry cleared.",
+     "ko": "VIX는 분기 만기가 지나가며 17.39로 14.67% 하락 마감했습니다."
+    },
+    {
+     "en": "Weekly moves: S&P 500 +3.33%, Nasdaq Composite +5.51%, Dow +1.19% — the first weekly gain in three weeks for the S&P 500 and the Dow.",
+     "ko": "주간 등락: S&P 500 +3.33%, 나스닥 종합 +5.51%, 다우 +1.19% — S&P 500과 다우는 3주 만의 주간 상승입니다."
+    }
+   ],
+   "highlights": [
+    {
+     "label": {
+      "en": "Options notional expiring",
+      "ko": "만기 옵션 명목가치"
+     },
+     "value": "$7.6T–$9T"
+    },
+    {
+     "label": {
+      "en": "Share volume",
+      "ko": "거래량"
+     },
+     "value": "26.99B"
+    },
+    {
+     "label": {
+      "en": "vs 20-day average",
+      "ko": "20일 평균 대비"
+     },
+     "value": "1.33×"
+    },
+    {
+     "label": {
+      "en": "S&P 500 close",
+      "ko": "S&P 500 종가"
+     },
+     "value": "7,301.33 (+1.46%)"
+    },
+    {
+     "label": {
+      "en": "VIX close",
+      "ko": "VIX 종가"
+     },
+     "value": "17.39 (−14.67%)"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Barchart — S&P 500 E-Mini Mar 27 (ESH27) performance, Dec 18, 2026",
+    "url": "https://www.barchart.com/futures/quotes/ESH27/performance"
+   },
+   {
+    "label": "Barchart — Nasdaq 100 E-Mini Mar 27 (NQH27) quote, Dec 18, 2026",
+    "url": "https://www.barchart.com/futures/quotes/NQ*0"
+   },
+   {
+    "label": "CME Group — E-mini S&P 500 futures",
+    "url": "https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500.html"
+   },
+   {
+    "label": "CME Group — E-mini Nasdaq-100 futures",
+    "url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100.html"
+   },
+   {
+    "label": "Cboe — U.S. options daily market statistics (Dec 18, 2026)",
+    "url": "https://www.cboe.com/markets/us/options/market-statistics/daily/"
+   },
+   {
+    "label": "Investing.com — Wall Street faces record $7.6T options expiration",
+    "url": "https://www.investing.com/news/stock-market-news/wall-street-faces-record-76t-options-expiration-on-triple-witching-friday-5095165"
+   },
+   {
+    "label": "MarketWatch — record $9 trillion triple witching",
+    "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae"
+   },
+   {
+    "label": "Newsquawk — US market wrap: stocks rebound while the dollar jumps on quad witching",
+    "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching"
+   },
+   {
+    "label": "CNBC — an eerie similarity to 1929 ahead of the record options expiry",
+    "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html"
+   }
+  ]
+ },
+ "catalysts_options": {
+  "as_of": {
+   "en": "Fri, Dec 18, 2026 U.S. session · updated Dec 19, 2026",
+   "ko": "2026년 12월 18일(금) 미국 정규장 기준 · 2026-12-19 갱신"
+  },
+  "note": {
+   "en": "Verified factual events from the Dec 18, 2026 session and the 48 hours around it, plus Dec 18 put/call options ratios and the CNN Fear & Greed internals. Facts and figures are as reported by the linked sources; no forecast, no recommendation, no buy/sell signal.",
+   "ko": "2026년 12월 18일 세션과 전후 48시간의 확인된 사실 이벤트, 그리고 12월 18일 풋/콜 옵션 비율과 CNN 공포탐욕지수 세부 지표입니다. 수치와 사실은 연결된 출처가 보도한 값 그대로이며, 전망·추천·매수/매도 신호가 아닙니다."
+  },
+  "categories": [
+   {
+    "id": "macro",
+    "label": {
+     "en": "Macro · geopolitics · policy · tariffs",
+     "ko": "거시·지정학·정책·관세"
+    },
+    "items": [
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Congress / Farm bill",
+       "ko": "의회 / 농업법안"
+      },
+      "title": {
+       "en": "Senate passes the first farm bill in eight years, 88–9",
+       "ko": "상원, 8년 만의 농업법안을 88-9로 통과"
+      },
+      "body": {
+       "en": "The five-year farm bill passed the Senate 88–9 and goes to the President. It delays the SNAP (food assistance) cuts in the 2025 budget law by two years.",
+       "ko": "상원이 8년 만의 5년 단위 농업법안을 88-9로 통과시켜 대통령에게 넘겼습니다. 2025년 예산법의 SNAP(식품지원) 삭감을 2년 유예합니다."
+      },
+      "links": [
+       {
+        "label": "NBC News — Senate passes farm bill",
+        "url": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507"
+       },
+       {
+        "label": "CNN — Farm bill vote",
+        "url": "https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "tag": {
+       "en": "Defense bill / AI chips",
+       "ko": "국방수권법 / AI 칩"
+      },
+      "title": {
+       "en": "NDAA ($1.15T) fails a third House vote — China AI-chip export controls at risk",
+       "ko": "NDAA($1.15조) 하원 세 번째 부결 — 대중국 AI 칩 수출통제 위기"
+      },
+      "body": {
+       "en": "The House rejected the NDAA for a third time this week (205–216 on Dec 16) and returns Monday, Dec 21; the authorization lapses Dec 31. Three China AI-chip provisions inside it — the AI Overwatch Act (an 18-month ban on Blackwell-class sales to China), the Chip Security Act (chip location verification) and the MATCH Act (remote cloud access) — would expire with this Congress if the bill fails. Briefing.com flagged a possible standalone vote on Monday.",
+       "ko": "하원이 이번 주 세 번째로 NDAA($1.15조)를 부결했습니다(12/16 205-216). 하원은 12/21 월요일 복귀하며 승인 효력은 12/31 만료됩니다. 법안에 담긴 대중국 AI 칩 수출통제 3종(AI Overwatch Act — 블랙웰급 대중 판매 최소 18개월 금지, Chip Security Act — 수출 칩 위치검증, MATCH Act — 원격 클라우드 접속)은 법안이 무산되면 이번 의회와 함께 사라집니다. 브리핑닷컴은 월요일 별도 법안 표결 가능성을 언급했습니다."
+      },
+      "links": [
+       {
+        "label": "The Hill — House rejects NDAA three times",
+        "url": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/"
+       },
+       {
+        "label": "Roll Call — NDAA knocked down again in the House",
+        "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house/"
+       },
+       {
+        "label": "Schwab — stock market update (Dec 18)",
+        "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "tag": {
+       "en": "Connected vehicles",
+       "ko": "연결차량 규제"
+      },
+      "title": {
+       "en": "Connected Vehicle Security Act passes Congress 405–7; signature expected Monday",
+       "ko": "연결차량 보안법, 하원 405-7 통과 — 월요일 서명 예상"
+      },
+      "body": {
+       "en": "Bans U.S. import, sale or production of vehicles designed or made in China, Russia, Iran or North Korea until at least 2042; Commerce can extend. Vehicle rules take effect Jan 1, 2027; connectivity software and autonomous-driving rules phase in. Sponsor Sen. Moreno expects the President to sign Monday.",
+       "ko": "중국·러시아·이란·북한 설계·제조 차량의 대미 수입·판매·생산을 최소 2042년까지 금지하는 법안이 하원 405-7로 통과해 대통령 서명만 남았습니다. 차량 규제는 2027-01-01 발효, 커넥티비티 소프트웨어·자율주행은 단계적으로 적용됩니다. 모레노 상원의원은 월요일 서명을 예상합니다."
+      },
+      "links": [
+       {
+        "label": "CNBC — Connected Vehicle Security Act",
+        "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+       },
+       {
+        "label": "AP — Chinese vehicle U.S. import ban",
+        "url": "https://apnews.com/article/chinese-vehicle-us-import-ban-bb606b464ce9a42ec769bfee03b49dda"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Tariffs",
+       "ko": "관세"
+      },
+      "title": {
+       "en": "IEEPA tariff refunds extended to small importers — up to $30B",
+       "ko": "소형 수입업체 IEEPA 관세 환급 개시 — 최대 $300억"
+      },
+      "body": {
+       "en": "The administration agreed in a Manhattan class action (Judge Richard Eaton) to process refunds for small importers that paid the IEEPA tariffs the Supreme Court struck down — up to $30B; the government must upgrade the electronic refund system within 60 days. As of Nov 24, $138B of $166B had already been refunded. PIIE notes new “excess capacity” tariffs of 20–40% notified Nov 25 could take effect as early as late January 2027; Democrats aim to repeal tariffs starting with Canada after taking Congress in January.",
+       "ko": "트럼프 행정부는 대법원이 무효로 한 IEEPA 관세를 낸 소형 수입업체(IDEA)에 대한 환급을 처리하기로 합의했습니다(맨해튼 연방법원 리처드 이튼 판사 집단소송, 최대 $300억). 60일 내 전자환급 시스템 개편이 필요하며, 11/24 기준 $1,660억 중 $1,380억은 이미 환급됐습니다. PIIE는 11/25 예고된 초과생산능력 명목 20~40% 관세가 이르면 2027년 1월 말 시행될 수 있다고 지적했습니다. 민주당은 1월 의회 장악 후 대캐나다 관세부터 되돌리기를 예고했습니다."
+      },
+      "links": [
+       {
+        "label": "Reuters via Investing.com — U.S. agrees to extend tariff refunds for smaller importers",
+        "url": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546"
+       },
+       {
+        "label": "PIIE — the mid-term election and the excess-capacity tariff",
+        "url": "https://www.piie.com/blogs/realtime-economics/2026/us-mid-term-election-and-trumps-excess-capacity-tariff-scam"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Federal Reserve",
+       "ko": "연준"
+      },
+      "title": {
+       "en": "Fed’s Williams says the outlook implies higher rates; White House NEC rebuts",
+       "ko": "연준 윌리엄스 “전망은 더 높은 금리를 함축” vs 백악관 NEC 반박"
+      },
+      "body": {
+       "en": "New York Fed President John Williams (FOMC vice chair, voter) said on CNBC that an AI-driven demand shock is pushing consumer and business prices up, that “the current outlook implies higher rates” and that policy “should be more restrictive”; he sees about 2.5% growth in 2027. White House NEC director Kevin Hassett said the FOMC may be applying an “outdated Phillips curve,” citing six-month annualized CPI of 1.9% against a 3.7% annual rate in November. CME FedWatch puts the probability of a 25bp hike on Jan 21 at roughly 80–85%; the Dec 9 FOMC raised 25bp to 4.00–4.25% unanimously.",
+       "ko": "뉴욕 연은 존 윌리엄스 총재(투표권·FOMC 부의장)는 CNBC에서 AI 관련 투자·지출에 따른 수요 충격이 소비자·기업 물가를 밀어올리고 있으며 “현재 전망은 더 높은 금리를 함축하고 통화정책은 더 제약적이어야 한다”고 말했습니다. 2027년 성장률 전망은 약 2.5%입니다. 백악관 NEC 케빈 해셋 국장은 FOMC가 “구식 필립스곡선”을 쓰고 있을 수 있다며 6개월 연환산 CPI 1.9%와 11월 연간 3.7%를 대비시켜 반박했습니다. CME FedWatch 기준 1월 25bp 인상 확률은 약 80~85%이고, 12/9 FOMC는 만장일치로 4.00~4.25%로 올렸습니다."
+      },
+      "links": [
+       {
+        "label": "CNBC — Fed’s Williams on AI, inflation and interest rates",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+       },
+       {
+        "label": "Newsquawk — Fed’s Williams: more demand factors hitting inflation",
+        "url": "https://www.newsquawk.com/headlines/feds-williams-voter-says-we-are-seeing-more-demand-factors-hitting-inflation-via-cnbc-interview"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Bank of Japan",
+       "ko": "일본은행"
+      },
+      "title": {
+       "en": "Bank of Japan raises to 1.50% (7–2), the highest since 1995",
+       "ko": "일본은행, 1.50%로 인상(7-2) — 1995년 이후 최고"
+      },
+      "body": {
+       "en": "The BOJ lifted its policy rate 25bp to 1.50% in a 7–2 vote; Governor Ueda flagged the growing effect of FX moves on inflation without giving a date for the next hike. The Nikkei rose 1.2% to 60,482.35, the 10-year JGB yield rose 3.5bp to 2.69%, and USD/JPY weakened to 161.7 — Japan’s core CPI was 2.6% last month, a one-year high.",
+       "ko": "일본은행(BOJ)이 7-2로 정책금리를 25bp 올려 1.50%로 인상했습니다(1995년 이후 최고). 우에다 총재는 환율 변동의 물가 영향이 커지고 있다며 추가 인상을 시사했지만 시점은 제시하지 않았습니다. 닛케이는 +1.2%(60,482.35), JGB 10년물은 2.69%(+3.5bp), 달러/엔은 161.7로 약세를 보였습니다. 지난달 근원 CPI는 2.6%로 1년래 최고였습니다."
+      },
+      "links": [
+       {
+        "label": "Reuters — Bank of Japan raises rates to 1.50%",
+        "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html"
+       },
+       {
+        "label": "CNA — yen pares advance, Nikkei futures extend gains after BOJ hike",
+        "url": "https://www.channelnewsasia.com/business/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-6724721"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "US data · NY Fed",
+       "ko": "미국 지표 · 뉴욕 연은"
+      },
+      "title": {
+       "en": "Michigan consumer sentiment (final) 56.4; NY Fed resumes T-bill purchases",
+       "ko": "미시간대 소비자심리 최종 56.4 · 뉴욕 연은 T-빌 매입 재개"
+      },
+      "body": {
+       "en": "The December University of Michigan sentiment index was revised up to 56.4 (prelim 55.7; expected 55.8) — current conditions 52.9, expectations 58.7, 1-year inflation expectations 3.5%, 5-year 3.2%. The NY Fed’s desk plans about $12.4B of reinvestment purchases and about $10B of reserve-management T-bill purchases for Dec 14–Jan 14 — reserve-management, not QE.",
+       "ko": "12월 미시간대 소비자심리 최종치가 56.4로 상향됐습니다(예비 55.7, 예상 55.8) — 현재여건 52.9, 기대 58.7, 1년 물가기대 3.5%, 5년 3.2%. 뉴욕 연은은 12/14~1/14 기간 재투자 매입 약 $124억과 준비금 관리용 T-빌 매입 약 $100억을 계획합니다. QE가 아닙니다."
+      },
+      "links": [
+       {
+        "label": "Newsquawk — US market wrap (Michigan sentiment, NY Fed)",
+        "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "SEC · regulation",
+       "ko": "SEC · 규제"
+      },
+      "title": {
+       "en": "SEC sends trade-through repeal to White House review; tokenized-securities no-action letter",
+       "ko": "SEC, 트레이드-스루 규칙 폐지안 백악관 검토로 · 토큰화 증권 불개입 서한"
+      },
+      "body": {
+       "en": "The SEC sent the final rule repealing the 2005 trade-through rule to the White House OIRA (Dec 17). On Dec 18 the SEC’s Division of Corporation Finance issued a Section 5 no-action letter to Equiniti for tokenized-securities “reformatting”. The bipartisan STOP Stock Trading Act — banning individual stock, futures and crypto trading by members of Congress, the President, Supreme Court justices and other senior officials — was introduced Dec 18.",
+       "ko": "SEC가 2005년 트레이드-스루 규칙 폐지 최종안을 백악관 정보규제국(OIRA)에 보냈습니다(12/17). 12/18에는 SEC 기업금융국이 Equiniti의 토큰화 증권 “리포맷팅” 프로그램에 Section 5 불개입(no-action) 레터를 발급했습니다. 의원·대통령·대법관·고위 공직자의 개별주·선물·가상자산 거래를 금지하는 초당파 STOP Stock Trading Act가 12/18 발의됐습니다."
+      },
+      "links": [
+       {
+        "label": "Davis Polk — SEC no-action relief for Equiniti tokenized-securities program",
+        "url": "https://www.davispolk.com/insights/client-update/sec-staff-grants-no-action-relief-related-equiniti-s-tokenized-securities"
+       },
+       {
+        "label": "Gillibrand — STOP Stock Trading Act press release",
+        "url": "https://www.gillibrand.senate.gov/news/press/release/gillibrand-moody-introduce-comprehensive-bipartisan-bill-to-ban-stock-trading-by-members-of-congress-the-president-supreme-court-justices-and-other-senior-government-officials/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "semis",
+    "label": {
+     "en": "Semiconductors",
+     "ko": "반도체"
+    },
+    "items": [
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Micron",
+       "ko": "마이크론"
+      },
+      "title": {
+       "en": "Micron falls 6.2% after FQ1 results — “some guidance was underwhelming”",
+       "ko": "마이크론, FQ1 실적 뒤 6.2% 하락 — “가이던스 일부가 기대에 못 미쳐”"
+      },
+      "body": {
+       "en": "Micron reported FQ1 revenue of $63.61B, adjusted EPS $39.93 and FQ2 revenue guidance of $66.5–69.5B; the stock fell 6.2% (about $803) and was down as much as 9.3% ($778) intraday. Wells Fargo cut to Equal Weight with a target of $860 from $1,400; Morgan Stanley $1,080→$1,000; Bernstein Market Perform $760; Wedbush kept Outperform $1,200. Consensus: 42 of 48 analysts Buy, average target about $1,350 (from about $1,395 before the results). Micron also filed a mixed shelf registration (size undisclosed, per Newsquawk).",
+       "ko": "마이크론은 FQ1 매출 $636.1억, 조정 EPS $39.93, FQ2 매출 가이던스 $665억~$695억을 제시했고 주가는 -6.2%(약 $803) 마감, 장중 한때 -9.3%($778)까지 밀렸습니다. 웰스파고는 Equal Weight·목표가 $860(기존 $1,400)으로 하향, 모건스탠리 $1,080→$1,000, 번스타인 Market Perform $760, 웨드부시는 Outperform $1,200 유지. 컨센서스는 48명 중 42명 Buy, 평균 목표가 약 $1,350(실적 전 약 $1,395)입니다. 마이크론은 혼합 사채(shelf) 등록도 제출했습니다(규모 미공개, Newsquawk)."
+      },
+      "links": [
+       {
+        "label": "Yahoo Finance — Micron slumps as Wall Street says some guidance was underwhelming",
+        "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html"
+       },
+       {
+        "label": "Barchart — Wells Fargo downgrades Micron",
+        "url": "https://www.barchart.com/story/news/9351220/wells-fargo-has-downgraded-micron-citing-limited-upside-potential-what-this-means-for-mu-stock"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Semis",
+       "ko": "반도체"
+      },
+      "title": {
+       "en": "SOX ends flat after a two-day 15% surge; SanDisk −5.2%",
+       "ko": "SOX, 이틀 15% 급등 뒤 보합 마감 · 샌디스크 -5.2%"
+      },
+      "body": {
+       "en": "The PHLX Semiconductor Index (SOX) closed +0.1% at 10,194.41 after jumping 6% Wednesday and nearly 9% Thursday. SanDisk fell 5.2% (about $91.5) and DRAM-related ETFs dropped about 5%. BTIG notes all 13 previous two-day +15% rebounds in the SOX happened in 2000–2002 and only one (November 2002) was a final bottom.",
+       "ko": "필라델피아 반도체지수(SOX)는 수요일 +6%, 목요일 약 +9% 급등 뒤 +0.1%(10,194.41)로 마감했습니다. 샌디스크는 -5.2%(약 $91.5), DRAM 관련 ETF는 5%대 하락했습니다. BTIG는 SOX의 2일 +15% 이상 반등 13건이 모두 2000~2002년에 있었고 최종 바닥은 2002년 11월 1건뿐이었다고 지적했습니다."
+      },
+      "links": [
+       {
+        "label": "CNBC — daily stock market live updates",
+        "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "tag": {
+       "en": "Nvidia / export rules",
+       "ko": "엔비디아 / 수출통제"
+      },
+      "title": {
+       "en": "NYT: Nvidia’s lobbying campaign reshaped AI export rules",
+       "ko": "NYT: 엔비디아 로비 캠페인이 AI 수출통제를 바꿨다"
+      },
+      "body": {
+       "en": "The New York Times reported that Nvidia and CEO Jensen Huang spent years lobbying, funding think tanks and pushing back critics to weaken U.S. curbs on AI-chip sales to China: 2025 lobbying rose to about $5M with 30 registered lobbyists from $640K (5) in 2024; a $25M donation to the President’s ballroom project; pressure to remove a critical RAND official; and more than 250 suspected fake accounts posting thousands of pro-sales messages (Midas Project analysis). Nvidia confirmed the lobbying increase. Nvidia shares closed about +2% near $141.",
+       "ko": "뉴욕타임스는 엔비디아와 젠슨 황 CEO가 수년간 로비·싱크탱크 기부·비판자 압박으로 대중국 AI 칩 수출통제를 약화시켰다고 보도했습니다. 2025년 로비 자금은 약 $500만(등록 로비스트 30명)으로 2024년($64만, 5명)의 약 8배, 대통령 볼룸 프로젝트에 $2,500만 기부, 비판적 RAND 파견 관료 해임 압력, 가짜 의심 계정 250개 이상이 칩 판매 옹호 글을 수천 건 게시(Midas Project 분석) 등입니다. 엔비디아는 로비 확대를 인정했습니다. 주가는 약 +2%($141 부근)로 마감했습니다."
+      },
+      "links": [
+       {
+        "label": "NYT via DNYUZ — How Nvidia’s influence campaign reshaped AI rules",
+        "url": "https://dnyuz.com/2026/12/17/how-nvidias-secretive-high-pressure-influence-campaign-reshaped-a-i-rules/"
+       },
+       {
+        "label": "TipRanks/TheFly — Nvidia’s influence campaign",
+        "url": "https://www.tipranks.com/news/the-fly/nvidias-high-pressure-influence-campaign-reshaped-ai-rules-ny-times-reports-thefly-news"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Export controls",
+       "ko": "수출통제"
+      },
+      "title": {
+       "en": "China chip-export bills ride on the NDAA clock",
+       "ko": "대중국 칩 수출통제 법안, NDAA 시한에 묶여"
+      },
+      "body": {
+       "en": "The AI Overwatch Act, Chip Security Act and MATCH Act sit inside the stalled NDAA; a standalone bill faces a presidential veto risk. A possible House vote is flagged for Monday, Dec 21.",
+       "ko": "AI Overwatch Act·Chip Security Act·MATCH Act는 막힌 NDAA 안에 들어 있습니다. 별도 법안은 대통령 거부권 위험이 지적되며, 월요일(12/21) 하원 표결 가능성이 거론됩니다."
+      },
+      "links": [
+       {
+        "label": "The Hill — House rejects NDAA three times",
+        "url": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/"
+       },
+       {
+        "label": "Roll Call — NDAA knocked down again in the House",
+        "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house/"
+       },
+       {
+        "label": "Schwab — stock market update (Dec 18)",
+        "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "healthcare",
+    "label": {
+     "en": "Healthcare",
+     "ko": "헬스케어"
+    },
+    "items": [
+     {
+      "date": "2026-12-17",
+      "tag": {
+       "en": "FDA approval",
+       "ko": "FDA 승인"
+      },
+      "title": {
+       "en": "FDA approves Novo Nordisk’s Glemway (semaglutide + cagrilintide) for weight loss",
+       "ko": "FDA, 노보 노디스크 Glemway(세마글루타이드+카그릴린타이드) 비만 치료제 승인"
+      },
+      "body": {
+       "en": "The FDA approved Glemway (formerly CagriSema), a once-weekly fixed-dose combination of semaglutide (GLP-1) and cagrilintide (amylin analog) 2.4 mg/2.4 mg — the first approved weight-management therapy combining a GLP-1 and an amylin analogue. In REDEFINE-1 (3,417 adults, 68 weeks) mean weight loss was 20.4% vs 2.8% for placebo; in REDEFINE-2 (1,206 adults with type 2 diabetes) 14% vs 3%. Novo plans a U.S. launch in January; the initial fill for lower doses is $149, then $299.",
+       "ko": "FDA가 노보 노디스크의 Glemway(구 CagriSema, 세마글루타이드+카그릴린타이드 2.4mg/2.4mg)를 승인했습니다 — GLP-1과 아밀린 유사체를 결합한 최초의 승인 비만 치료제이며 주 1회 고정용량 주사입니다. REDEFINE-1(성인 3,417명, 68주)에서 평균 체중 감소는 20.4% 대 위약 2.8%, REDEFINE-2(2형 당뇨 성인 1,206명)에서는 14% 대 3%였습니다. 노보는 1월 미국 출시를 계획하고 있으며 저용량 첫 처방은 $149, 이후 $299입니다."
+      },
+      "links": [
+       {
+        "label": "FDA — FDA approves new fixed-dose combination therapy for weight reduction",
+        "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
+       },
+       {
+        "label": "Novo Nordisk — FDA approves Glemway (CagriSema)",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+       },
+       {
+        "label": "ABC News — FDA approves Novo Nordisk’s next-generation weight-loss drug",
+        "url": "https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Clinical data",
+       "ko": "임상 데이터"
+      },
+      "title": {
+       "en": "Glemway vs. Eli Lilly’s Zepbound in the REDEFINE-4 head-to-head trial",
+       "ko": "REDEFINE-4 직접 비교 — Glemway vs 일라이 릴리 젭바운드"
+      },
+      "body": {
+       "en": "In the REDEFINE-4 head-to-head trial at 84 weeks, Glemway showed 20.2% weight loss versus 23.6% for Eli Lilly’s 15 mg Zepbound, on the treatment-regimen estimand (BioSpace).",
+       "ko": "REDEFINE-4 직접 비교시험(84주, 치료-요법 추정치)에서 Glemway는 20.2%, 일라이 릴리의 젭바운드 15mg은 23.6%의 체중 감소를 보였습니다(BioSpace)."
+      },
+      "links": [
+       {
+        "label": "BioSpace — Novo gains FDA clearance for Glemway",
+        "url": "https://www.biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Healthcare sector",
+       "ko": "헬스케어 업종"
+      },
+      "title": {
+       "en": "Healthcare was the second-weakest S&P 500 sector on Dec 18 (+0.14%)",
+       "ko": "헬스케어, 12월 18일 S&P 500 업종 중 두 번째로 부진(+0.14%)"
+      },
+      "body": {
+       "en": "All 11 S&P 500 sectors rose for a second day, but healthcare (+0.14%) and real estate (+0.13%) lagged; Novo Nordisk’s Copenhagen-listed shares rose 2.6% early in the session.",
+       "ko": "11개 S&P 500 업종이 이틀 연속 모두 올랐지만 헬스케어(+0.14%)와 부동산(+0.13%)이 가장 부진했습니다. 노보 노디스크의 코펜하겐 상장 주식은 장초 +2.6%였습니다."
+      },
+      "links": [
+       {
+        "label": "CNBC — daily stock market live updates",
+        "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Digital health",
+       "ko": "디지털 헬스"
+      },
+      "title": {
+       "en": "Ellipsis Health raises $70M Series B",
+       "ko": "Ellipsis Health, $7,000만 Series B 유치"
+      },
+      "body": {
+       "en": "Clinical AI voice care-management company Ellipsis Health raised a $70M Series B co-led by CVS Health Ventures and Salesforce, with Khosla Ventures and Mitsui participating (Fierce Healthcare).",
+       "ko": "임상 AI 음성 케어매니지먼트 기업 Ellipsis Health가 CVS Health Ventures·Salesforce 공동 주도로 $7,000만 Series B를 유치했습니다(Khosla, Mitsui 참여, Fierce Healthcare)."
+      },
+      "links": []
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "label": {
+     "en": "AI product & sector activity",
+     "ko": "AI 제품·업종 활동"
+    },
+    "items": [
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "Google DeepMind",
+       "ko": "구글 딥마인드"
+      },
+      "title": {
+       "en": "Google releases Gemini Helium — says some coding tasks cost 20–30% less",
+       "ko": "구글, Gemini Helium 공개 — 일부 코딩 작업 비용 20~30% 절감"
+      },
+      "body": {
+       "en": "Gemini Helium targets high-volume workloads: Google estimates 20–30% lower live coding cost at medium thinking and up to 2× faster coding turns at xhigh; it matches Gemini Hydrogen’s top intelligence score at default settings while using over 40% fewer output tokens. Pricing is $1.50 per million input and $7.50 per million output tokens with a 1M-token context; it is rolling out in the Gemini API, AI Studio, Gemini app and AI Mode in Search. Alphabet closed +1.05% at $282.87.",
+       "ko": "구글은 고처리량 작업용 Gemini Helium을 공개하며 중간 thinking에서 라이브 코딩 비용이 20~30% 낮고 xhigh에서 최대 2배 빠르다고 밝혔습니다. 기본 설정에서 Gemini Hydrogen의 최고 지능 점수를 유지하며 출력 토큰을 40% 이상 줄였고, 가격은 입력 100만 토큰 $1.50·출력 100만 토큰 $7.50, 100만 토큰 컨텍스트입니다. Gemini API·AI Studio·Gemini 앱·검색 AI 모드에 순차 배포됩니다. 알파벳은 +1.05%($282.87)로 마감했습니다."
+      },
+      "links": [
+       {
+        "label": "Google — Introducing Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+       },
+       {
+        "label": "CNBC — Google launches Gemini Helium AI model that can cut coding costs",
+        "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "tag": {
+       "en": "Index inclusion",
+       "ko": "지수 편입"
+      },
+      "title": {
+       "en": "Anthropic (ANT) joins the Nasdaq-100 on Monday, Dec 21",
+       "ko": "앤스로픽(ANT), 12월 21일 월요일 나스닥 100 편입"
+      },
+      "body": {
+       "en": "Anthropic closed at a record $155 (+12.8%) on Dec 18 ahead of its Nasdaq-100 debut in the annual reconstitution (effective Dec 21; ANT, GM, HLT, KMB, MDLN in; ALNY, CRWV, DXCM, MCHP, ODFL out). CNBC reported about $18.7B of passive demand; lock-ups start Jan 5, 2027.",
+       "ko": "앤스로픽은 12월 21일 나스닥 100 연례 개편 편입을 앞두고 12월 18일 사상 최고 $155(+12.8%)에 마감했습니다(편입: ANT·GM·HLT·KMB·MDLN / 제외: ALNY·CRWV·DXCM·MCHP·ODFL). CNBC는 패시브 수요가 약 $187억에 이른다고 보도했습니다. 락업 해제는 2027년 1월 5일 시작입니다."
+      },
+      "links": [
+       {
+        "label": "CNBC — Anthropic is set to join the Nasdaq-100",
+        "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
+       },
+       {
+        "label": "Nasdaq — annual reconstitution of the Nasdaq-100 Index",
+        "url": "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "AI security",
+       "ko": "AI 보안"
+      },
+      "title": {
+       "en": "AI-agent cyberattacks hit banks and agencies; cybersecurity stocks jump",
+       "ko": "AI 에이전트 사이버공격 확산 — 사이버보안주 급등"
+      },
+      "body": {
+       "en": "Reuters reported the State Department took some systems offline (Dec 17) after a security memo; Forbes reported the Justice Department was targeted by an AI-powered cyberattack wave; Schwab restored its thinkorswim desktop after a two-day outage. Cybersecurity rallied: CrowdStrike +7.4%, Zscaler +7.4%, Fortinet +7.2%, Palo Alto Networks +6.0–6.3% ($495.35 close; intraday record $503.50); the IHAK ETF rose 5–6%.",
+       "ko": "로이터는 미 국무부가 보안 메모에 따라 일부 시스템을 오프라인으로 전환했고(12/17), 포브스는 법무부가 AI 기반 해킹 물결의 표적이 됐다고 보도했으며, 찰스 슈왑은 이틀간의 thinkorswim 데스크톱 중단을 복구했습니다. 사이버보안주는 크라우드스트라이크 +7.4%, 지스케일러 +7.4%, 포티넷 +7.2%, 팔로알토 네트웍스 +6.0~6.3%($495.35, 장중 사상 최고 $503.50)로 뛰었고 IHAK ETF는 5~6% 올랐습니다."
+      },
+      "links": [
+       {
+        "label": "Reuters — State Department takes some systems offline",
+        "url": "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/"
+       },
+       {
+        "label": "CNBC — Schwab thinkorswim outage",
+        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+       },
+       {
+        "label": "Schaeffer’s — Palo Alto Networks lifts the cybersecurity sector",
+        "url": "https://www.schaeffersresearch.com/content/news/2026/12/18/palo-alto-networks-stock-lifts-cybersecurity-sector-after-bull-notes"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "tag": {
+       "en": "AI venture capital",
+       "ko": "AI 벤처 투자"
+      },
+      "title": {
+       "en": "AI-safety and AI-data-center startups draw new funding",
+       "ko": "AI 안전·AI 데이터센터 스타트업에 자금 유입"
+      },
+      "body": {
+       "en": "AI safety lab Irregular raised a $200M Series B at a $1.5B valuation (Greenoaks lead; Thrive, Sequoia, Redpoint, Swish); Colovore, a liquid-cooled AI data-center operator, raised up to $600M led by Morgan Stanley Infrastructure Partners; Kira (education AI) raised $35M. Capital is moving toward AI cost, safety and physical bottlenecks.",
+       "ko": "AI 안전 연구소 Irregular가 기업가치 $15억으로 $2억 Series B(Greenoaks 주도, Thrive·Sequoia·Redpoint·Swish 참여)를 유치했습니다. 액체냉각 AI 데이터센터 운영사 Colovore는 Morgan Stanley Infrastructure Partners 주도로 최대 $6억을 조달했고, 교육 AI Kira는 $3,500만을 유치했습니다. 자금이 AI의 비용·안전·물리적 병목으로 이동하는 흐름입니다."
+      },
+      "links": []
+     }
+    ]
+   }
+  ],
+  "options_flow": {
+   "as_of": "2026-12-18",
+   "cboe_ratios": [
+    {
+     "key": "total",
+     "label": {
+      "en": "Total put/call ratio",
+      "ko": "전체 풋/콜 비율"
+     },
+     "value": 0.74
+    },
+    {
+     "key": "index",
+     "label": {
+      "en": "Index put/call ratio",
+      "ko": "지수 풋/콜 비율"
+     },
+     "value": 0.86
+    },
+    {
+     "key": "equity",
+     "label": {
+      "en": "Equity put/call ratio",
+      "ko": "주식 풋/콜 비율"
+     },
+     "value": 0.52
+    },
+    {
+     "key": "etp",
+     "label": {
+      "en": "Exchange-traded product put/call ratio",
+      "ko": "상장상품(ETP) 풋/콜 비율"
+     },
+     "value": 0.84
+    },
+    {
+     "key": "vix",
+     "label": {
+      "en": "VIX put/call ratio",
+      "ko": "VIX 풋/콜 비율"
+     },
+     "value": 0.68
+    },
+    {
+     "key": "spx",
+     "label": {
+      "en": "SPX + SPXW + SPXO put/call ratio",
+      "ko": "SPX+SPXW+SPXO 풋/콜 비율"
+     },
+     "value": 0.88
+    },
+    {
+     "key": "xsp",
+     "label": {
+      "en": "XSP put/call ratio",
+      "ko": "XSP 풋/콜 비율"
+     },
+     "value": 0.96
+    }
+   ],
+   "cboe_products": [
+    {
+     "key": "all",
+     "label": {
+      "en": "All Cboe products",
+      "ko": "Cboe 전체 상품"
+     },
+     "call_volume": 11451548,
+     "put_volume": 8470965,
+     "total_volume": 19922513,
+     "call_oi": 428363264,
+     "put_oi": 307673230,
+     "total_oi": 736036494,
+     "ratio": 0.74
+    },
+    {
+     "key": "index",
+     "label": {
+      "en": "Index options",
+      "ko": "지수 옵션"
+     },
+     "call_volume": 4553884,
+     "put_volume": 3908802,
+     "total_volume": 8462686,
+     "call_oi": 20948732,
+     "put_oi": 22387230,
+     "total_oi": 43335962,
+     "ratio": 0.86
+    },
+    {
+     "key": "etp",
+     "label": {
+      "en": "Exchange-traded products",
+      "ko": "상장상품(ETP)"
+     },
+     "call_volume": 3117252,
+     "put_volume": 2609813,
+     "total_volume": 5727065,
+     "call_oi": 108759618,
+     "put_oi": 104083692,
+     "total_oi": 212843310,
+     "ratio": 0.84
+    },
+    {
+     "key": "equity",
+     "label": {
+      "en": "Equity options",
+      "ko": "주식 옵션"
+     },
+     "call_volume": 3780322,
+     "put_volume": 1952313,
+     "total_volume": 5732635,
+     "call_oi": 298580286,
+     "put_oi": 181168024,
+     "total_oi": 479748310,
+     "ratio": 0.52
+    },
+    {
+     "key": "vix",
+     "label": {
+      "en": "Cboe Volatility Index (VIX)",
+      "ko": "CBOE 변동성지수(VIX)"
+     },
+     "call_volume": 592316,
+     "put_volume": 404306,
+     "total_volume": 996622,
+     "call_oi": 5923242,
+     "put_oi": 2701896,
+     "total_oi": 8625138,
+     "ratio": 0.68
+    },
+    {
+     "key": "spx",
+     "label": {
+      "en": "SPX + SPXW + SPXO",
+      "ko": "SPX+SPXW+SPXO"
+     },
+     "call_volume": 3687807,
+     "put_volume": 3228401,
+     "total_volume": 6916208,
+     "call_oi": 11484006,
+     "put_oi": 15463199,
+     "total_oi": 26947205,
+     "ratio": 0.88
+    }
+   ],
+   "fear_greed": {
+    "score": 40.4,
+    "rating": {
+     "en": "Fear",
+     "ko": "공포"
+    },
+    "previous_close": 32.0,
+    "one_week_ago": 27.8,
+    "one_month_ago": 29.9,
+    "one_year_ago": 42.4,
+    "components": [
+     {
+      "key": "momentum",
+      "label": {
+       "en": "S&P 500 momentum",
+       "ko": "S&P 500 모멘텀"
+      },
+      "score": 14.0,
+      "rating": {
+       "en": "Extreme Fear",
+       "ko": "극단적 공포"
+      }
+     },
+     {
+      "key": "strength",
+      "label": {
+       "en": "Stock price strength",
+       "ko": "주가 강도"
+      },
+      "score": 41.8,
+      "rating": {
+       "en": "Fear",
+       "ko": "공포"
+      }
+     },
+     {
+      "key": "breadth",
+      "label": {
+       "en": "Stock price breadth",
+       "ko": "주가 폭(상승·하락 비율)"
+      },
+      "score": 41.8,
+      "rating": {
+       "en": "Fear",
+       "ko": "공포"
+      }
+     },
+     {
+      "key": "putcall",
+      "label": {
+       "en": "Put and call options (5-day average ratio)",
+       "ko": "풋·콜 옵션(5일 평균 비율)"
+      },
+      "score": 28.4,
+      "rating": {
+       "en": "Fear",
+       "ko": "공포"
+      },
+      "detail": {
+       "en": "5-day average put/call ratio: 0.84",
+       "ko": "5일 평균 풋/콜 비율: 0.84"
+      }
+     },
+     {
+      "key": "vix",
+      "label": {
+       "en": "Market volatility (VIX)",
+       "ko": "시장 변동성(VIX)"
+      },
+      "score": 50.0,
+      "rating": {
+       "en": "Neutral",
+       "ko": "중립"
+      }
+     },
+     {
+      "key": "junk",
+      "label": {
+       "en": "Junk bond demand",
+       "ko": "정크본드 수요"
+      },
+      "score": 13.4,
+      "rating": {
+       "en": "Extreme Fear",
+       "ko": "극단적 공포"
+      }
+     },
+     {
+      "key": "safehaven",
+      "label": {
+       "en": "Safe haven demand",
+       "ko": "안전자산 수요"
+      },
+      "score": 93.6,
+      "rating": {
+       "en": "Extreme Greed",
+       "ko": "극단적 탐욕"
+      }
+     }
+    ]
+   },
+   "facts": [
+    {
+     "en": "Cboe’s total put/call ratio closed at 0.74 on Dec 18 (equity 0.52; index 0.86), meaning call volume exceeded put volume across Cboe products (11.45M calls vs 8.47M puts; 19.92M total contracts).",
+     "ko": "Cboe 전체 풋/콜 비율은 12월 18일 0.74(주식 0.52, 지수 0.86)로 마감해 콜 거래량이 풋보다 많았습니다(Cboe 전체 콜 1,145만 계약 vs 풋 847만 계약, 총 1,992만 계약)."
+    },
+    {
+     "en": "CNN’s Fear & Greed Index closed at 40 (Fear) on Dec 18, up from 32 the prior close but below 42 a year ago; the Put/Call Options sub-index read 28.4 (Fear) on a 5-day average put/call ratio of 0.84. Market momentum (14) and junk bond demand (13.4) were in Extreme Fear, while safe-haven demand (93.6) was Extreme Greed.",
+     "ko": "CNN 공포탐욕지수는 12월 18일 40(공포)으로 직전 종가 32에서 올랐고 1년 전 42보다는 낮습니다. 풋/콜 옵션 세부 지수는 5일 평균 풋/콜 비율 0.84를 기반으로 28.4(공포)였습니다. 시장 모멘텀(14)과 정크본드 수요(13.4)는 극단적 공포, 안전자산 수요(93.6)는 극단적 탐욕입니다."
+    },
+    {
+     "en": "What the ratios show: a put/call ratio below 1.0 means more call contracts than put contracts traded. A 5-day average ratio around 0.84 sits in CNN’s “fear” band (the index maps a high put/call ratio to fear because more puts are bought as hedges).",
+     "ko": "비율 읽는 법: 풋/콜 비율이 1.0보다 낮으면 풋보다 콜 계약이 더 많이 거래됐다는 뜻입니다. 5일 평균 0.84는 CNN의 “공포” 구간에 해당합니다(CNN 지수는 헤지용 풋 매수가 늘어 비율이 높을수록 공포로 봅니다)."
+    },
+    {
+     "en": "Dec 18 quadruple witching: options notional expiring was estimated at $7.6T–$9T, share volume was 26.99B (1.33× the 20-day average) — see the Futures & options snapshot above.",
+     "ko": "12월 18일 쿼드러플 위칭: 만기 옵션 명목가치는 7조 6,000억~9조 달러로 추산됐고 거래량은 269.9억 주(20일 평균의 1.33배)였습니다 — 위의 선물·옵션 스냅샷을 참고하세요."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Cboe — U.S. options daily market statistics (Dec 18, 2026)",
+     "url": "https://www.cboe.com/markets/us/options/market-statistics/daily/"
+    },
+    {
+     "label": "CNN Business — Fear & Greed Index",
+     "url": "https://www.cnn.com/markets/fear-and-greed"
+    },
+    {
+     "label": "CNN — Fear & Greed daily graph data (2026-12-18)",
+     "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata/2026-12-18"
+    },
+    {
+     "label": "Investing.com — Wall Street faces record $7.6T options expiration",
+     "url": "https://www.investing.com/news/stock-market-news/wall-street-faces-record-76t-options-expiration-on-triple-witching-friday-5095165"
+    },
+    {
+     "label": "Newsquawk — US market wrap: stocks rebound while the dollar jumps on quad witching",
+     "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "CNN Business — Fear & Greed Index",
+    "url": "https://www.cnn.com/markets/fear-and-greed"
+   },
+   {
+    "label": "Cboe — U.S. options daily market statistics",
+    "url": "https://www.cboe.com/markets/us/options/market-statistics/daily/"
+   },
+   {
+    "label": "FDA — Glemway approval notice",
+    "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
+   },
+   {
+    "label": "Google — Introducing Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   },
+   {
+    "label": "CNBC — Google launches Gemini Helium",
+    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+   },
+   {
+    "label": "CNBC — Anthropic is set to join the Nasdaq-100",
+    "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
+   },
+   {
+    "label": "The Hill — House rejects NDAA three times",
+    "url": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/"
+   },
+   {
+    "label": "Reuters via Investing.com — U.S. agrees to extend tariff refunds for smaller importers",
+    "url": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546"
+   },
+   {
+    "label": "CNBC — Fed’s Williams on AI, inflation and interest rates",
+    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+   },
+   {
+    "label": "Yahoo Finance — Micron slumps after results",
+    "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html"
+   }
+  ]
+ },
+ "vc_pe_flows": {
+  "window": {
+   "start": "2026-12-12",
+   "end": "2026-12-18",
+   "generated_at": "2026-12-18T22:51:28+00:00"
+  },
+  "note": {
+   "en": "Computed live in the browser from data/data.json (this week's SEC EDGAR Form D filings). The prior-snapshot comparator is the previous 7-day snapshot stored below. Amounts are stated offering amounts as filed and self-reported.",
+   "ko": "브라우저에서 data/data.json(이번 주 SEC EDGAR Form D 공시)을 직접 계산해 표시합니다. 직전 스냅샷 비교값은 아래에 저장된 이전 7일 스냅샷입니다. 금액은 공시에 적힌 자기신고 목표 조달액입니다."
+  },
+  "prior_window": {
+   "start": "2026-12-11",
+   "end": "2026-12-17",
+   "generated_at": "2026-12-18T07:59:38+00:00",
+   "filings_total": 1547,
+   "new_filings": 988,
+   "amendments": 559,
+   "pooled_new": 596,
+   "operating_new": 392,
+   "emerging_managers": 584,
+   "general_solicitation": 40,
+   "external_marketer": 30,
+   "stated_capital": 15893830598,
+   "pooled_capital": 10391584107,
+   "median_offering": 1430886,
+   "by_strategy": [
+    {
+     "label": "Venture capital",
+     "count": 202,
+     "capital": 5344073458
+    },
+    {
+     "label": "Other pooled",
+     "count": 96,
+     "capital": 1923434594
+    },
+    {
+     "label": "Real estate",
+     "count": 16,
+     "capital": 1503735000
+    },
+    {
+     "label": "Private equity",
+     "count": 164,
+     "capital": 1333905455
+    },
+    {
+     "label": "Private credit",
+     "count": 31,
+     "capital": 175218550
+    },
+    {
+     "label": "Hedge fund",
+     "count": 35,
+     "capital": 100000000
+    },
+    {
+     "label": "Secondaries",
+     "count": 4,
+     "capital": 10000000
+    },
+    {
+     "label": "Infrastructure",
+     "count": 10,
+     "capital": 1217050
+    },
+    {
+     "label": "Co-investment",
+     "count": 36,
+     "capital": 0
+    },
+    {
+     "label": "Fund of funds",
+     "count": 1,
+     "capital": 0
+    },
+    {
+     "label": "Crypto / digital assets",
+     "count": 1,
+     "capital": 0
+    }
+   ],
+   "by_industry": [
+    {
+     "label": "Other Real Estate",
+     "count": 40,
+     "capital": 1236044681
+    },
+    {
+     "label": "Other",
+     "count": 68,
+     "capital": 1217215711
+    },
+    {
+     "label": "Other Technology",
+     "count": 81,
+     "capital": 1034711348
+    },
+    {
+     "label": "Commercial",
+     "count": 25,
+     "capital": 603615741
+    },
+    {
+     "label": "Other Health Care",
+     "count": 18,
+     "capital": 429931465
+    },
+    {
+     "label": "Investing",
+     "count": 9,
+     "capital": 333600023
+    },
+    {
+     "label": "Biotechnology",
+     "count": 8,
+     "capital": 212798392
+    },
+    {
+     "label": "Residential",
+     "count": 17,
+     "capital": 84821617
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "data/data.json — this week's parsed SEC EDGAR Form D filings (1,669 records)",
+    "url": "data/data.json"
+   },
+   {
+    "label": "data/meta.json — weekly Form D summary",
+    "url": "data/meta.json"
+   },
+   {
+    "label": "SEC EDGAR — Form D filings search",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D"
+   }
+  ]
+ },
  "korea": {
   "as_of": "2026-12-18 15:30 KST",
   "headline": {

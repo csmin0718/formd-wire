@@ -23,9 +23,9 @@
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261218l">
+<link rel="stylesheet" href="assets/styles.css?v=20261219c">
 </head>
-<body>
+<body class="landing-body">
 
 <header class="topbar">
   <div class="wrap topbar-inner">
@@ -35,10 +35,11 @@
     </a>
     <nav class="nav">
       <a href="#report" data-i18n="nav.report">Market snapshot</a>
-      <a href="#drivers" data-i18n="nav.drivers">Data notes</a>
-      <a href="#institutional" data-i18n="nav.smart">PE &amp; VC data</a>
+      <a href="#sec-13f" data-i18n="nav.institutions">SEC 13F</a>
+      <a href="#futures-options" data-i18n="nav.futures">Futures &amp; options</a>
+      <a href="#vc-pe-flows" data-i18n="nav.flows">VC &amp; PE flows</a>
+      <a href="#catalysts-options" data-i18n="nav.catalysts">Catalysts</a>
       <a href="#tape" data-i18n="nav.tape">SEC Form D</a>
-      <a href="#sample" data-i18n="nav.sample">Free sample</a>
       <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
     </nav>
     <div class="topbar-actions">
@@ -107,6 +108,28 @@
     </div>
   </section>
 
+  <!-- RENEWED RIGHT-SIDE MENU + MODULAR DATA SECTIONS (2026-12-19) -->
+  <div class="wrap page-shell">
+    <aside class="side-menu" id="side-menu" aria-label="Page sections" data-i18n="side.aria" data-i18n-attr="aria-label">
+      <div class="sm-head" data-i18n="side.title">On this page</div>
+      <nav class="sm-nav" aria-label="Sections">
+        <a class="sm-link" href="#report"><span class="sm-n">01</span><span data-i18n="side.report">Market snapshot</span></a>
+        <a class="sm-link" href="#sec-13f"><span class="sm-n">02</span><span data-i18n="side.sec13f">SEC 13F holdings</span></a>
+        <a class="sm-link" href="#futures-options"><span class="sm-n">03</span><span data-i18n="side.futures">Futures &amp; options</span></a>
+        <a class="sm-link" href="#vc-pe-flows"><span class="sm-n">04</span><span data-i18n="side.vcpe">VC &amp; PE capital flows</span></a>
+        <a class="sm-link" href="#catalysts-options"><span class="sm-n">05</span><span data-i18n="side.catalysts">Catalysts &amp; put/call</span></a>
+        <a class="sm-link" href="#drivers"><span class="sm-n">06</span><span data-i18n="side.drivers">Data notes</span></a>
+        <a class="sm-link" href="#institutional"><span class="sm-n">07</span><span data-i18n="side.deals">PE &amp; VC deals</span></a>
+        <a class="sm-link" href="#sources"><span class="sm-n">08</span><span data-i18n="side.sources">Sources</span></a>
+        <a class="sm-link" href="#tape"><span class="sm-n">09</span><span data-i18n="side.tape">SEC Form D feed</span></a>
+        <a class="sm-link" href="#sample"><span class="sm-n">10</span><span data-i18n="side.sample">Free sample</span></a>
+        <a class="sm-link" href="#pricing"><span class="sm-n">11</span><span data-i18n="side.pricing">Pricing</span></a>
+        <a class="sm-link" href="#faq"><span class="sm-n">12</span><span data-i18n="side.faq">FAQ</span></a>
+      </nav>
+      <div class="sm-foot" data-i18n="side.note">Public SEC &amp; market data only · Not investment advice</div>
+    </aside>
+    <div class="page-main">
+
   <!-- TODAY'S MARKET DATA SNAPSHOT (US + KOREA) -->
   <section class="section" id="report">
     <div class="wrap">
@@ -124,6 +147,62 @@
       <div id="report-root">
         <div class="note-box" data-i18n="report.loading">Loading today's market data snapshot…</div>
       </div>
+    </div>
+  </section>
+
+  <!-- SEC 13F INSTITUTIONAL HOLDINGS -->
+  <section class="section" id="sec-13f">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" data-i18n="f13.eyebrow">SEC EDGAR · Form 13F-HR · public filing data</div>
+          <h2 data-i18n="f13.title">What the largest institutions reported — SEC 13F holdings</h2>
+        </div>
+        <p data-i18n="f13.lead">Top holdings, share counts, reported values and quarter-over-quarter changes as filed on SEC EDGAR Form 13F-HR for BlackRock, State Street and JPMorgan Chase. 13F filings are due within 45 days of quarter-end, so this is a lagging, quarter-end snapshot — not a recommendation.</p>
+      </div>
+      <div id="sec13f-root"><div class="note-box" data-i18n="f13.loading">Loading the latest SEC 13F filings…</div></div>
+    </div>
+  </section>
+
+  <!-- US FUTURES & OPTIONS SNAPSHOT -->
+  <section class="section" id="futures-options">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" data-i18n="fo.eyebrow">U.S. futures &amp; options · Dec 18, 2026 session</div>
+          <h2 data-i18n="fo.title">U.S. futures, VIX and the record options expiry</h2>
+        </div>
+        <p data-i18n="fo.lead">Settlement prices for E-mini S&amp;P 500 and E-mini Nasdaq-100 futures, the VIX close, and the factual scale of the Dec 18 quadruple-witching expiry. Public market data only — not investment advice.</p>
+      </div>
+      <div id="futures-root"><div class="note-box" data-i18n="fo.loading">Loading the futures &amp; options snapshot…</div></div>
+    </div>
+  </section>
+
+  <!-- VC & PE CAPITAL FLOWS -->
+  <section class="section" id="vc-pe-flows">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" data-i18n="vc.eyebrow">SEC Form D · this week's filings · computed live from data/data.json</div>
+          <h2 data-i18n="vc.title">VC &amp; PE capital flows — where private money went this week</h2>
+        </div>
+        <p data-i18n="vc.lead">A live breakdown of this week's SEC Form D filings: new vs amended notices, stated offering amounts, pooled funds vs operating companies, and the sector shift in venture capital, private equity, real estate and technology. Computed in your browser from data/data.json.</p>
+      </div>
+      <div id="vcpe-root"><div class="note-box" data-i18n="vc.loading">Loading this week's Form D capital flows…</div></div>
+    </div>
+  </section>
+
+  <!-- MARKET CATALYSTS & PUT/CALL OPTIONS FLOW -->
+  <section class="section" id="catalysts-options">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" data-i18n="cat.eyebrow">Market catalysts &amp; put/call options flow · Dec 18, 2026</div>
+          <h2 data-i18n="cat.title">Market catalysts &amp; put/call options flow</h2>
+        </div>
+        <p data-i18n="cat.lead">Verified factual events across macro, geopolitics, policy and tariffs, semiconductors, healthcare and AI product activity — plus Dec 18 Cboe put/call ratios and CNN Fear &amp; Greed internals. Facts only: no forecast, no buy/sell signal.</p>
+      </div>
+      <div id="catalysts-root"><div class="note-box" data-i18n="cat.loading">Loading market catalysts &amp; options flow…</div></div>
     </div>
   </section>
 
@@ -389,6 +468,8 @@
       </div>
     </div>
   </section>
+    </div><!-- /page-main -->
+  </div><!-- /page-shell -->
 </main>
 
 <footer class="footer">
@@ -404,6 +485,10 @@
         <h4 data-i18n="footer.menu">Menu</h4>
         <ul>
           <li><a href="#report" data-i18n="nav.report">Market snapshot</a></li>
+          <li><a href="#sec-13f" data-i18n="nav.institutions">SEC 13F</a></li>
+          <li><a href="#futures-options" data-i18n="nav.futures">Futures &amp; options</a></li>
+          <li><a href="#vc-pe-flows" data-i18n="nav.flows">VC &amp; PE flows</a></li>
+          <li><a href="#catalysts-options" data-i18n="nav.catalysts">Catalysts</a></li>
           <li><a href="#institutional" data-i18n="nav.smart">PE &amp; VC data</a></li>
           <li><a href="app.html" data-i18n="footer.feed">Capital-flow feed</a></li>
           <li><a href="#tape" data-i18n="nav.tape">SEC Form D</a></li>
@@ -441,10 +526,11 @@
 
 <script src="assets/config.js?v=20261218l"></script>
 <script src="assets/util.js?v=20261218i"></script>
-<script src="assets/i18n-ko.js?v=20261218l"></script>
-<script src="assets/i18n.js?v=20261219a"></script>
+<script src="assets/i18n-ko.js?v=20261219c"></script>
+<script src="assets/i18n.js?v=20261219c"></script>
 <script src="assets/billing.js?v=20261218l"></script>
 <script src="assets/landing.js?v=20261218l"></script>
-<script src="assets/report.js?v=20261218i"></script>
+<script src="assets/report.js?v=20261219c"></script>
+<script src="assets/side-menu.js?v=20261219c"></script>
 </body>
 </html>

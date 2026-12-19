@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261218l">
+<link rel="stylesheet" href="assets/styles.css?v=20261219c">
 </head>
 <body class="app-body">
 
@@ -47,7 +47,7 @@
   </div>
 </header>
 
-<div class="app-shell">
+<div class="app-shell has-side">
   <!-- FILTER RAIL -->
   <aside class="rail" aria-label="Filters">
     <div class="rail-card">
@@ -160,15 +160,40 @@
 
     <p class="hero-note" id="foot-note" style="margin-top:4px"></p>
   </main>
+
+  <!-- RENEWED RIGHT-SIDE DATA MENU (2026-12-19) — factual public data modules -->
+  <aside class="app-side" id="app-side" aria-label="Data modules" data-i18n="side.appHead" data-i18n-attr="aria-label">
+    <div class="sm-head" data-i18n="side.title">On this page</div>
+    <nav class="sm-nav" aria-label="Data modules">
+      <a class="sm-link" href="index.html#report"><span class="sm-n">01</span><span data-i18n="side.report">Market snapshot</span></a>
+      <a class="sm-link" href="index.html#sec-13f"><span class="sm-n">02</span><span data-i18n="side.sec13f">SEC 13F holdings</span></a>
+      <a class="sm-link" href="index.html#futures-options"><span class="sm-n">03</span><span data-i18n="side.futures">Futures &amp; options</span></a>
+      <a class="sm-link" href="index.html#vc-pe-flows"><span class="sm-n">04</span><span data-i18n="side.vcpe">VC &amp; PE capital flows</span></a>
+      <a class="sm-link" href="index.html#catalysts-options"><span class="sm-n">05</span><span data-i18n="side.catalysts">Catalysts &amp; put/call</span></a>
+      <a class="sm-link" href="index.html#drivers"><span class="sm-n">06</span><span data-i18n="side.drivers">Data notes</span></a>
+      <a class="sm-link" href="index.html#institutional"><span class="sm-n">07</span><span data-i18n="side.deals">PE &amp; VC deals</span></a>
+      <a class="sm-link" href="index.html#sources"><span class="sm-n">08</span><span data-i18n="side.sources">Sources</span></a>
+      <a class="sm-link" href="index.html#tape"><span class="sm-n">09</span><span data-i18n="side.tape">SEC Form D feed</span></a>
+      <a class="sm-link" href="index.html#sample"><span class="sm-n">10</span><span data-i18n="side.sample">Free sample</span></a>
+      <a class="sm-link" href="index.html#pricing"><span class="sm-n">11</span><span data-i18n="side.pricing">Pricing</span></a>
+      <a class="sm-link" href="index.html#faq"><span class="sm-n">12</span><span data-i18n="side.faq">FAQ</span></a>
+    </nav>
+    <div class="sm-block">
+      <div class="sm-head" data-i18n="side.appHead">Today's data modules</div>
+      <div class="sm-snap" data-side-snapshot data-base="index.html"></div>
+    </div>
+    <div class="sm-foot" data-i18n="side.appNote">Public SEC &amp; market data only · Not investment advice</div>
+  </aside>
 </div>
 
 <div id="modal-root"></div>
 
 <script src="assets/config.js?v=20261218l"></script>
 <script src="assets/util.js?v=20261218i"></script>
-<script src="assets/i18n-ko.js?v=20261218l"></script>
-<script src="assets/i18n.js?v=20261219a"></script>
+<script src="assets/i18n-ko.js?v=20261219c"></script>
+<script src="assets/i18n.js?v=20261219c"></script>
 <script src="assets/billing.js?v=20261218l"></script>
 <script src="assets/app.js?v=20261219b"></script>
+<script src="assets/side-menu.js?v=20261219c"></script>
 </body>
 </html>
