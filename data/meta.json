@@ -1,7 +1,7 @@
 {
  "meta": {
   "product": "FormD Wire",
-  "generated_at": "2026-12-18T22:51:28+00:00",
+  "generated_at": "2026-12-19T23:02:35+00:00",
   "window_start": "2026-12-12",
   "window_end": "2026-12-18",
   "days": 7,
@@ -17,7 +17,7 @@
   "amendments": 610,
   "pooled_new": 647,
   "operating_new": 412,
-  "emerging_managers": 633,
+  "emerging_managers": 634,
   "general_solicitation": 54,
   "external_marketer": 31,
   "stated_capital": 18773806977,
@@ -243,10 +243,6 @@
   }
  },
  "trend": [
-  {
-   "date": "2026-11-27",
-   "filings": 170
-  },
   {
    "date": "2026-11-30",
    "filings": 231
