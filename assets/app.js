@@ -309,6 +309,14 @@
   function renderBanner() {
     const host = document.getElementById("preview-banner");
     if (!isPro()) { host.innerHTML = ""; return; }
+    // A license-unlocked plan is not a preview: show a plain status line and
+    // no "Turn off" button (that would drop the plan without clearing the key).
+    if (loadLicense()) {
+      host.innerHTML = T("app.bannerLicense", {
+        plan: T(B.getPlan() === "studio" ? "app.planStudio" : "app.planPro")
+      });
+      return;
+    }
     host.innerHTML = T("app.banner");
     const btn = document.getElementById("stop-preview");
     if (btn) {
