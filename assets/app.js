@@ -106,7 +106,7 @@
         "<p>" + U.esc(T("app.license.hint")) + "</p>" +
         '<input id="license-key-input" class="search" type="text" style="width:100%;font-family:var(--mono);letter-spacing:.02em" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="' +
         U.esc(T("app.license.placeholder")) + '" value="' + U.esc(saved) + '">' +
-        '<p id="license-error" role="alert" style="display:none;color:#b42318;margin:10px 0 0;font-size:13px"></p>' +
+        '<p id="license-error" role="alert" style="display:none;color:var(--up);margin:10px 0 0;font-size:13px"></p>' +
         '<p class="hero-note" style="margin:10px 0 0">' + U.esc(T("app.license.help", { email: cfg.contact || "" })) + "</p>",
       actions:
         '<button class="btn accent" type="button" id="license-submit">' + U.esc(T("app.license.submit")) + "</button>" +
