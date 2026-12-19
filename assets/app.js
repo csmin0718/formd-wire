@@ -312,6 +312,7 @@
     renderMix(rows);
     renderTable(rows);
     renderRailSummary(rows);
+    renderFilterToggle(rows);
     document.getElementById("watch-count").textContent = state.watch.size;
     document.getElementById("plan-chip").textContent = isPro()
       ? T(window.FDWBilling.getPlan() === "studio" ? "app.planStudio" : "app.planPro")
@@ -658,6 +659,16 @@
       if (box.checked && state.watch.size === 0) B.toast(T("app.toast.watchEmpty"));
     });
     document.getElementById("export").addEventListener("click", exportCsv);
+    const railToggle = document.getElementById("rail-toggle");
+    if (railToggle) {
+      railToggle.addEventListener("click", () => {
+        const shell = document.querySelector(".app-shell");
+        if (!shell) return;
+        shell.classList.toggle("rail-open");
+        updateFilterToggleLabel();
+      });
+    }
+    updateFilterToggleLabel();
 
     document.querySelectorAll("#table th[data-sort]").forEach((th) => {
       th.addEventListener("click", () => {
@@ -795,6 +806,46 @@
     const total = (state.data.offerings || []).length;
     el.textContent = T("app.railSummary", { n: U.num(rows.length), total: U.num(total) }) +
       (isPro() ? "" : T("app.railSummaryFree"));
+  }
+
+  /* Mobile/tablet (<=1120px): the filter rail is collapsed by default behind a
+     compact toggle. The badge counts every active filter so a hidden panel
+     never hides an active search or flag. */
+  function activeFilterCount() {
+    let n = 0;
+    if (state.q) n += 1;
+    if (state.seg !== "all") n += 1;
+    n += state.strategies.size;
+    if (state.stateCode) n += 1;
+    if (state.size) n += 1;
+    n += state.flags.size;
+    const ow = document.getElementById("only-watch");
+    if (ow && ow.checked) n += 1;
+    return n;
+  }
+
+  function updateFilterToggleLabel() {
+    const btn = document.getElementById("rail-toggle");
+    if (!btn) return;
+    const shell = document.querySelector(".app-shell");
+    const open = !!(shell && shell.classList.contains("rail-open"));
+    const key = open ? "app.filterToggleOpen" : "app.filterToggle";
+    const label = document.getElementById("filter-toggle-label");
+    if (label) label.textContent = T(key);
+    btn.setAttribute("aria-label", T(key));
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  function renderFilterToggle(rows) {
+    const btn = document.getElementById("rail-toggle");
+    if (!btn) return;
+    const n = activeFilterCount();
+    const badge = document.getElementById("filter-count");
+    if (badge) { badge.textContent = String(n); badge.hidden = n === 0; }
+    btn.classList.toggle("has-active", n > 0);
+    updateFilterToggleLabel();
+    const sum = document.getElementById("filter-summary");
+    if (sum) sum.textContent = T("app.resultCount", { n: U.num(rows.length) });
   }
 
   document.addEventListener("DOMContentLoaded", boot);

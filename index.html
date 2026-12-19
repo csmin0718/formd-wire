@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261219d">
+<link rel="stylesheet" href="assets/styles.css?v=20261219e">
 </head>
 <body class="landing-body">
 
@@ -34,6 +34,7 @@
       <span class="brand-name">FormD Wire</span>
     </a>
     <nav class="nav">
+      <a class="nav-t20" href="#top20" data-top20-open aria-haspopup="dialog"><span aria-hidden="true">🏛️</span> <span data-i18n="top20.btn">Top 20 Institutions</span></a>
       <a href="#report" data-i18n="nav.report">Market snapshot</a>
       <a href="#sec-13f" data-i18n="nav.institutions">SEC 13F</a>
       <a href="#futures-options" data-i18n="nav.futures">Futures &amp; options</a>
@@ -51,6 +52,17 @@
     </div>
   </div>
 </header>
+
+<!-- TOP 20 INSTITUTIONS MONITOR — top button opens the SEC EDGAR filing-facts sheet -->
+<div class="monitor-bar" role="region" aria-label="Top 20 institutions monitor" data-i18n="top20.btn" data-i18n-attr="aria-label">
+  <div class="monitor-bar-inner">
+    <button class="btn accent monitor-btn" type="button" id="top20-btn" data-top20-open aria-haspopup="dialog">
+      <span class="monitor-emoji" aria-hidden="true">🏛️</span>
+      <span data-i18n="top20.btn">Top 20 Institutions</span>
+    </button>
+    <span class="monitor-note" data-i18n="top20.btnNote">SEC 13F-HR · 13G/13D · Form 4 public filing data for 20 institutions</span>
+  </div>
+</div>
 
 <main>
   <!-- HERO -->
@@ -113,6 +125,7 @@
     <aside class="side-menu" id="side-menu" aria-label="Page sections" data-i18n="side.aria" data-i18n-attr="aria-label">
       <div class="sm-head" data-i18n="side.title">On this page</div>
       <nav class="sm-nav" aria-label="Sections">
+        <a class="sm-link" href="#top20" data-top20-open><span class="sm-n">🏛️</span><span data-i18n="top20.btn">Top 20 Institutions</span></a>
         <a class="sm-link" href="#report"><span class="sm-n">01</span><span data-i18n="side.report">Market snapshot</span></a>
         <a class="sm-link" href="#sec-13f"><span class="sm-n">02</span><span data-i18n="side.sec13f">SEC 13F holdings</span></a>
         <a class="sm-link" href="#futures-options"><span class="sm-n">03</span><span data-i18n="side.futures">Futures &amp; options</span></a>
@@ -159,6 +172,10 @@
           <h2 data-i18n="f13.title">What the largest institutions reported — SEC 13F holdings</h2>
         </div>
         <p data-i18n="f13.lead">Top holdings, share counts, reported values and quarter-over-quarter changes as filed on SEC EDGAR Form 13F-HR for BlackRock, State Street and JPMorgan Chase. 13F filings are due within 45 days of quarter-end, so this is a lagging, quarter-end snapshot — not a recommendation.</p>
+      </div>
+      <div class="sec13f-cta">
+        <button class="btn accent" type="button" data-top20-open aria-haspopup="dialog">🏛️ <span data-i18n="top20.btn">Top 20 Institutions</span></button>
+        <span class="t20-cta-note" data-i18n="top20.btnNote">SEC 13F-HR · 13G/13D · Form 4 public filing data for 20 institutions</span>
       </div>
       <div id="sec13f-root"><div class="note-box" data-i18n="f13.loading">Loading the latest SEC 13F filings…</div></div>
     </div>
@@ -526,11 +543,12 @@
 
 <script src="assets/config.js?v=20261218l"></script>
 <script src="assets/util.js?v=20261218i"></script>
-<script src="assets/i18n-ko.js?v=20261219d"></script>
-<script src="assets/i18n.js?v=20261219c"></script>
+<script src="assets/i18n-ko.js?v=20261219e"></script>
+<script src="assets/i18n.js?v=20261219d"></script>
 <script src="assets/billing.js?v=20261218l"></script>
 <script src="assets/landing.js?v=20261218l"></script>
 <script src="assets/report.js?v=20261219c"></script>
 <script src="assets/side-menu.js?v=20261219d"></script>
+<script src="assets/top20.js?v=20261219a"></script>
 </body>
 </html>

@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://csmin0718.github.io/formd-wire/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261219d">
+<link rel="stylesheet" href="assets/styles.css?v=20261219e">
 </head>
 <body class="app-body">
 
@@ -47,9 +47,30 @@
   </div>
 </header>
 
+<!-- TOP 20 INSTITUTIONS MONITOR — top button opens the SEC EDGAR filing-facts sheet -->
+<div class="monitor-bar" role="region" aria-label="Top 20 institutions monitor" data-i18n="top20.btn" data-i18n-attr="aria-label">
+  <div class="monitor-bar-inner">
+    <button class="btn accent monitor-btn" type="button" id="top20-btn" data-top20-open aria-haspopup="dialog">
+      <span class="monitor-emoji" aria-hidden="true">🏛️</span>
+      <span data-i18n="top20.btn">Top 20 Institutions</span>
+    </button>
+    <span class="monitor-note" data-i18n="top20.btnNote">SEC 13F-HR · 13G/13D · Form 4 public filing data for 20 institutions</span>
+  </div>
+</div>
+
 <div class="app-shell has-side">
+  <!-- FILTER TOGGLE (mobile <=1120px; the rail itself is collapsed by default there) -->
+  <div class="rail-toggle-wrap" id="rail-toggle-wrap">
+    <button type="button" class="rail-toggle" id="rail-toggle" aria-controls="rail" aria-expanded="false">
+      <span class="rt-ic" aria-hidden="true">🔍</span>
+      <span class="rt-label" id="filter-toggle-label">Filters</span>
+      <span class="rt-badge" id="filter-count" hidden>0</span>
+    </button>
+    <span class="rt-summary" id="filter-summary"></span>
+  </div>
+
   <!-- FILTER RAIL -->
-  <aside class="rail" aria-label="Filters">
+  <aside class="rail" id="rail" aria-label="Filters">
     <div class="rail-card">
       <div class="rail-title" data-i18n="app.rail.search">Search</div>
       <input class="search" id="q" type="search" placeholder="Issuer, manager, city…" data-i18n="app.searchPh" data-i18n-attr="placeholder" autocomplete="off">
@@ -165,6 +186,7 @@
   <aside class="app-side" id="app-side" aria-label="Data modules" data-i18n="side.appHead" data-i18n-attr="aria-label">
     <div class="sm-head" data-i18n="side.title">On this page</div>
     <nav class="sm-nav" aria-label="Data modules">
+      <a class="sm-link" href="#top20" data-top20-open><span class="sm-n">🏛️</span><span data-i18n="top20.btn">Top 20 Institutions</span></a>
       <a class="sm-link" href="app.html"><span class="sm-n">00</span><span data-i18n="side.feedTop">This week's Form D feed</span></a>
       <a class="sm-link" href="index.html#report"><span class="sm-n">01</span><span data-i18n="side.report">Market snapshot</span></a>
       <a class="sm-link" href="index.html#sec-13f"><span class="sm-n">02</span><span data-i18n="side.sec13f">SEC 13F holdings</span></a>
@@ -191,10 +213,11 @@
 
 <script src="assets/config.js?v=20261218l"></script>
 <script src="assets/util.js?v=20261218i"></script>
-<script src="assets/i18n-ko.js?v=20261219d"></script>
-<script src="assets/i18n.js?v=20261219c"></script>
+<script src="assets/i18n-ko.js?v=20261219e"></script>
+<script src="assets/i18n.js?v=20261219d"></script>
 <script src="assets/billing.js?v=20261218l"></script>
-<script src="assets/app.js?v=20261219b"></script>
+<script src="assets/app.js?v=20261219c"></script>
 <script src="assets/side-menu.js?v=20261219d"></script>
+<script src="assets/top20.js?v=20261219a"></script>
 </body>
 </html>
