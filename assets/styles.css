@@ -27,6 +27,7 @@
   --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
   --radius: 10px;
   --max: 1180px;
+  --topbar-h: 62px;
 }
 
 * { box-sizing: border-box; }
@@ -734,7 +735,7 @@ svg.hb { width: 100%; height: auto; display: block; max-width: 760px; }
   .page-main .wrap { padding: 0 24px; }
   .page-main > .section:first-child { padding-top: 40px; }
   .side-menu {
-    position: sticky; top: 62px; z-index: 45; max-height: none; overflow: visible;
+    position: sticky; top: var(--topbar-h); z-index: 45; max-height: none; overflow: visible;
     background: rgba(244, 241, 233, 0.96); backdrop-filter: saturate(160%) blur(10px);
     border: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
     border-radius: 0; box-shadow: none; padding: 7px 12px;
@@ -755,7 +756,7 @@ svg.hb { width: 100%; height: auto; display: block; max-width: 760px; }
   .app-shell.has-side { display: grid; grid-template-columns: 1fr; gap: 16px; padding-left: 0; padding-right: 0; }
   .app-shell.has-side .rail, .app-shell.has-side .feed { padding-left: 24px; padding-right: 24px; }
   .app-side {
-    order: -1; position: sticky; top: 62px; z-index: 45; max-height: none; overflow: visible;
+    order: -1; position: sticky; top: var(--topbar-h); z-index: 45; max-height: none; overflow: visible;
     background: rgba(244, 241, 233, 0.96); backdrop-filter: saturate(160%) blur(10px);
     border: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
     border-radius: 0; box-shadow: none; padding: 7px 12px;
@@ -825,4 +826,100 @@ svg.hb { width: 100%; height: auto; display: block; max-width: 760px; }
 }
 @media (max-width: 620px) {
   .app-topbar .avatar { display: none; }
+}
+
+/* ==========================================================================
+   Always-visible menu (2026-12-19)
+   <=1120px: fixed ☰ Menu pill (bottom-right, 48px tap target, safe-area) that
+             opens a slide-over drawer listing every section / data module.
+             The mobile chip bar stays sticky directly under the topbar.
+   >1120px:  the pill/drawer are hidden; the right-side .side-menu / .app-side
+             stays position: sticky (no ancestor overflow clipping).
+   ========================================================================== */
+.menu-fab { display: none; }
+.menu-backdrop[hidden], .menu-drawer[hidden] { display: none; }
+
+.menu-backdrop {
+  position: fixed; inset: 0; z-index: 80;
+  background: rgba(17, 22, 27, 0.48);
+  animation: menu-fade .16s ease-out;
+}
+.menu-drawer {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 81;
+  width: min(340px, 88vw); max-width: 100vw;
+  display: flex; flex-direction: column;
+  background: var(--paper-2);
+  border-left: 1px solid var(--rule);
+  box-shadow: -24px 0 60px -30px rgba(17, 22, 27, 0.55);
+  animation: menu-slide .18s ease-out;
+}
+@keyframes menu-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes menu-slide { from { transform: translateX(24px); opacity: .6; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .menu-backdrop, .menu-drawer { animation: none; }
+}
+.md-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: calc(10px + env(safe-area-inset-top, 0px)) 12px 10px 18px;
+  border-bottom: 1px solid var(--rule);
+}
+.md-title { font-size: 17px; font-weight: 650; letter-spacing: -0.01em; }
+.md-close {
+  width: 44px; height: 44px; flex: 0 0 auto; display: grid; place-items: center;
+  border: 1px solid var(--rule-strong); border-radius: 10px; background: var(--paper-2);
+  font-size: 18px; line-height: 1; cursor: pointer; color: var(--ink);
+}
+.md-close:hover { background: var(--paper-3); }
+.md-close:focus-visible, .md-link:focus-visible, .menu-fab:focus-visible {
+  outline: 3px solid var(--accent-2); outline-offset: 2px;
+}
+.md-body {
+  flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+  padding: 8px 12px 18px;
+}
+.md-section-title {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); padding: 10px 8px 6px;
+}
+.md-nav { display: flex; flex-direction: column; gap: 2px; }
+.md-link {
+  display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 10px;
+  border-radius: 8px; font-size: 15px; line-height: 1.3; color: var(--ink);
+}
+.md-link:hover { background: var(--paper-3); text-decoration: none; }
+.md-link.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.md-link .sm-n { font-family: var(--mono); font-size: 10px; color: var(--muted); flex: 0 0 18px; }
+.md-link.active .sm-n { color: var(--accent); }
+.md-snap-block { margin-top: 14px; padding-top: 6px; border-top: 1px solid var(--rule); }
+.md-body > .md-snap-block:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.md-snap-block + .md-section-title { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.md-snap-block .sm-snap-row { padding: 8px 10px; min-height: 44px; border-radius: 8px; }
+.md-snap-block .sm-snap-row:hover { background: var(--paper-3); }
+.md-foot {
+  padding: 10px 18px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--rule);
+  font-size: 11px; color: var(--muted); line-height: 1.45;
+}
+body.menu-open { overflow: hidden; }
+
+@media (max-width: 1120px) {
+  /* keep the sticky chip bar directly under the sticky topbar */
+  .side-menu, .app-side { top: var(--topbar-h); }
+
+  /* room so the floating menu button never hides the last lines of content */
+  body.landing-body, body.app-body { padding-bottom: calc(78px + env(safe-area-inset-bottom, 0px)); }
+
+  .menu-fab {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    z-index: 60;
+    min-height: 48px; min-width: 48px; padding: 0 16px;
+    border: 1px solid var(--ink); border-radius: 999px;
+    background: var(--ink); color: var(--paper-2);
+    font-size: 14px; font-weight: 650; letter-spacing: .01em; white-space: nowrap;
+    box-shadow: 0 12px 28px -10px rgba(17, 22, 27, 0.6);
+    cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  .menu-fab:hover { background: #1d242b; }
+  .menu-fab:active { transform: translateY(1px); }
+  .menu-fab .menu-fab-ic { font-size: 17px; line-height: 1; }
 }

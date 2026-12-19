@@ -82,6 +82,7 @@
     }
 
     box.innerHTML = out || '<div class="sm-snap-load">' + esc(t("side.loading")) + "</div>";
+    syncDrawerSnap();
   }
 
   function load() {
@@ -102,7 +103,7 @@
   }
 
   function initSpy() {
-    const links = Array.prototype.slice.call(document.querySelectorAll(".side-menu .sm-link, .app-side .sm-link"));
+    const links = Array.prototype.slice.call(document.querySelectorAll(".side-menu .sm-link, .app-side .sm-link, .menu-drawer .md-link"));
     if (!links.length || typeof IntersectionObserver === "undefined") return;
     const map = {};
     links.forEach(function (a) {
@@ -124,9 +125,165 @@
     ids.forEach(function (id) { obs.observe(document.getElementById(id)); });
   }
 
+  /* ---------- always-visible menu (<=1120px): fixed ☰ button + slide-over drawer ---------- */
+  let menuFab = null, menuDrawer = null, menuBackdrop = null, menuSnap = null, menuLastFocus = null;
+
+  function mk(tag, attrs, html) {
+    const node = document.createElement(tag);
+    if (attrs) {
+      Object.keys(attrs).forEach(function (k) { node.setAttribute(k, attrs[k]); });
+    }
+    if (html !== undefined) node.innerHTML = html;
+    return node;
+  }
+
+  function menuSourceLinks() {
+    return Array.prototype.slice.call(document.querySelectorAll(".side-menu .sm-nav .sm-link, .app-side .sm-nav .sm-link"));
+  }
+
+  function applyI18n() { if (I && I.apply) I.apply(); }
+
+  function syncDrawerSnap() {
+    if (!menuSnap) return;
+    const src = document.querySelector(".app-side [data-side-snapshot]");
+    let rows = "";
+    if (src) {
+      const list = src.querySelectorAll(".sm-snap-row");
+      if (list.length) {
+        rows = '<div class="sm-snap">';
+        Array.prototype.forEach.call(list, function (r) {
+          rows += '<a class="sm-snap-row" href="' + esc(r.getAttribute("href") || "") + '">' + r.innerHTML + "</a>";
+        });
+        rows += "</div>";
+      } else {
+        rows = '<div class="sm-snap-load">' + esc(t("side.loading")) + "</div>";
+      }
+    }
+    menuSnap.innerHTML = '<div class="md-section-title" data-i18n="side.appHead">Today\'s data modules</div>' + rows;
+    applyI18n();
+  }
+
+  function buildMenu() {
+    if (document.getElementById("menu-fab")) return;
+    const links = menuSourceLinks();
+    if (!links.length) return;
+
+    menuFab = mk("button", {
+      type: "button", id: "menu-fab", class: "menu-fab",
+      "aria-controls": "menu-drawer", "aria-expanded": "false",
+      "aria-label": "Open menu", "data-i18n": "menu.aria", "data-i18n-attr": "aria-label"
+    }, '<span class="menu-fab-ic" aria-hidden="true">☰</span><span data-i18n="menu.open">Menu</span>');
+
+    menuBackdrop = mk("div", { class: "menu-backdrop", "data-menu-backdrop": "", "aria-hidden": "true" });
+    menuBackdrop.hidden = true;
+
+    menuDrawer = mk("aside", {
+      class: "menu-drawer", id: "menu-drawer", role: "dialog", "aria-modal": "true",
+      "aria-labelledby": "menu-drawer-title"
+    });
+    menuDrawer.hidden = true;
+
+    const head = mk("div", { class: "md-head" });
+    head.appendChild(mk("div", { class: "md-title", id: "menu-drawer-title", "data-i18n": "menu.title" }, "Menu"));
+    head.appendChild(mk("button", {
+      type: "button", class: "md-close", "data-menu-close": "",
+      "aria-label": "Close menu", "data-i18n": "menu.close", "data-i18n-attr": "aria-label"
+    }, "✕"));
+    menuDrawer.appendChild(head);
+
+    const body = mk("div", { class: "md-body" });
+    if (document.querySelector(".app-side")) {
+      menuSnap = mk("div", { class: "md-snap-block", "data-menu-snap": "" });
+      body.appendChild(menuSnap);
+    }
+    body.appendChild(mk("div", { class: "md-section-title", "data-i18n": "menu.sections" }, "Sections"));
+    const nav = mk("nav", { class: "md-nav", "aria-label": "Page sections", "data-i18n": "menu.sections", "data-i18n-attr": "aria-label" });
+    links.forEach(function (a) {
+      const href = a.getAttribute("href") || "";
+      const numEl = a.querySelector(".sm-n");
+      const labelEl = a.querySelector("[data-i18n]");
+      const key = labelEl ? labelEl.getAttribute("data-i18n") : "";
+      let enHtml = labelEl ? labelEl.innerHTML : "";
+      if (labelEl && labelEl.dataset && labelEl.dataset.enHtml !== undefined) enHtml = labelEl.dataset.enHtml;
+      const link = mk("a", { class: "md-link" + (a.classList.contains("active") ? " active" : ""), href: href });
+      link.innerHTML = '<span class="sm-n" aria-hidden="true">' + esc(numEl ? numEl.textContent : "") + "</span>" +
+        (key ? '<span data-i18n="' + esc(key) + '">' + enHtml + "</span>" : "<span>" + enHtml + "</span>");
+      nav.appendChild(link);
+    });
+    body.appendChild(nav);
+    if (menuSnap) syncDrawerSnap();
+    menuDrawer.appendChild(body);
+
+    const srcFoot = document.querySelector(".side-menu .sm-foot, .app-side .sm-foot");
+    let footKey = "side.note";
+    let footEn = "Public SEC & market data only · Not investment advice";
+    if (srcFoot) {
+      footKey = srcFoot.getAttribute("data-i18n") || footKey;
+      footEn = (srcFoot.dataset && srcFoot.dataset.enHtml !== undefined) ? srcFoot.dataset.enHtml : srcFoot.innerHTML;
+    }
+    menuDrawer.appendChild(mk("div", { class: "md-foot", "data-i18n": footKey }, footEn));
+
+    document.body.appendChild(menuFab);
+    document.body.appendChild(menuBackdrop);
+    document.body.appendChild(menuDrawer);
+
+    menuFab.addEventListener("click", openMenu);
+    menuBackdrop.addEventListener("click", closeMenu);
+    head.querySelector("[data-menu-close]").addEventListener("click", closeMenu);
+    menuDrawer.addEventListener("click", function (ev) {
+      const target = ev.target;
+      const link = target && target.closest ? target.closest("a") : null;
+      if (link) closeMenu();
+    });
+    document.addEventListener("keydown", onMenuKeydown);
+    if (window.matchMedia) {
+      const mq = window.matchMedia("(min-width: 1121px)");
+      const onChange = function (ev) { if (ev.matches) closeMenu(); };
+      if (mq.addEventListener) mq.addEventListener("change", onChange);
+      else if (mq.addListener) mq.addListener(onChange);
+    }
+    applyI18n();
+  }
+
+  function openMenu() {
+    if (!menuDrawer) return;
+    menuLastFocus = document.activeElement;
+    menuBackdrop.hidden = false;
+    menuDrawer.hidden = false;
+    document.body.classList.add("menu-open");
+    if (menuFab) menuFab.setAttribute("aria-expanded", "true");
+    const btn = menuDrawer.querySelector(".md-close");
+    if (btn) btn.focus();
+  }
+
+  function closeMenu() {
+    if (!menuDrawer || menuDrawer.hidden) return;
+    menuDrawer.hidden = true;
+    menuBackdrop.hidden = true;
+    document.body.classList.remove("menu-open");
+    if (menuFab) {
+      menuFab.setAttribute("aria-expanded", "false");
+      if (menuLastFocus && menuLastFocus !== document.body && document.contains(menuLastFocus) && typeof menuLastFocus.focus === "function") menuLastFocus.focus();
+      else menuFab.focus();
+    }
+  }
+
+  function onMenuKeydown(ev) {
+    if (!menuDrawer || menuDrawer.hidden) return;
+    if (ev.key === "Escape") { ev.preventDefault(); closeMenu(); return; }
+    if (ev.key === "Tab") {
+      const list = menuDrawer.querySelectorAll('a[href], button:not([disabled])');
+      if (!list.length) return;
+      const first = list[0], last = list[list.length - 1];
+      if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+      else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+    }
+  }
+
   document.addEventListener("fdw:lang", render);
 
   function boot() {
+    buildMenu();
     render();
     load();
     initSpy();
