@@ -1,7 +1,7 @@
 {
  "meta": {
   "product": "FormD Wire",
-  "generated_at": "2026-12-19T23:02:35+00:00",
+  "generated_at": "2026-12-20T23:07:10+00:00",
   "window_start": "2026-12-12",
   "window_end": "2026-12-18",
   "days": 7,
@@ -781,82 +781,6 @@
  ],
  "latest": [
   {
-   "accession": "0001012975-26-001203",
-   "cik": "0002169762",
-   "entity_name": "Columbia Capital Equity Partners IX-B, L.P.",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2026",
-   "city": "Alexandria",
-   "state": "VA",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Venture Capital Fund",
-   "is_pooled": true,
-   "offering": 700000000,
-   "sold": 0,
-   "remaining": 700000000,
-   "investors": 0,
-   "min_investment": 0,
-   "exemptions": [
-    "506B",
-    "3C",
-    "3C.7"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": false,
-   "strategy": "Venture capital",
-   "strategy_source": "filing type",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "columbia equity",
-   "principal": "N/A Columbia Capital Equity Partners IX, L.P.",
-   "persons": [
-    {
-     "name": "N/A Columbia Capital Equity Partners IX, L.P.",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "N/A Columbia Capital IX, LLC",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "James Fleming",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "John Siegel",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Jason Booma",
-     "roles": [
-      "Executive Officer"
-     ]
-    }
-   ],
-   "signer_title": "Chief Operating Officer of the Investment Manager",
-   "score": 67,
-   "tier": "A",
-   "headline": "Venture capital fund, targeting $700M, first Form D on record, first sale not yet made",
-   "filed": "2026-12-18",
-   "form": "D",
-   "location": "Alexandria, VA",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/",
-   "non_accredited": false,
-   "sibling_filings": 1
-  },
-  {
    "accession": "0001012975-26-001202",
    "cik": "0002169660",
    "entity_name": "Columbia Capital Equity Partners IX-A, L.P.",
@@ -929,6 +853,82 @@
    "location": "Alexandria, VA",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/2169660/000101297526001202/primary_doc.xml",
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169660/000101297526001202/",
+   "non_accredited": false,
+   "sibling_filings": 1
+  },
+  {
+   "accession": "0001012975-26-001203",
+   "cik": "0002169762",
+   "entity_name": "Columbia Capital Equity Partners IX-B, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Alexandria",
+   "state": "VA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Venture Capital Fund",
+   "is_pooled": true,
+   "offering": 700000000,
+   "sold": 0,
+   "remaining": 700000000,
+   "investors": 0,
+   "min_investment": 0,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Venture capital",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "columbia equity",
+   "principal": "N/A Columbia Capital Equity Partners IX, L.P.",
+   "persons": [
+    {
+     "name": "N/A Columbia Capital Equity Partners IX, L.P.",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "N/A Columbia Capital IX, LLC",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "James Fleming",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "John Siegel",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Jason Booma",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Chief Operating Officer of the Investment Manager",
+   "score": 67,
+   "tier": "A",
+   "headline": "Venture capital fund, targeting $700M, first Form D on record, first sale not yet made",
+   "filed": "2026-12-18",
+   "form": "D",
+   "location": "Alexandria, VA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/",
    "non_accredited": false,
    "sibling_filings": 1
   },
