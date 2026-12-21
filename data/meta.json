@@ -1,72 +1,72 @@
 {
  "meta": {
   "product": "FormD Wire",
-  "generated_at": "2026-12-21T07:06:39+00:00",
-  "window_start": "2026-12-12",
-  "window_end": "2026-12-18",
+  "generated_at": "2026-12-21T23:08:41+00:00",
+  "window_start": "2026-12-15",
+  "window_end": "2026-12-21",
   "days": 7,
-  "records": 1669,
+  "records": 1465,
   "failures": 0,
   "source": "SEC EDGAR Form D filings (efts.sec.gov, data.sec.gov, sec.gov/Archives)",
   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D",
   "disclaimer": "Form D is a notice of a private offering, not a closing or a performance record. Amounts are self-reported. Not investment advice."
  },
  "stats": {
-  "filings_total": 1669,
-  "new_filings": 1059,
-  "amendments": 610,
-  "pooled_new": 647,
-  "operating_new": 412,
-  "emerging_managers": 634,
-  "general_solicitation": 54,
-  "external_marketer": 31,
-  "stated_capital": 18773806977,
-  "pooled_capital": 13427457215,
-  "median_offering": 1130000,
+  "filings_total": 1465,
+  "new_filings": 831,
+  "amendments": 634,
+  "pooled_new": 475,
+  "operating_new": 356,
+  "emerging_managers": 462,
+  "general_solicitation": 38,
+  "external_marketer": 26,
+  "stated_capital": 10775346303,
+  "pooled_capital": 6219060518,
+  "median_offering": 1149346,
   "by_strategy": [
    {
     "label": "Venture capital",
-    "count": 215,
-    "capital": 7986745926
+    "count": 133,
+    "capital": 4261321844
    },
    {
     "label": "Other pooled",
-    "count": 98,
-    "capital": 2205150255
-   },
-   {
-    "label": "Real estate",
-    "count": 17,
-    "capital": 1503735000
+    "count": 90,
+    "capital": 1154325943
    },
    {
     "label": "Private equity",
-    "count": 197,
-    "capital": 1448208984
-   },
-   {
-    "label": "Private credit",
-    "count": 35,
-    "capital": 172400000
+    "count": 145,
+    "capital": 589677731
    },
    {
     "label": "Hedge fund",
-    "count": 34,
-    "capital": 100000000
+    "count": 30,
+    "capital": 200000000
    },
    {
     "label": "Secondaries",
-    "count": 7,
+    "count": 5,
     "capital": 10000000
    },
    {
-    "label": "Infrastructure",
-    "count": 10,
-    "capital": 1217050
+    "label": "Real estate",
+    "count": 9,
+    "capital": 3735000
    },
    {
     "label": "Co-investment",
-    "count": 32,
+    "count": 35,
+    "capital": 0
+   },
+   {
+    "label": "Private credit",
+    "count": 21,
+    "capital": 0
+   },
+   {
+    "label": "Infrastructure",
+    "count": 5,
     "capital": 0
    },
    {
@@ -82,182 +82,182 @@
   ],
   "by_industry": [
    {
-    "label": "Other",
-    "count": 67,
-    "capital": 1280334392
-   },
-   {
     "label": "Other Real Estate",
-    "count": 41,
-    "capital": 1211900950
+    "count": 29,
+    "capital": 1150905872
    },
    {
     "label": "Other Technology",
-    "count": 84,
-    "capital": 763701163
+    "count": 70,
+    "capital": 1127840708
+   },
+   {
+    "label": "Other",
+    "count": 59,
+    "capital": 530102885
    },
    {
     "label": "Other Health Care",
-    "count": 26,
-    "capital": 510130205
+    "count": 24,
+    "capital": 493300820
    },
    {
     "label": "Commercial",
-    "count": 27,
-    "capital": 508793387
+    "count": 23,
+    "capital": 349347788
    },
    {
     "label": "Investing",
-    "count": 9,
-    "capital": 336100023
-   },
-   {
-    "label": "Biotechnology",
-    "count": 11,
-    "capital": 244345936
+    "count": 8,
+    "capital": 333000023
    },
    {
     "label": "Pharmaceuticals",
-    "count": 4,
+    "count": 3,
     "capital": 121770560
+   },
+   {
+    "label": "Biotechnology",
+    "count": 12,
+    "capital": 99194946
    }
   ],
   "by_state": [
    {
-    "label": "CA",
-    "count": 194,
-    "capital": 5782700331
-   },
-   {
     "label": "VA",
-    "count": 15,
-    "capital": 2159473165
+    "count": 17,
+    "capital": 2352873165
    },
    {
-    "label": "IL",
-    "count": 39,
-    "capital": 1638419206
-   },
-   {
-    "label": "FL",
-    "count": 62,
-    "capital": 1231857209
+    "label": "CA",
+    "count": 116,
+    "capital": 1705767412
    },
    {
     "label": "NY",
-    "count": 149,
-    "capital": 1224326434
+    "count": 119,
+    "capital": 1099195224
    },
    {
-    "label": "NV",
-    "count": 9,
-    "capital": 1154431028
+    "label": "FL",
+    "count": 43,
+    "capital": 868310017
    },
    {
     "label": "L3",
-    "count": 4,
-    "capital": 740000000
-   },
-   {
-    "label": "NC",
-    "count": 13,
-    "capital": 688506742
+    "count": 6,
+    "capital": 740500000
    },
    {
     "label": "CO",
-    "count": 23,
-    "capital": 394983901
-   },
-   {
-    "label": "2M",
-    "count": 2,
-    "capital": 380478000
-   },
-   {
-    "label": "WA",
-    "count": 55,
-    "capital": 372034117
+    "count": 21,
+    "capital": 550331962
    },
    {
     "label": "TX",
-    "count": 74,
-    "capital": 361635336
+    "count": 76,
+    "capital": 535362689
+   },
+   {
+    "label": "2M",
+    "count": 1,
+    "capital": 380478000
+   },
+   {
+    "label": "MA",
+    "count": 30,
+    "capital": 350506529
+   },
+   {
+    "label": "OR",
+    "count": 5,
+    "capital": 315802602
+   },
+   {
+    "label": "DE",
+    "count": 82,
+    "capital": 297608698
+   },
+   {
+    "label": "MI",
+    "count": 8,
+    "capital": 248932963
    }
   ],
   "by_exemption": [
    {
     "label": "3(c) fund",
-    "count": 621
+    "count": 454
    },
    {
     "label": "Rule 506(b)",
-    "count": 593
-   },
-   {
-    "label": "3(c)(1) fund",
-    "count": 362
+    "count": 437
    },
    {
     "label": "3(c)(7) fund",
-    "count": 344
+    "count": 268
+   },
+   {
+    "label": "3(c)(1) fund",
+    "count": 254
    },
    {
     "label": "Rule 506(c) general solicitation",
-    "count": 54
+    "count": 38
    },
    {
     "label": "3C.5",
-    "count": 4
+    "count": 2
    }
   ],
   "size_mix": [
    {
     "label": "Under $1M",
-    "count": 117
+    "count": 91
    },
    {
     "label": "$1M-$5M",
-    "count": 44
+    "count": 33
    },
    {
     "label": "$5M-$25M",
-    "count": 42
+    "count": 35
    },
    {
     "label": "$25M-$100M",
-    "count": 21
+    "count": 19
    },
    {
     "label": "$100M+",
-    "count": 25
+    "count": 17
    },
    {
     "label": "Not stated",
-    "count": 398
+    "count": 280
    }
   ],
   "tiers": {
-   "A": 53,
-   "B": 194,
-   "C": 812
+   "A": 30,
+   "B": 173,
+   "C": 628
   }
  },
  "trend": [
   {
    "date": "2026-11-30",
-   "filings": 47
+   "filings": 231
   },
   {
    "date": "2026-12-01",
-   "filings": 76
+   "filings": 312
   },
   {
    "date": "2026-12-02",
-   "filings": 71
+   "filings": 277
   },
   {
    "date": "2026-12-03",
-   "filings": 103
+   "filings": 285
   },
   {
    "date": "2026-12-04",
@@ -265,184 +265,50 @@
   },
   {
    "date": "2026-12-07",
-   "filings": 274
+   "filings": 391
   },
   {
    "date": "2026-12-08",
-   "filings": 403
+   "filings": 515
   },
   {
    "date": "2026-12-09",
-   "filings": 372
+   "filings": 294
   },
   {
    "date": "2026-12-10",
-   "filings": 379
+   "filings": 256
   },
   {
    "date": "2026-12-11",
-   "filings": 350
+   "filings": 422
   },
   {
    "date": "2026-12-14",
-   "filings": 385
+   "filings": 451
   },
   {
    "date": "2026-12-15",
-   "filings": 390
+   "filings": 386
   },
   {
    "date": "2026-12-16",
-   "filings": 508
+   "filings": 469
   },
   {
    "date": "2026-12-17",
-   "filings": 473
+   "filings": 385
   },
   {
    "date": "2026-12-18",
-   "filings": 523
+   "filings": 592
+  },
+  {
+   "date": "2026-12-21",
+   "filings": 301
   }
  ],
  "preview": [
-  {
-   "accession": "0001104659-26-136896",
-   "cik": "0002136461",
-   "entity_name": "Menlo Inflection V, L.P.",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2026",
-   "city": "Menlo Park",
-   "state": "CA",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Venture Capital Fund",
-   "is_pooled": true,
-   "offering": 2000000000,
-   "sold": 0,
-   "remaining": 2000000000,
-   "investors": 0,
-   "min_investment": 0,
-   "exemptions": [
-    "506C",
-    "3C",
-    "3C.7"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": false,
-   "strategy": "Venture capital",
-   "strategy_source": "filing type",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "menlo inflection",
-   "principal": "N/A Menlo Inflection GP V, L.L.C.",
-   "persons": [
-    {
-     "name": "N/A Menlo Inflection GP V, L.L.C.",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "Venky Ganesan",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "Shawn Carolan",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "Matthew Murphy",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "N/A Menlo Ventures Management, L.P.",
-     "roles": [
-      "Director"
-     ]
-    }
-   ],
-   "signer_title": "A Managing Member of the General Partner",
-   "score": 82,
-   "tier": "A",
-   "headline": "Venture capital fund, targeting $2.00B, first Form D on record, first sale not yet made, 506(c) general solicitation",
-   "filed": "2026-12-14",
-   "form": "D",
-   "location": "Menlo Park, CA",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2136461/000110465926136896/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2136461/000110465926136896/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
-   "accession": "0002170709-26-000001",
-   "cik": "0002170709",
-   "entity_name": "Multifamily Reset Fund I, LLC",
-   "entity_type": "Limited Liability Company",
-   "year_of_inc": "2026",
-   "city": "Palm Beach Gardens",
-   "state": "FL",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Other",
-   "fund_type": null,
-   "is_pooled": false,
-   "offering": 250000000,
-   "sold": 0,
-   "remaining": 250000000,
-   "investors": 0,
-   "min_investment": 250000,
-   "exemptions": [
-    "506C"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": false,
-   "strategy": "Other",
-   "strategy_source": "industry group",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "multifamily reset",
-   "principal": "Daniel Wallace",
-   "persons": [
-    {
-     "name": "Daniel Wallace",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Nate Armstrong",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Christopher Lavin",
-     "roles": [
-      "Executive Officer"
-     ]
-    }
-   ],
-   "signer_title": "Chief Investment Officer",
-   "score": 82,
-   "tier": "A",
-   "headline": "Other offering, targeting $250M, first Form D on record, first sale not yet made, 506(c) general solicitation",
-   "filed": "2026-12-16",
-   "form": "D",
-   "location": "Palm Beach Gardens, FL",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2170709/000217070926000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2170709/000217070926000001/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
   {
    "accession": "0002170761-26-000001",
    "cik": "0002170761",
@@ -621,114 +487,6 @@
    "sibling_filings": 0
   },
   {
-   "accession": "0001104659-26-136893",
-   "cik": "0002169889",
-   "entity_name": "RK Arabella Townhomes DST",
-   "entity_type": "Business Trust",
-   "year_of_inc": "2026",
-   "city": "Long Beach",
-   "state": "CA",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Commercial",
-   "fund_type": null,
-   "is_pooled": false,
-   "offering": 30050000,
-   "sold": 0,
-   "remaining": 30050000,
-   "investors": 0,
-   "min_investment": 25000,
-   "exemptions": [
-    "506C"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": true,
-   "strategy": "Commercial",
-   "strategy_source": "industry group",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "rk arabella townhomes dst",
-   "principal": "William King, Jr.",
-   "persons": [
-    {
-     "name": "William King, Jr.",
-     "roles": [
-      "Executive Officer",
-      "Director",
-      "Promoter"
-     ]
-    },
-    {
-     "name": "None Rance King Properties Inc.",
-     "roles": [
-      "Promoter"
-     ]
-    }
-   ],
-   "signer_title": "General Counsel",
-   "score": 82,
-   "tier": "A",
-   "headline": "Commercial offering, targeting $30.1M, first Form D on record, first sale not yet made, 506(c) general solicitation",
-   "filed": "2026-12-14",
-   "form": "D",
-   "location": "Long Beach, CA",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169889/000110465926136893/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169889/000110465926136893/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
-   "accession": "0002164696-26-000003",
-   "cik": "0002164696",
-   "entity_name": "METASPEAR LTD.",
-   "entity_type": "Limited Liability Company",
-   "year_of_inc": "2025",
-   "city": "New York",
-   "state": "NY",
-   "jurisdiction": "NEW YORK",
-   "industry_group": "Investing",
-   "fund_type": null,
-   "is_pooled": false,
-   "offering": 100000000,
-   "sold": 0,
-   "remaining": 100000000,
-   "investors": 0,
-   "min_investment": 100,
-   "exemptions": [
-    "506C"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": false,
-   "has_external_marketer": true,
-   "strategy": "Investing",
-   "strategy_source": "industry group",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "metaspear",
-   "principal": "JOSHUA MC GREG WASHINGTON",
-   "persons": [
-    {
-     "name": "JOSHUA MC GREG WASHINGTON",
-     "roles": [
-      "Director"
-     ]
-    }
-   ],
-   "signer_title": "Director",
-   "score": 80,
-   "tier": "A",
-   "headline": "Investing offering, targeting $100M, first Form D on record, 506(c) general solicitation",
-   "filed": "2026-12-17",
-   "form": "D",
-   "location": "New York, NY",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2164696/000216469626000003/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2164696/000216469626000003/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
    "accession": "0002168894-26-000003",
    "cik": "0002168894",
    "entity_name": "Binapa Ltd",
@@ -777,160 +535,114 @@
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168894/000216889426000003/",
    "non_accredited": false,
    "sibling_filings": 0
-  }
- ],
- "latest": [
-  {
-   "accession": "0001012975-26-001203",
-   "cik": "0002169762",
-   "entity_name": "Columbia Capital Equity Partners IX-B, L.P.",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2026",
-   "city": "Alexandria",
-   "state": "VA",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Venture Capital Fund",
-   "is_pooled": true,
-   "offering": 700000000,
-   "sold": 0,
-   "remaining": 700000000,
-   "investors": 0,
-   "min_investment": 0,
-   "exemptions": [
-    "506B",
-    "3C",
-    "3C.7"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": false,
-   "strategy": "Venture capital",
-   "strategy_source": "filing type",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "columbia equity",
-   "principal": "N/A Columbia Capital Equity Partners IX, L.P.",
-   "persons": [
-    {
-     "name": "N/A Columbia Capital Equity Partners IX, L.P.",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "N/A Columbia Capital IX, LLC",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "James Fleming",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "John Siegel",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Jason Booma",
-     "roles": [
-      "Executive Officer"
-     ]
-    }
-   ],
-   "signer_title": "Chief Operating Officer of the Investment Manager",
-   "score": 67,
-   "tier": "A",
-   "headline": "Venture capital fund, targeting $700M, first Form D on record, first sale not yet made",
-   "filed": "2026-12-18",
-   "form": "D",
-   "location": "Alexandria, VA",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/",
-   "non_accredited": false,
-   "sibling_filings": 1
   },
   {
-   "accession": "0001012975-26-001202",
-   "cik": "0002169660",
-   "entity_name": "Columbia Capital Equity Partners IX-A, L.P.",
-   "entity_type": "Limited Partnership",
+   "accession": "0002155901-26-000001",
+   "cik": "0002155901",
+   "entity_name": "Dodge Funds LLC",
+   "entity_type": "Limited Liability Company",
    "year_of_inc": "2026",
-   "city": "Alexandria",
-   "state": "VA",
+   "city": "Dover",
+   "state": "DE",
    "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Venture Capital Fund",
-   "is_pooled": true,
-   "offering": 700000000,
+   "industry_group": "Commercial",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 30000000,
    "sold": 0,
-   "remaining": 700000000,
+   "remaining": 30000000,
    "investors": 0,
-   "min_investment": 0,
+   "min_investment": 20000,
    "exemptions": [
-    "506B",
+    "506C",
     "3C",
-    "3C.7"
+    "3C.5"
    ],
    "is_amendment": false,
    "first_sale_pending": true,
    "has_external_marketer": false,
-   "strategy": "Venture capital",
-   "strategy_source": "filing type",
+   "strategy": "Commercial",
+   "strategy_source": "industry group",
    "first_time": true,
    "prior_form_d_count": 0,
    "last_prior_filing": null,
-   "manager_key": "columbia equity",
-   "principal": "N/A Columbia Capital Equity Partners IX, L.P.",
+   "manager_key": "dodge",
+   "principal": "MATT JOHNSON",
    "persons": [
     {
-     "name": "N/A Columbia Capital Equity Partners IX, L.P.",
+     "name": "MATT JOHNSON",
      "roles": [
       "Executive Officer"
      ]
     },
     {
-     "name": "N/A Columbia Capital IX, LLC",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "James Fleming",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "John Siegel",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Jason Booma",
+     "name": "JEFFREY MEYER",
      "roles": [
       "Executive Officer"
      ]
     }
    ],
-   "signer_title": "Chief Operating Officer of the Investment Manager",
-   "score": 67,
+   "signer_title": "LIMITED ACTING CORPORATE SECRETARY",
+   "score": 76,
    "tier": "A",
-   "headline": "Venture capital fund, targeting $700M, first Form D on record, first sale not yet made",
-   "filed": "2026-12-18",
+   "headline": "Commercial offering, targeting $30.0M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-12-15",
    "form": "D",
-   "location": "Alexandria, VA",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169660/000101297526001202/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169660/000101297526001202/",
+   "location": "Dover, DE",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2155901/000215590126000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2155901/000215590126000001/",
    "non_accredited": false,
-   "sibling_filings": 1
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002170812-26-000001",
+   "cik": "0002170812",
+   "entity_name": "TWC GROWTH FUND 25, LLC",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2025",
+   "city": "Alpharetta",
+   "state": "GA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Commercial",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 25000000,
+   "sold": 0,
+   "remaining": 25000000,
+   "investors": 0,
+   "min_investment": 100000,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Commercial",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "twc growth",
+   "principal": "Brian Sutton",
+   "persons": [
+    {
+     "name": "Brian Sutton",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "By POA from Brian Sutton, Manager",
+   "score": 76,
+   "tier": "A",
+   "headline": "Commercial offering, targeting $25.0M, first Form D on record, first sale not yet made, 506(c) general solicitation",
+   "filed": "2026-12-17",
+   "form": "D",
+   "location": "Alpharetta, GA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2170812/000217081226000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2170812/000217081226000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
   },
   {
    "accession": "0002168326-26-000001",
@@ -985,62 +697,346 @@
    "sibling_filings": 0
   },
   {
-   "accession": "0001306471-26-000002",
-   "cik": "0001306471",
-   "entity_name": "JCSD PARTNERS LP",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": null,
-   "city": "Walnut Creek",
-   "state": "CA",
+   "accession": "0002155137-26-000001",
+   "cik": "0002155137",
+   "entity_name": "CARDONE EQUITY FUND 32, LLC",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2026",
+   "city": "Aventura",
+   "state": "FL",
    "jurisdiction": "DELAWARE",
+   "industry_group": "Other Real Estate",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 150000000,
+   "sold": 94568242,
+   "remaining": 55431758,
+   "investors": 200,
+   "min_investment": 200000,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Other Real Estate",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "cardone equity",
+   "principal": "- CARDONE CAPITAL LLC",
+   "persons": [
+    {
+     "name": "- CARDONE CAPITAL LLC",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "GRANT CARDONE",
+     "roles": [
+      "Promoter"
+     ]
+    }
+   ],
+   "signer_title": "Executive Vice President of Manager",
+   "score": 74,
+   "tier": "A",
+   "headline": "Other Real Estate offering, targeting $150M, first Form D on record, $94.6M already sold, 506(c) general solicitation",
+   "filed": "2026-12-16",
+   "form": "D",
+   "location": "Aventura, FL",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2155137/000215513726000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2155137/000215513726000001/",
+   "non_accredited": false,
+   "sibling_filings": 2
+  }
+ ],
+ "latest": [
+  {
+   "accession": "0000905148-26-005413",
+   "cik": "0002098932",
+   "entity_name": "Anchorage Structured Credit Fund III, L.P.",
+   "entity_type": "Other",
+   "year_of_inc": "2025",
+   "city": "Grand Cayman",
+   "state": "E9",
+   "jurisdiction": "CAYMAN ISLANDS",
    "industry_group": "Pooled Investment Fund",
    "fund_type": "Hedge Fund",
    "is_pooled": true,
-   "offering": 500000000,
-   "sold": 81405720,
-   "remaining": 418594280,
-   "investors": 130,
-   "min_investment": 0,
+   "offering": 750000000,
+   "sold": 240365000,
+   "remaining": 509635000,
+   "investors": 6,
+   "min_investment": 1000000,
    "exemptions": [
     "506B",
     "3C",
-    "3C.1"
+    "3C.7"
    ],
    "is_amendment": true,
    "first_sale_pending": false,
-   "has_external_marketer": false,
-   "strategy": "Hedge fund",
-   "strategy_source": "filing type",
+   "has_external_marketer": true,
+   "strategy": "Private credit",
+   "strategy_source": "name",
    "first_time": false,
-   "prior_form_d_count": 20,
-   "last_prior_filing": "2026-01-09",
-   "manager_key": "jcsd",
-   "principal": "N/A JCSD Capital, LLC",
+   "prior_form_d_count": 1,
+   "last_prior_filing": "2025-12-19",
+   "manager_key": "anchorage structured credit",
+   "principal": "n/a Anchorage Structured Credit Fund III GP, L.L.C.",
    "persons": [
     {
-     "name": "N/A JCSD Capital, LLC",
+     "name": "n/a Anchorage Structured Credit Fund III GP, L.L.C.",
+     "roles": [
+      "Promoter"
+     ]
+    },
+    {
+     "name": "n/a Anchorage Credit Advisor, L.L.C.",
      "roles": [
       "Executive Officer"
      ]
     },
     {
-     "name": "Steven Didion",
+     "name": "Yale Baron",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Robert Dunleavy",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Thibault Gournay",
      "roles": [
       "Executive Officer"
      ]
     }
    ],
-   "signer_title": "Managing Member of JCSD Capital, LLC",
+   "signer_title": "Chief Operating Officer of the Investment Manager",
+   "score": 34,
+   "tier": "C",
+   "headline": "Private credit fund, targeting $750M, $240M already sold",
+   "filed": "2026-12-21",
+   "form": "D/A",
+   "location": "Grand Cayman",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2098932/000090514826005413/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2098932/000090514826005413/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002024864-26-000005",
+   "cik": "0002024864",
+   "entity_name": "Exa Labs Inc.",
+   "entity_type": "Corporation",
+   "year_of_inc": null,
+   "city": "San Francisco",
+   "state": "CA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Other Technology",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 502101093,
+   "sold": 464101170,
+   "remaining": 37999923,
+   "investors": 32,
+   "min_investment": 0,
+   "exemptions": [
+    "506B"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Other Technology",
+   "strategy_source": "industry group",
+   "first_time": false,
+   "prior_form_d_count": 3,
+   "last_prior_filing": "2026-09-28",
+   "manager_key": "exa labs",
+   "principal": "William Bryk",
+   "persons": [
+    {
+     "name": "William Bryk",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Jeffrey Wang",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Guru Chahal",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Peter Fenton",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Sarah Wang",
+     "roles": [
+      "Director"
+     ]
+    }
+   ],
+   "signer_title": "Chief Executive Officer",
+   "score": 32,
+   "tier": "C",
+   "headline": "Other Technology offering, targeting $502M, $464M already sold",
+   "filed": "2026-12-21",
+   "form": "D",
+   "location": "San Francisco, CA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2024864/000202486426000005/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2024864/000202486426000005/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002039128-26-000026",
+   "cik": "0002039128",
+   "entity_name": "Peachtree Credit Fund IV, LP",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2024",
+   "city": "Atlanta",
+   "state": "GA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Other Real Estate",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 500000000,
+   "sold": 288452428,
+   "remaining": 211547572,
+   "investors": 726,
+   "min_investment": 6500,
+   "exemptions": [
+    "506B"
+   ],
+   "is_amendment": true,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Private credit",
+   "strategy_source": "name",
+   "first_time": false,
+   "prior_form_d_count": 49,
+   "last_prior_filing": "2026-12-07",
+   "manager_key": "peachtree credit",
+   "principal": "N/A Peachtree Hotel Group II, LLC",
+   "persons": [
+    {
+     "name": "N/A Peachtree Hotel Group II, LLC",
+     "roles": [
+      "Promoter"
+     ]
+    },
+    {
+     "name": "N/A PCF IV General Partner, LLC",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Gregory Friedman",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Jatin Desai",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Mitul Patel",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "General Counsel",
+   "score": 28,
+   "tier": "C",
+   "headline": "Other Real Estate offering, targeting $500M, $288M already sold",
+   "filed": "2026-12-21",
+   "form": "D/A",
+   "location": "Atlanta, GA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2039128/000203912826000026/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2039128/000203912826000026/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0001685391-26-000001",
+   "cik": "0001685391",
+   "entity_name": "Oakhurst Income Fund I, LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": null,
+   "city": "Los Angeles",
+   "state": "CA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Other Investment Fund",
+   "is_pooled": true,
+   "offering": 404000000,
+   "sold": 312627320,
+   "remaining": 91372680,
+   "investors": 2263,
+   "min_investment": 5050,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.5"
+   ],
+   "is_amendment": true,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Other pooled",
+   "strategy_source": "filing type",
+   "first_time": false,
+   "prior_form_d_count": 10,
+   "last_prior_filing": "2025-12-16",
+   "manager_key": "oakhurst income",
+   "principal": "Richard Goldman",
+   "persons": [
+    {
+     "name": "Richard Goldman",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Chuck Ng",
+     "roles": [
+      "Director"
+     ]
+    }
+   ],
+   "signer_title": "Manager of the General Partner",
    "score": 22,
    "tier": "C",
-   "headline": "Hedge fund fund, targeting $500M, $81.4M already sold",
-   "filed": "2026-12-18",
+   "headline": "Other pooled fund, targeting $404M, $313M already sold",
+   "filed": "2026-12-21",
    "form": "D/A",
-   "location": "Walnut Creek, CA",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1306471/000130647126000002/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1306471/000130647126000002/",
-   "non_accredited": true,
-   "sibling_filings": 1
+   "location": "Los Angeles, CA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1685391/000168539126000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1685391/000168539126000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
   }
  ]
 }
