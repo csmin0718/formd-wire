@@ -1,11 +1,24 @@
 /* ==========================================================================
    FormD Wire — Radar (owner Master Radar + Pro Radar) gated view.
 
-   Access rules (default = general visitor: NOTHING is shown or inserted):
-   - Master (owner): header logo tapped 3× within 1.5 s, or ?master=1 / #master
-     opens the password dialog. The password is compared by SHA-256 hash only
-     (no plaintext in source). On success the "🔐 미니앱" menu item appears
-     right next to "🏛️ 상위 20개 기관 감시" and the Master Radar opens:
+   Access rules (default = general visitor: only the top-right Login button):
+   - No popup ever opens by itself on page load (URL params/hashes included).
+     The top-right "로그인 / Login" button (static in the header) opens a
+     modal with three tabs: 로그인 (email + password + optional Polar key),
+     회원가입 (name, email, password, confirm, terms), 마스터 코드 (owner).
+   - Master (owner): the "마스터 코드" tab (or typing the master code in the
+     login password box, or tapping the header logo 3× within 1.5 s) checks
+     the code by SHA-256 hash only (no plaintext in source). On success the
+     "🔐 미니앱" menu item appears right next to "🏛️ 상위 20개 기관 감시"
+     and the Master Radar opens; the top-right button becomes "마스터 · 로그아웃":
+       ① live US market session clock & countdown (ET / KST)
+       ② market composite buy/sell % + 13 key assets + checkpoints
+       ③ S&P 500 503 forecast (T+1) with previous-day accuracy verification
+       ④ owner mini-app deep link (pickle://mini-app?id=…)
+   - General member: sign-up stores {name, email, passHash (SHA-256), createdAt}
+     under localStorage "fdw:users" and logs the member in ("fdw:member"). The
+     top-right button shows "{name}님 · 로그아웃". A valid Polar Pro/Studio
+     licence key entered at login turns on the "📊 Pro Radar" item.
        ① live US market session clock & countdown (ET / KST)
        ② market composite buy/sell % + 13 key assets + checkpoints
        ③ S&P 500 503 forecast (T+1) with previous-day accuracy verification
@@ -42,6 +55,11 @@
   var licenseChecked = false;
   var brandTaps = [];
   var brandTimer = null;
+  var loginBtn = null;
+  var authTab = 'login';     /* 'login' | 'signup' | 'master' */
+  var K_MEMBER = 'fdw:member';
+  var K_USERS = 'fdw:users';
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   var fcState = { q: '', sector: 'all', sort: 'up', open: null, qTimer: null };
   var lastFocus = null;
 
@@ -191,6 +209,7 @@
     }
   }
   function updateRadarMenus() {
+    updateLoginButton();
     if (!role) {
       /* General visitor: keep the DOM exactly as the original page — no radar nodes at all. */
       if (menuBtn && menuBtn.parentNode) menuBtn.parentNode.removeChild(menuBtn);
@@ -212,10 +231,82 @@
   function openRadar() {
     if (role === 'master') openOverlay('master');
     else if (role === 'pro') openOverlay('pro');
-    else openMasterAuth();
+    else openAuth('login');
   }
 
-  /* ---------------------------------------------------- master password UI */
+  /* ------------------------------------------- top-right Login / account btn */
+  function normEmail(s) { return String(s || '').trim().toLowerCase(); }
+  function getUsers() {
+    try {
+      var raw = localStorage.getItem(K_USERS);
+      var d = raw ? JSON.parse(raw) : {};
+      return (d && typeof d === 'object' && !Array.isArray(d)) ? d : {};
+    } catch (e) { return {}; }
+  }
+  function saveUsers(map) {
+    try { localStorage.setItem(K_USERS, JSON.stringify(map)); } catch (e) {}
+  }
+  function getMember() {
+    try {
+      var raw = getStore(K_MEMBER);
+      if (!raw) return null;
+      var d = JSON.parse(raw);
+      if (!d || !d.email) return null;
+      var u = getUsers()[normEmail(d.email)];
+      if (!u) { setStore(K_MEMBER, null); return null; }
+      return { email: u.email, name: u.name };
+    } catch (e) { return null; }
+  }
+  function setMember(m) {
+    setStore(K_MEMBER, m ? JSON.stringify({ email: m.email, name: m.name, at: Date.now() }) : null);
+  }
+  function isLoggedIn() { return isMasterStored() || !!getMember(); }
+  function toast(msg, ms) {
+    var B = window.FDWBilling;
+    if (B && B.toast) { B.toast(msg, ms || 3200); return; }
+    var el = document.createElement('div');
+    el.className = 'toast'; el.setAttribute('role', 'status'); el.textContent = msg;
+    document.body.appendChild(el);
+    setTimeout(function () { el.remove(); }, ms || 3200);
+  }
+  function ensureLoginBtn() {
+    if (loginBtn) return loginBtn;
+    loginBtn = $('fdw-login-btn');
+    if (!loginBtn) {
+      var host = document.querySelector('.topbar .topbar-actions') || document.querySelector('.topbar-inner') || document.querySelector('.topbar');
+      if (!host) return null;
+      loginBtn = document.createElement('button');
+      loginBtn.type = 'button';
+      loginBtn.id = 'fdw-login-btn';
+      loginBtn.className = 'btn ghost small fdw-login-btn';
+      host.appendChild(loginBtn);
+    }
+    loginBtn.addEventListener('click', onLoginBtnClick);
+    return loginBtn;
+  }
+  function onLoginBtnClick() {
+    if (isLoggedIn()) { logoutSession(); return; }
+    openAuth('login');
+  }
+  function loginLabel() {
+    if (isMasterStored()) return T('마스터 · 로그아웃', 'Master · Log out');
+    var m = getMember();
+    if (m) return T(m.name + '님 · 로그아웃', m.name + ' · Log out');
+    return T('로그인', 'Login');
+  }
+  function updateLoginButton() {
+    var b = ensureLoginBtn();
+    if (!b) return;
+    var logged = isLoggedIn();
+    var label = loginLabel();
+    b.textContent = label;
+    b.classList.toggle('is-on', logged);
+    b.classList.toggle('ghost', !logged);
+    b.setAttribute('aria-label', logged ? T(label + ' — 클릭하면 로그아웃', label + ' — click to log out') : T('로그인 · 회원가입 · 마스터 코드', 'Log in / Sign up / Master code'));
+    b.title = logged ? T('클릭하면 로그아웃', 'Click to log out') : T('로그인 / 회원가입 / 마스터 코드', 'Log in / Sign up / Master code');
+  }
+
+  /* ------------------------------------------- login / signup / master modal */
   function ensureModal() {
     if (modal) return modal;
     modal = document.createElement('div');
@@ -231,57 +322,292 @@
   function buildModal() {
     ensureModal();
     modal.innerHTML =
-      '<div class="mr-modal-card" role="dialog" aria-modal="true" aria-labelledby="fdwMrModalTitle">' +
-        '<div class="mr-modal-k">OWNER ACCESS</div>' +
-        '<h3 id="fdwMrModalTitle">' + T('마스터 로그인', 'Owner sign-in') + '</h3>' +
-        '<p class="mr-modal-p">' + T(
-          '마스터 비밀번호를 입력하면 Master Radar — 실시간 미국장 세션 시계 · 시장 종합 · 주요 자산 매수/매도 % · S&amp;P 500 503종목 T+1 예측이 열립니다.',
-          'Enter the master password to open Master Radar — live US session clock, market composite, key-asset buy/sell %, and the S&amp;P 500 503 T+1 forecast.'
-        ) + '</p>' +
-        '<input id="fdwMrPass" class="mr-input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + T('마스터 비밀번호', 'Master password') + '">' +
-        '<div id="fdwMrErr" class="mr-err" role="alert"></div>' +
-        '<div class="mr-modal-actions">' +
-          '<button type="button" class="btn ghost" id="fdwMrCancel">' + T('닫기', 'Cancel') + '</button>' +
-          '<button type="button" class="btn accent" id="fdwMrSubmit">' + T('열기', 'Open') + '</button>' +
+      '<div class="mr-modal-card mr-auth-card" role="dialog" aria-modal="true" aria-labelledby="fdwMrModalTitle">' +
+        '<button type="button" class="mr-x" id="fdwMrX" aria-label="' + esc(T('닫기', 'Close')) + '">✕</button>' +
+        '<div class="mr-modal-k">FORM D WIRE ACCOUNT</div>' +
+        '<h3 id="fdwMrModalTitle">' + esc(T('로그인 · 회원가입', 'Log in · Sign up')) + '</h3>' +
+        '<div class="mr-tabs" role="tablist" aria-label="' + esc(T('로그인 / 회원가입 / 마스터 코드', 'Login / Sign up / Master code')) + '">' +
+          '<button type="button" class="mr-tab" role="tab" id="fdwTabLogin" data-auth-tab="login" aria-selected="false">' + esc(T('로그인', 'Login')) + '</button>' +
+          '<button type="button" class="mr-tab" role="tab" id="fdwTabSignup" data-auth-tab="signup" aria-selected="false">' + esc(T('회원가입', 'Sign up')) + '</button>' +
+          '<button type="button" class="mr-tab" role="tab" id="fdwTabMaster" data-auth-tab="master" aria-selected="false">' + esc(T('마스터 코드', 'Master code')) + '</button>' +
         '</div>' +
+
+        /* --- tab 1: general member login (+ optional Pro licence key) --- */
+        '<form class="mr-form" id="fdwLoginForm" role="tabpanel" aria-labelledby="fdwTabLogin" novalidate>' +
+          '<label class="mr-lab" for="fdwLoginEmail">' + esc(T('이메일', 'Email')) + ' <span>' + esc(T('일반 회원', 'member account')) + '</span></label>' +
+          '<input id="fdwLoginEmail" class="mr-input" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="you@example.com">' +
+          '<label class="mr-lab" for="fdwLoginPass">' + esc(T('비밀번호', 'Password')) + '</label>' +
+          '<input id="fdwLoginPass" class="mr-input" type="password" autocomplete="current-password" spellcheck="false" placeholder="' + esc(T('비밀번호 (대표님은 마스터 코드도 가능)', 'Password (master code also works)')) + '">' +
+          '<label class="mr-lab" for="fdwLoginLicense">' + esc(T('Polar 라이선스 키', 'Polar license key')) + ' <span>' + esc(T('선택 · Pro Radar 활성화', 'optional · unlocks Pro Radar')) + '</span></label>' +
+          '<input id="fdwLoginLicense" class="mr-input mr-input-key" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="FDWPRO-XXXX-XXXX-XXXX">' +
+          '<div id="fdwLoginErr" class="mr-err" role="alert"></div>' +
+          '<div class="mr-modal-actions">' +
+            '<button type="button" class="btn ghost" data-auth-close="1">' + esc(T('닫기', 'Cancel')) + '</button>' +
+            '<button type="submit" class="btn accent" id="fdwLoginSubmit">' + esc(T('로그인', 'Log in')) + '</button>' +
+          '</div>' +
+          '<p class="mr-alt">' + esc(T('계정이 없으신가요?', 'New here?')) + ' <button type="button" class="mr-link" data-auth-tab="signup">' + esc(T('회원가입', 'Create an account')) + '</button></p>' +
+        '</form>' +
+
+        /* --- tab 2: sign up --- */
+        '<form class="mr-form" id="fdwSignupForm" role="tabpanel" aria-labelledby="fdwTabSignup" hidden novalidate>' +
+          '<label class="mr-lab" for="fdwSignupName">' + esc(T('① 이름 / 닉네임', '① Name / nickname')) + '</label>' +
+          '<input id="fdwSignupName" class="mr-input" type="text" maxlength="40" autocomplete="nickname" placeholder="' + esc(T('사이트에 표시할 이름', 'Display name')) + '">' +
+          '<label class="mr-lab" for="fdwSignupEmail">' + esc(T('② 이메일 주소', '② Email address')) + '</label>' +
+          '<input id="fdwSignupEmail" class="mr-input" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="you@example.com">' +
+          '<div class="mr-row2">' +
+            '<div><label class="mr-lab" for="fdwSignupPass">' + esc(T('③ 비밀번호', '③ Password')) + '</label>' +
+            '<input id="fdwSignupPass" class="mr-input" type="password" autocomplete="new-password" placeholder="' + esc(T('8자 이상', '8+ characters')) + '"></div>' +
+            '<div><label class="mr-lab" for="fdwSignupPass2">' + esc(T('④ 비밀번호 확인', '④ Confirm password')) + '</label>' +
+            '<input id="fdwSignupPass2" class="mr-input" type="password" autocomplete="new-password" placeholder="' + esc(T('다시 입력', 'Repeat password')) + '"></div>' +
+          '</div>' +
+          '<label class="mr-check"><input type="checkbox" id="fdwSignupAgree"> <span>' + esc(T('⑤ 이용약관 및 개인정보 처리방침에 동의합니다. (필수)', '⑤ I agree to the Terms of Service and Privacy Policy. (required)')) + '</span></label>' +
+          '<div id="fdwSignupErr" class="mr-err" role="alert"></div>' +
+          '<div class="mr-modal-actions">' +
+            '<button type="button" class="btn ghost" data-auth-close="1">' + esc(T('닫기', 'Cancel')) + '</button>' +
+            '<button type="submit" class="btn accent" id="fdwSignupSubmit">' + esc(T('가입하기', 'Sign up')) + '</button>' +
+          '</div>' +
+          '<p class="mr-alt">' + esc(T('이미 계정이 있으신가요?', 'Already have an account?')) + ' <button type="button" class="mr-link" data-auth-tab="login">' + esc(T('로그인', 'Log in')) + '</button></p>' +
+        '</form>' +
+
+        /* --- tab 3: master code (owner only) --- */
+        '<form class="mr-form" id="fdwMasterForm" role="tabpanel" aria-labelledby="fdwTabMaster" hidden novalidate>' +
+          '<p class="mr-modal-p">' + T(
+            '대표님 전용 마스터 코드를 입력하면 Master Radar — 실시간 미국장 세션 시계 · 시장 종합 · 주요 자산 매수/매도 % · S&amp;P 500 503종목 T+1 예측이 열립니다.',
+            'Enter the owner master code to open Master Radar — live US session clock, market composite, key-asset buy/sell %, and the S&amp;P 500 503 T+1 forecast.'
+          ) + '</p>' +
+          '<label class="mr-lab" for="fdwMasterCode">' + esc(T('마스터 코드', 'Master code')) + '</label>' +
+          '<input id="fdwMasterCode" class="mr-input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + esc(T('마스터 코드를 입력하세요', 'Enter the master code')) + '">' +
+          '<div id="fdwMasterErr" class="mr-err" role="alert"></div>' +
+          '<div class="mr-modal-actions">' +
+            '<button type="button" class="btn ghost" data-auth-close="1">' + esc(T('닫기', 'Cancel')) + '</button>' +
+            '<button type="submit" class="btn accent" id="fdwMasterSubmit">' + esc(T('열기', 'Open')) + '</button>' +
+          '</div>' +
+        '</form>' +
+
+        /* --- sign-up success + Pro guide --- */
+        '<div class="mr-form" id="fdwAuthDone" hidden></div>' +
       '</div>';
     modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
-    $('fdwMrCancel').addEventListener('click', closeModal);
-    $('fdwMrSubmit').addEventListener('click', submitMaster);
-    $('fdwMrPass').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); submitMaster(); } });
+    $('fdwMrX').addEventListener('click', closeModal);
+    modal.querySelectorAll('[data-auth-close]').forEach(function (b) { b.addEventListener('click', closeModal); });
+    modal.querySelectorAll('[data-auth-tab]').forEach(function (b) {
+      b.addEventListener('click', function () { setAuthTab(b.getAttribute('data-auth-tab')); });
+    });
+    $('fdwLoginForm').addEventListener('submit', function (e) { e.preventDefault(); submitLogin(); });
+    $('fdwSignupForm').addEventListener('submit', function (e) { e.preventDefault(); submitSignup(); });
+    $('fdwMasterForm').addEventListener('submit', function (e) { e.preventDefault(); submitMasterCode(); });
   }
-  function openMasterAuth() {
+  function setAuthTab(tab) {
+    if (tab !== 'login' && tab !== 'signup' && tab !== 'master') tab = 'login';
+    authTab = tab;
+    var map = { login: 'fdwLoginForm', signup: 'fdwSignupForm', master: 'fdwMasterForm' };
+    modal.querySelectorAll('.mr-tab').forEach(function (b) {
+      var on = b.getAttribute('data-auth-tab') === tab;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    Object.keys(map).forEach(function (k) {
+      var f = $(map[k]);
+      if (f) f.hidden = (k !== tab);
+    });
+    ['fdwLoginErr', 'fdwSignupErr', 'fdwMasterErr'].forEach(function (id) { var e = $(id); if (e) e.textContent = ''; });
+    var first = { login: 'fdwLoginEmail', signup: 'fdwSignupName', master: 'fdwMasterCode' }[tab];
+    setTimeout(function () { var i = $(first); if (i) i.focus(); }, 30);
+  }
+  function openAuth(tab) {
+    ensureModal();
     buildModal();
+    var done = $('fdwAuthDone'); if (done) done.hidden = true;
+    var tabs = modal.querySelector('.mr-tabs'); if (tabs) tabs.hidden = false;
+    var title = $('fdwMrModalTitle'); if (title) title.textContent = T('로그인 · 회원가입', 'Log in · Sign up');
+    setAuthTab(tab || 'login');
     modal.hidden = false;
     document.documentElement.classList.add('mr-open');
-    setTimeout(function () { var i = $('fdwMrPass'); if (i) { i.focus(); i.select(); } }, 40);
   }
+  /* kept name for the logo 3-tap path: opens the modal on the login tab */
+  function openMasterAuth() { openAuth('login'); }
   function closeModal() {
     if (!modal) return;
     modal.hidden = true;
     if (!overlay || overlay.hidden) document.documentElement.classList.remove('mr-open');
   }
-  function submitMaster() {
-    var inp = $('fdwMrPass'), err = $('fdwMrErr'), btn = $('fdwMrSubmit');
-    if (!inp || !err || !btn) return;
+  function showAuthErr(id, msg) { var e = $(id); if (e) e.textContent = msg || ''; }
+  function licenseErrText(r) {
+    if (r.reason === 'network') return T('라이선스 서버에 연결하지 못했습니다. 연결을 확인하고 다시 시도해 주세요.', "Couldn't reach the license server. Check your connection and try again.");
+    if (r.reason === 'http') return T('라이선스 확인에 실패했습니다 (' + r.status + '). 잠시 후 다시 시도해 주세요.', 'The license check failed (' + r.status + '). Please try again in a moment.');
+    if (r.reason === 'not_configured') return T('라이선스 확인 설정이 완료되지 않았습니다.', 'License checking is not configured.');
+    return T('유효하지 않거나 더 이상 활성 상태가 아닌 라이선스 키입니다. Polar 영수증이나 이메일의 키를 확인해 주세요.', "That license key isn't valid or is no longer active. Check the key in your Polar receipt or email.");
+  }
+  function validateLicense(key) {
+    var cfg = window.FDW || {};
+    var polar = cfg.polar || {};
+    var endpoint = cfg.licenseApi || 'https://api.polar.sh/v1/customer-portal/license-keys/validate';
+    function chk(benefitId) {
+      if (!polar.organizationId || !benefitId) return Promise.resolve({ ok: false, reason: 'not_configured' });
+      return fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ key: key, organization_id: polar.organizationId, benefit_id: benefitId })
+      }).then(function (res) {
+        if (res.status === 404) return { ok: false, reason: 'not_found' };
+        if (!res.ok) return { ok: false, reason: 'http', status: res.status };
+        return res.json().then(function (d) { return (d && d.status === 'granted') ? { ok: true } : { ok: false, reason: 'not_found' }; });
+      }).catch(function () { return { ok: false, reason: 'network' }; });
+    }
+    return chk(polar.studioBenefitId).then(function (st) {
+      if (st.ok) return { ok: true, plan: 'studio' };
+      if (st.reason === 'network' || st.reason === 'not_configured') return st;
+      return chk(polar.proBenefitId).then(function (pr) { return pr.ok ? { ok: true, plan: 'pro' } : pr; });
+    });
+  }
+  function completeMasterLogin() {
+    setStore(K_MASTER, '1');
+    setStore(K_MEMBER, null);
+    closeModal();
+    role = 'master';
+    updateRadarMenus();
+    openOverlay('master');
+  }
+  function completeMemberLogin(user, fromSignup) {
+    setStore(K_MASTER, null);
+    setMember(user);
+    refreshRole();
+    updateLoginButton();
+    if (fromSignup) {
+      showSignupDone(user);
+      toast(T(user.name + '님, 회원가입과 로그인이 완료되었습니다.', 'Welcome to FormD Wire, ' + user.name + '.'));
+    } else {
+      closeModal();
+      toast(T(user.name + '님, 로그인되었습니다.', 'Welcome back, ' + user.name + '.'));
+    }
+  }
+  function submitMasterCode() {
+    var inp = $('fdwMasterCode'), btn = $('fdwMasterSubmit');
+    if (!inp || !btn) return;
     var v = inp.value.trim();
-    if (!v) { err.textContent = T('비밀번호를 입력하세요.', 'Enter the password.'); inp.focus(); return; }
+    showAuthErr('fdwMasterErr', '');
+    if (!v) { showAuthErr('fdwMasterErr', T('마스터 코드를 입력하세요.', 'Enter the master code.')); inp.focus(); return; }
     btn.disabled = true;
     sha256Hex(v).then(function (h) {
       btn.disabled = false;
-      if (h === MASTER_HASH) {
-        setStore(K_MASTER, '1');
-        closeModal();
-        role = 'master';
-        updateRadarMenus();
-        openOverlay('master');
-      } else {
-        err.textContent = T('비밀번호가 일치하지 않습니다.', 'That password does not match.');
-        inp.select();
-      }
+      if (h === MASTER_HASH) completeMasterLogin();
+      else { showAuthErr('fdwMasterErr', T('마스터 코드가 일치하지 않습니다.', 'That master code does not match.')); inp.select(); }
     }).catch(function () {
       btn.disabled = false;
-      err.textContent = T('이 브라우저에서는 비밀번호를 확인할 수 없습니다.', 'Cannot verify the password in this browser.');
+      showAuthErr('fdwMasterErr', T('이 브라우저에서는 코드를 확인할 수 없습니다.', 'Cannot verify the code in this browser.'));
+    });
+  }
+  function submitLogin() {
+    var emailEl = $('fdwLoginEmail'), passEl = $('fdwLoginPass'), licEl = $('fdwLoginLicense'), btn = $('fdwLoginSubmit');
+    if (!passEl || !btn) return;
+    showAuthErr('fdwLoginErr', '');
+    var email = normEmail(emailEl ? emailEl.value : '');
+    var pass = passEl.value;
+    var lic = String((licEl && licEl.value) || '').trim().toUpperCase().replace(/\s+/g, '');
+    if (!pass) { showAuthErr('fdwLoginErr', T('비밀번호를 입력하세요.', 'Enter your password.')); passEl.focus(); return; }
+    btn.disabled = true;
+    sha256Hex(pass).then(function (h) {
+      /* master code in the password box still works as a convenience */
+      if (h === MASTER_HASH) { btn.disabled = false; completeMasterLogin(); return; }
+      if (!email) {
+        btn.disabled = false;
+        showAuthErr('fdwLoginErr', T('이메일 주소를 입력하세요. 대표님은 ‘마스터 코드’ 탭을 이용하세요.', 'Enter your email address, or use the Master code tab.'));
+        if (emailEl) emailEl.focus();
+        return;
+      }
+      if (!EMAIL_RE.test(email)) {
+        btn.disabled = false;
+        showAuthErr('fdwLoginErr', T('이메일 형식이 올바르지 않습니다.', 'Enter a valid email address.'));
+        if (emailEl) emailEl.focus();
+        return;
+      }
+      var u = getUsers()[email];
+      if (!u || u.passHash !== h) {
+        btn.disabled = false;
+        showAuthErr('fdwLoginErr', T('이메일 또는 비밀번호가 일치하지 않습니다.', 'That email and password do not match.'));
+        passEl.select();
+        return;
+      }
+      if (!lic) { btn.disabled = false; completeMemberLogin(u, false); return; }
+      btn.textContent = T('라이선스 확인 중…', 'Checking license…');
+      validateLicense(lic).then(function (r) {
+        btn.disabled = false;
+        btn.textContent = T('로그인', 'Log in');
+        if (!r.ok) { showAuthErr('fdwLoginErr', licenseErrText(r)); if (licEl) licEl.focus(); return; }
+        setStore(K_LICENSE, lic);
+        if (window.FDWBilling && window.FDWBilling.setPlan) window.FDWBilling.setPlan(r.plan);
+        completeMemberLogin(u, false);
+      });
+    }).catch(function () {
+      btn.disabled = false;
+      showAuthErr('fdwLoginErr', T('이 브라우저에서는 비밀번호를 확인할 수 없습니다.', 'Cannot verify the password in this browser.'));
+    });
+  }
+  function submitSignup() {
+    var nameEl = $('fdwSignupName'), emailEl = $('fdwSignupEmail'), passEl = $('fdwSignupPass'),
+        pass2El = $('fdwSignupPass2'), agreeEl = $('fdwSignupAgree'), btn = $('fdwSignupSubmit');
+    if (!nameEl || !btn) return;
+    showAuthErr('fdwSignupErr', '');
+    var name = nameEl.value.trim();
+    var email = normEmail(emailEl.value);
+    var pass = passEl.value, pass2 = pass2El.value;
+    if (!name) { showAuthErr('fdwSignupErr', T('이름(닉네임)을 입력하세요.', 'Enter your name or nickname.')); nameEl.focus(); return; }
+    if (!email) { showAuthErr('fdwSignupErr', T('이메일 주소를 입력하세요.', 'Enter your email address.')); emailEl.focus(); return; }
+    if (!EMAIL_RE.test(email)) { showAuthErr('fdwSignupErr', T('이메일 형식이 올바르지 않습니다. 예: you@example.com', 'Enter a valid email address, e.g. you@example.com.')); emailEl.focus(); return; }
+    if (pass.length < 8) { showAuthErr('fdwSignupErr', T('비밀번호는 8자 이상이어야 합니다.', 'Password must be at least 8 characters.')); passEl.focus(); return; }
+    if (pass !== pass2) { showAuthErr('fdwSignupErr', T('비밀번호 확인이 일치하지 않습니다.', 'Passwords do not match.')); pass2El.focus(); return; }
+    if (!agreeEl.checked) { showAuthErr('fdwSignupErr', T('이용약관 및 개인정보 처리방침에 동의해 주세요.', 'Please agree to the Terms and Privacy Policy.')); agreeEl.focus(); return; }
+    if (getUsers()[email]) { showAuthErr('fdwSignupErr', T('이미 가입된 이메일입니다. 로그인 탭에서 로그인하세요.', 'This email is already registered. Please log in instead.')); emailEl.focus(); return; }
+    btn.disabled = true;
+    sha256Hex(pass).then(function (h) {
+      btn.disabled = false;
+      var all = getUsers();
+      if (all[email]) { showAuthErr('fdwSignupErr', T('이미 가입된 이메일입니다. 로그인 탭에서 로그인하세요.', 'This email is already registered. Please log in instead.')); return; }
+      all[email] = { name: name, email: email, passHash: h, createdAt: new Date().toISOString() };
+      saveUsers(all);
+      completeMemberLogin({ name: name, email: email }, true);
+    }).catch(function () {
+      btn.disabled = false;
+      showAuthErr('fdwSignupErr', T('이 브라우저에서는 가입 정보를 저장할 수 없습니다.', 'Cannot save the account in this browser.'));
+    });
+  }
+  function showSignupDone(user) {
+    if (!modal) return;
+    var tabs = modal.querySelector('.mr-tabs'); if (tabs) tabs.hidden = true;
+    ['fdwLoginForm', 'fdwSignupForm', 'fdwMasterForm'].forEach(function (id) { var f = $(id); if (f) f.hidden = true; });
+    var title = $('fdwMrModalTitle'); if (title) title.textContent = T('회원가입 완료', 'You are signed up');
+    var done = $('fdwAuthDone');
+    if (!done) return;
+    done.innerHTML =
+      '<div class="mr-done">' +
+        '<div class="mr-done-ic" aria-hidden="true">🎉</div>' +
+        '<p class="mr-done-hi">' + esc(T(user.name + '님, 회원가입과 로그인이 완료되었습니다.', 'Welcome to FormD Wire, ' + user.name + '. You are signed up and logged in.')) + '</p>' +
+        '<p class="mr-modal-p">' + esc(T('우측 상단 버튼이 ‘' + user.name + '님 · 로그아웃’으로 바뀝니다.', 'The top-right button now shows “' + user.name + ' · Log out”.')) + '</p>' +
+        '<div class="mr-pro-guide">' +
+          '<b>📊 ' + esc(T('유료 Pro Radar 이용 안내', 'Want the paid Pro Radar?')) + '</b>' +
+          '<p>' + esc(T('Pro Radar(시장 통계 · 변동성 · 거시 · SEC Form D 공시 스냅샷)는 Polar Pro 결제 후 받은 라이선스 키를 등록하면 이 브라우저에서 바로 열립니다. 공개 SEC·시장 데이터만 제공하며 투자 조언이 아닙니다.',
+            'Pro Radar (market statistics, volatility, macro and SEC Form D filing snapshots) unlocks in this browser when you add the license key from your Polar Pro purchase. Public SEC and market data only — not investment advice.')) + '</p>' +
+          '<div class="mr-guide-actions">' +
+            '<button type="button" class="btn accent small" id="fdwGoCheckout">' + esc(T('Pro 결제하기 · $79/월', 'Get Pro · $79/mo')) + '</button>' +
+            '<button type="button" class="btn ghost small" id="fdwGoLicense">' + esc(T('라이선스 키 등록', 'Enter license key')) + '</button>' +
+            '<button type="button" class="btn ghost small" id="fdwAddKeyAtLogin">' + esc(T('로그인 탭에서 키 입력', 'Add key at login')) + '</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="mr-modal-actions">' +
+          '<button type="button" class="btn accent" id="fdwDoneClose">' + esc(T('확인', 'Done')) + '</button>' +
+        '</div>' +
+      '</div>';
+    done.hidden = false;
+    $('fdwDoneClose').addEventListener('click', closeModal);
+    $('fdwGoLicense').addEventListener('click', function () { window.location.href = 'app.html?license=1'; });
+    $('fdwAddKeyAtLogin').addEventListener('click', function () {
+      openAuth('login');
+      setTimeout(function () { var li = $('fdwLoginLicense'); if (li) li.focus(); }, 80);
+    });
+    var go = $('fdwGoCheckout');
+    if (go) go.addEventListener('click', function () {
+      if (window.FDWBilling && window.FDWBilling.startCheckout) window.FDWBilling.startCheckout('pro', 'monthly');
+      else window.location.href = 'index.html#pricing';
     });
   }
 
@@ -316,22 +642,17 @@
       }
     });
   }
-  function handleUrlTrigger() {
-    var wants = false;
-    try {
-      var q = new URLSearchParams(location.search);
-      if (q.get('master') === '1') wants = true;
-    } catch (e) {}
-    if (location.hash === '#master') wants = true;
-    if (!wants) return;
-    if (isMasterStored()) openOverlay('master');
-    else openMasterAuth();
-  }
-  function logoutMaster() {
+  function logoutSession() {
+    var was = isLoggedIn();
     setStore(K_MASTER, null);
+    setStore(K_MEMBER, null);
     closeOverlay();
+    closeModal();
     refreshRole();
+    updateLoginButton();
+    if (was) toast(T('로그아웃되었습니다.', 'Logged out.'));
   }
+  function logoutMaster() { logoutSession(); }
   function bindOverlayControls() {
     $('fdwMrClose').addEventListener('click', closeOverlay);
     $('fdwMrLogout').addEventListener('click', logoutMaster);
@@ -958,10 +1279,11 @@
 
   /* ------------------------------------------------------------------ init */
   function init() {
+    /* No auto popup on load (no ?master=1 / #master trigger): login is opened
+       only from the top-right button (or a 3-tap on the header logo). */
     refreshRole();
+    updateLoginButton();
     bindBrandTap();
-    handleUrlTrigger();
-    window.addEventListener('hashchange', function () { if (location.hash === '#master') handleUrlTrigger(); });
     document.addEventListener('fdw:lang', function () {
       updateRadarMenus();
       if (view === 'master' && masterData) renderMaster(masterData);
