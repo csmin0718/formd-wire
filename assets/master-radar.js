@@ -12,7 +12,9 @@
      "🔐 미니앱" menu item appears right next to "🏛️ 상위 20개 기관 감시"
      and the Master Radar opens; the top-right button becomes "마스터 · 로그아웃":
        ① live US market session clock & countdown (ET / KST)
-       ② market composite buy/sell % + 13 key assets + checkpoints
+       ② market composite buy/sell % + key assets + checkpoints (owner-only payload;
+          omitted from the public data/master-radar.json, so a notice pointing to
+          the private mini-app is shown when those sections are absent)
        ③ S&P 500 503 forecast (T+1) with previous-day accuracy verification
        ④ owner mini-app deep link (pickle://mini-app?id=…)
    - General member: sign-up stores {name, email, passHash (SHA-256), createdAt}
@@ -20,7 +22,7 @@
      top-right button shows "{name}님 · 로그아웃". A valid Polar Pro/Studio
      licence key entered at login turns on the "📊 Pro Radar" item.
        ① live US market session clock & countdown (ET / KST)
-       ② market composite buy/sell % + 13 key assets + checkpoints
+       ② market composite buy/sell % + key assets + checkpoints (same owner-only payload)
        ③ S&P 500 503 forecast (T+1) with previous-day accuracy verification
        ④ owner mini-app deep link (pickle://mini-app?id=…)
    - Polar Pro licence holder: when a saved FormD Wire Pro/Studio licence key
@@ -953,40 +955,68 @@
     '</section>';
   }
   function summaryHTML(D) {
-    var S = D.market_summary, buy = S.buy, sell = S.sell, prev = S.prev_buy, delta = buy - prev;
+    var S = D.market_summary;
+    var buy = (S && typeof S.buy === 'number' && isFinite(S.buy)) ? S.buy : null;
+    var sell = (S && typeof S.sell === 'number' && isFinite(S.sell)) ? S.sell : null;
+    var hasGauge = buy !== null && sell !== null;
+    var assets = (Array.isArray(D.assets) ? D.assets : []).filter(function (a) {
+      return a && typeof a.buy === 'number' && isFinite(a.buy) && typeof a.sell === 'number' && isFinite(a.sell);
+    });
+    var checkpoints = (Array.isArray(D.checkpoints) ? D.checkpoints : []).filter(function (c) {
+      return c && (c.time_kst || c.event || c.action);
+    });
     var h = '<section class="mr-card" id="mrSummary">';
-    h += '<div class="mr-h"><h3>② ' + T('시장 종합 — 매수·매도 참고 %', 'Market composite — buy / sell reference %') + '</h3><span class="mr-pill">' + T('12/21 (월) · 비공개', 'Dec 21 · private') + '</span></div>';
-    h += '<div class="mr-gauge">';
-    h += '<div class="mr-gauge-top"><span class="up">' + T('매수 참고', 'Buy ref') + ' <b>' + buy + '%</b></span><span class="down">' + T('매도·축소 참고', 'Sell / reduce ref') + ' <b>' + sell + '%</b></span></div>';
-    h += '<div class="mr-gbar" role="img" aria-label="buy ' + buy + ' percent, sell ' + sell + ' percent"><i class="mr-gbuy" style="width:' + buy + '%"></i><i class="mr-gsell" style="width:' + sell + '%"></i><span class="mr-gprev" style="left:' + prev + '%" title="' + T('전일', 'Prev') + ' ' + prev + '%"></span></div>';
-    h += '<div class="mr-gfoot"><span>' + T('전일', 'Prev') + ' ' + prev + '% → ' + T('오늘', 'Today') + ' ' + buy + '% (' + (delta <= 0 ? '−' : '+') + Math.abs(delta) + '%p)</span><span class="mono">' + esc(S.formula) + '</span></div>';
-    h += '</div>';
-    h += '<p class="mr-one">' + esc(S.one_liner) + '</p>';
-    h += '<details class="mr-det"><summary>' + T('산정 요인 11개 (가중치 · 방향 · 근거)', '11 weighted factors (weight · direction · rationale)') + '</summary>';
-    h += '<div class="mr-tw"><table class="mr-tbl"><thead><tr><th>' + T('요인', 'Factor') + '</th><th>' + T('가중치', 'Weight') + '</th><th>' + T('방향', 'Dir') + '</th><th>' + T('근거 (12/21)', 'Rationale (Dec 21)') + '</th></tr></thead><tbody>';
-    (S.factors || []).forEach(function (f) {
-      var cls = signClass(f.direction, 0.001);
-      h += '<tr><td><b>' + esc(f.name) + '</b></td><td class="mono">' + f.weight + '</td><td class="mono ' + cls + '">' + (f.direction > 0 ? '+' : f.direction < 0 ? '−' : '') + Math.abs(f.direction).toFixed(2) + '</td><td>' + esc(f.basis) + '</td></tr>';
-    });
-    h += '</tbody></table></div></details>';
-    h += '<h4 class="mr-h4">' + T('주요 자산 13종 — 매수·매도 참고 % · 근거 · 체크포인트', '13 key assets — buy/sell reference % · rationale · checkpoint') + '</h4>';
-    h += '<div class="mr-assets">';
-    (D.assets || []).forEach(function (a) {
-      var cls = a.buy >= 55 ? 'up' : a.buy <= 45 ? 'down' : 'flat';
-      h += '<article class="mr-asset">' +
-        '<div class="mr-asset-h"><b>' + esc(a.name) + '</b><span class="mr-asset-pct"><span class="up">' + T('매수', 'Buy') + ' ' + a.buy + '%</span><span class="down">' + T('매도', 'Sell') + ' ' + a.sell + '%</span></span></div>' +
-        '<div class="mr-ab"><i class="mr-ab-buy ' + cls + '" style="width:' + a.buy + '%"></i></div>' +
-        '<p class="mr-asset-r"><span class="mr-k2">' + T('근거', 'Why') + '</span>' + esc(a.reason) + '</p>' +
-        '<p class="mr-asset-c"><span class="mr-k2">' + T('체크포인트', 'Checkpoint') + '</span>' + esc(a.checkpoint) + '</p>' +
-      '</article>';
-    });
-    h += '</div>';
-    h += '<details class="mr-det"><summary>' + T('변동성 체크포인트 9건 — 이번 주 (12/21~24 KST)', '9 volatility checkpoints — this week (Dec 21–24 KST)') + '</summary>';
-    h += '<div class="mr-tw"><table class="mr-tbl"><thead><tr><th>' + T('시점(KST)', 'When (KST)') + '</th><th>' + T('이벤트', 'Event') + '</th><th>' + T('기대변동 1일 σ', 'Expected 1d σ') + '</th><th>' + T('상방/하방 레벨', 'Levels') + '</th><th>' + T('대응(참고)', 'Playbook (ref)') + '</th></tr></thead><tbody>';
-    (D.checkpoints || []).forEach(function (c) {
-      h += '<tr><td class="mono mr-nowrap">' + esc(c.time_kst) + '</td><td>' + esc(c.event) + '</td><td class="mono">' + esc(c.sigma) + '</td><td>' + esc(c.levels) + '</td><td>' + esc(c.action) + '</td></tr>';
-    });
-    h += '</tbody></table></div></details>';
+    /* Public data/master-radar.json carries no owner-only buy/sell % payload (Polar AUP).
+       When those private sections are absent, show a pointer to the owner mini-app. */
+    if (!hasGauge && !assets.length && !checkpoints.length) {
+      h += '<div class="mr-h"><h3>② ' + T('시장 종합 — 매수·매도 참고 %', 'Market composite — buy / sell reference %') + '</h3><span class="mr-pill">' + T('비공개', 'Private') + '</span></div>';
+      h += '<p class="mr-acc-msg">🔒 ' + T('매수·매도 비중 게이지와 주요 자산 체크포인트는 대표님 전용 비공개 미니앱에서만 확인할 수 있습니다. 공개 페이지에는 SEC 공시·T+1 시장 예측·전일 적중률 검증 데이터만 게시됩니다.', 'The buy/sell weight gauge and key-asset checkpoints are available only in the owner\'s private mini-app. This public page carries only SEC filings, the T+1 market forecast and the previous-day accuracy check.') + '</p>';
+      h += '<p class="mr-note"><a class="btn accent small mr-mini" href="' + MINI_APP_URL + '"><span aria-hidden="true">📱</span> <span>' + T('피클 미니앱 열기', 'Open Pickle mini-app') + '</span></a></p>';
+      h += '</section>';
+      return h;
+    }
+    h += '<div class="mr-h"><h3>② ' + T('시장 종합 — 매수·매도 참고 %', 'Market composite — buy / sell reference %') + '</h3><span class="mr-pill">' + T('비공개', 'Private') + '</span></div>';
+    if (hasGauge) {
+      var prev = (typeof S.prev_buy === 'number' && isFinite(S.prev_buy)) ? S.prev_buy : null;
+      var delta = prev !== null ? buy - prev : null;
+      h += '<div class="mr-gauge">';
+      h += '<div class="mr-gauge-top"><span class="up">' + T('매수 참고', 'Buy ref') + ' <b>' + buy + '%</b></span><span class="down">' + T('매도·축소 참고', 'Sell / reduce ref') + ' <b>' + sell + '%</b></span></div>';
+      h += '<div class="mr-gbar" role="img" aria-label="buy ' + buy + ' percent, sell ' + sell + ' percent"><i class="mr-gbuy" style="width:' + buy + '%"></i><i class="mr-gsell" style="width:' + sell + '%"></i>' + (prev !== null ? '<span class="mr-gprev" style="left:' + prev + '%" title="' + T('전일', 'Prev') + ' ' + prev + '%"></span>' : '') + '</div>';
+      h += '<div class="mr-gfoot"><span>' + (delta !== null ? T('전일', 'Prev') + ' ' + prev + '% → ' + T('오늘', 'Today') + ' ' + buy + '% (' + (delta <= 0 ? '−' : '+') + Math.abs(delta) + '%p)' : T('오늘', 'Today') + ' ' + buy + '%') + '</span><span class="mono">' + esc(S.formula || '') + '</span></div>';
+      h += '</div>';
+      if (S.one_liner) h += '<p class="mr-one">' + esc(S.one_liner) + '</p>';
+      if (Array.isArray(S.factors) && S.factors.length) {
+        h += '<details class="mr-det"><summary>' + T('산정 요인 ' + S.factors.length + '개 (가중치 · 방향 · 근거)', S.factors.length + ' weighted factors (weight · direction · rationale)') + '</summary>';
+        h += '<div class="mr-tw"><table class="mr-tbl"><thead><tr><th>' + T('요인', 'Factor') + '</th><th>' + T('가중치', 'Weight') + '</th><th>' + T('방향', 'Dir') + '</th><th>' + T('근거', 'Rationale') + '</th></tr></thead><tbody>';
+        S.factors.forEach(function (f) {
+          var cls = signClass(f.direction, 0.001);
+          h += '<tr><td><b>' + esc(f.name) + '</b></td><td class="mono">' + f.weight + '</td><td class="mono ' + cls + '">' + (f.direction > 0 ? '+' : f.direction < 0 ? '−' : '') + Math.abs(f.direction).toFixed(2) + '</td><td>' + esc(f.basis) + '</td></tr>';
+        });
+        h += '</tbody></table></div></details>';
+      }
+    }
+    if (assets.length) {
+      h += '<h4 class="mr-h4">' + T('주요 자산 — 매수·매도 참고 % · 근거 · 체크포인트', 'Key assets — buy/sell reference % · rationale · checkpoint') + '</h4>';
+      h += '<div class="mr-assets">';
+      assets.forEach(function (a) {
+        var cls = a.buy >= 55 ? 'up' : a.buy <= 45 ? 'down' : 'flat';
+        h += '<article class="mr-asset">' +
+          '<div class="mr-asset-h"><b>' + esc(a.name) + '</b><span class="mr-asset-pct"><span class="up">' + T('매수', 'Buy') + ' ' + a.buy + '%</span><span class="down">' + T('매도', 'Sell') + ' ' + a.sell + '%</span></span></div>' +
+          '<div class="mr-ab"><i class="mr-ab-buy ' + cls + '" style="width:' + a.buy + '%"></i></div>' +
+          '<p class="mr-asset-r"><span class="mr-k2">' + T('근거', 'Why') + '</span>' + esc(a.reason) + '</p>' +
+          '<p class="mr-asset-c"><span class="mr-k2">' + T('체크포인트', 'Checkpoint') + '</span>' + esc(a.checkpoint) + '</p>' +
+        '</article>';
+      });
+      h += '</div>';
+    }
+    if (checkpoints.length) {
+      h += '<details class="mr-det"><summary>' + T('변동성 체크포인트 ' + checkpoints.length + '건', checkpoints.length + ' volatility checkpoints') + '</summary>';
+      h += '<div class="mr-tw"><table class="mr-tbl"><thead><tr><th>' + T('시점(KST)', 'When (KST)') + '</th><th>' + T('이벤트', 'Event') + '</th><th>' + T('기대변동 1일 σ', 'Expected 1d σ') + '</th><th>' + T('상방/하방 레벨', 'Levels') + '</th><th>' + T('대응(참고)', 'Playbook (ref)') + '</th></tr></thead><tbody>';
+      checkpoints.forEach(function (c) {
+        h += '<tr><td class="mono mr-nowrap">' + esc(c.time_kst) + '</td><td>' + esc(c.event) + '</td><td class="mono">' + esc(c.sigma) + '</td><td>' + esc(c.levels) + '</td><td>' + esc(c.action) + '</td></tr>';
+      });
+      h += '</tbody></table></div></details>';
+    }
     h += '</section>';
     return h;
   }
