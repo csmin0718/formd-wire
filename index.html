@@ -561,3 +561,57 @@
 <script src="assets/master-radar.js?v=20261221b"></script>
 </body>
 </html>
+
+<!-- Restore content in hero right column: this-week strategy flows below the latest filings card, populated from data/meta.json -->
+<style>
+.hero-grid{align-items:stretch}
+.tape{display:flex;flex-direction:column}
+.hero-flows{margin-top:18px;padding-top:16px;border-top:1px solid rgba(128,128,128,.28);flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.hero-flows[hidden]{display:none}
+.hero-flows-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 12px;flex-wrap:wrap}
+.hero-flows-head strong{font-size:15px}
+.hero-flows-head span{font-size:12px;opacity:.65;white-space:nowrap}
+.hero-flow-row{display:grid;grid-template-columns:1fr auto;gap:3px 12px;margin-top:12px;font-size:13px;align-items:baseline}
+.hero-flow-meta{opacity:.7;font-size:12px}
+.hero-flow-bar{grid-column:1/-1;height:6px;border-radius:999px;background:rgba(128,128,128,.18);overflow:hidden}
+.hero-flow-bar i{display:block;height:100%;border-radius:999px;background:#2f6fed}
+.hero-flows-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hero-flows-stats div{border:1px solid rgba(128,128,128,.28);border-radius:12px;padding:10px;min-width:0}
+.hero-flows-stats b{display:block;font-size:17px;white-space:nowrap}
+.hero-flows-stats span{display:block;margin-top:3px;font-size:11px;line-height:1.35;opacity:.7}
+@media(max-width:640px){.hero-flows-stats{gap:7px}.hero-flows-stats div{padding:8px}.hero-flows-stats b{font-size:14px}}
+</style>
+<div id="hero-flows" class="hero-flows" hidden></div>
+<script>
+(function(){
+  var box=document.getElementById('hero-flows');
+  var tape=document.querySelector('aside.tape');
+  if(!box||!tape)return;
+  tape.appendChild(box);
+  var meta=null;
+  function money(v){v=Number(v||0);if(v>=1e9)return '$'+(v/1e9).toFixed(2)+'B';if(v>=1e6)return '$'+(v/1e6).toFixed(1)+'M';return '$'+v.toLocaleString('en-US');}
+  function num(v){return Number(v||0).toLocaleString('en-US');}
+  function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function stat(v,label){return '<div><b>'+v+'</b><span>'+label+'</span></div>';}
+  function render(){
+    if(!meta||!meta.stats)return;
+    var ko=(document.documentElement.lang||'').toLowerCase().indexOf('ko')===0;
+    var s=meta.stats;
+    var rows=(s.by_strategy||[]).slice().sort(function(a,b){return (b.capital||0)-(a.capital||0);}).slice(0,4);
+    var max=rows.length?(rows[0].capital||1):1;
+    var html='<div><div class="hero-flows-head"><strong>'+(ko?'이번 주 전략별 자금 흐름':'This week by strategy')+'</strong><span>'+esc(meta.window_start)+' – '+esc(meta.window_end)+'</span></div>';
+    rows.forEach(function(r){
+      html+='<div class="hero-flow-row"><span>'+esc(r.label)+'</span><strong>'+money(r.capital)+'</strong><span class="hero-flow-meta">'+num(r.count)+(ko?'건':' filings')+'</span><span></span><span class="hero-flow-bar"><i style="width:'+Math.max(3,Math.round((r.capital||0)/max*100))+'%"></i></span></div>';
+    });
+    html+='</div><div class="hero-flows-stats">'
+      +stat(num(s.filings_total),ko?'이번 주 전체 공시':'Filings this week')
+      +stat(num(s.new_filings),ko?'신규 공시':'New filings')
+      +stat(money(s.stated_capital),ko?'명시된 모집 규모':'Stated capital')
+      +'</div>';
+    box.innerHTML=html;
+    box.hidden=false;
+  }
+  fetch('data/meta.json').then(function(r){return r.json();}).then(function(m){meta=m;render();}).catch(function(){});
+  new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-lang']});
+})();
+</script>
