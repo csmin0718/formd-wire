@@ -599,7 +599,7 @@
     var s=meta.stats;
     var rows=(s.by_strategy||[]).slice().sort(function(a,b){return (b.capital||0)-(a.capital||0);}).slice(0,4);
     var max=rows.length?(rows[0].capital||1):1;
-    var html='<div><div class="hero-flows-head"><strong>'+(ko?'이번 주 전략별 자금 흐름':'This week by strategy')+'</strong><span>'+esc(meta.window_start)+' – '+esc(meta.window_end)+'</span></div>';
+    var html='<div><div class="hero-flows-head"><strong>'+(ko?'이번 주 전략별 자금 흐름':'This week by strategy')+'</strong><span>'+esc(meta.meta.window_start)+' – '+esc(meta.meta.window_end)+'</span></div>';
     rows.forEach(function(r){
       html+='<div class="hero-flow-row"><span>'+esc(r.label)+'</span><strong>'+money(r.capital)+'</strong><span class="hero-flow-meta">'+num(r.count)+(ko?'건':' filings')+'</span><span></span><span class="hero-flow-bar"><i style="width:'+Math.max(3,Math.round((r.capital||0)/max*100))+'%"></i></span></div>';
     });
