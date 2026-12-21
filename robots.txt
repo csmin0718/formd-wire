@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /formd-wire/app.html
+Disallow: /formd-wire/data/master-radar.json
+Disallow: /formd-wire/data/pro-radar.json
 
 Sitemap: https://csmin0718.github.io/formd-wire/sitemap.xml
