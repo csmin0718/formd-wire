@@ -485,3 +485,16 @@ document.addEventListener('DOMContentLoaded',function(){setTimeout(function(){va
 
 <style>#topLangBar{display:none!important}.formdLine{display:flex!important;justify-content:space-between!important;align-items:center!important;width:100%!important;flex-basis:100%!important}.formdLine a{font-weight:800!important}#headerLangToggle{margin-left:auto;color:#fff!important;font-weight:800!important;background:transparent!important;border:1px solid #737373;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px}#headerLangToggle:hover,#headerLangToggle:focus{background:#262626!important}</style>
 <script>document.addEventListener('DOMContentLoaded',function(){var bar=document.getElementById('topLangBar');if(bar)bar.remove();var link=[].slice.call(document.querySelectorAll('a')).filter(function(a){return /FormD Wire/.test(a.textContent)})[0];if(!link||document.getElementById('headerLangToggle'))return;link.style.fontWeight='800';var row=document.createElement('div');row.className='formdLine';link.parentNode.insertBefore(row,link);row.appendChild(link);var btn=document.createElement('button');btn.id='headerLangToggle';btn.type='button';btn.textContent='한국어로 보기';row.appendChild(btn);var main=document.getElementById('langToggle');function sync(){if(main)btn.textContent=main.textContent.trim()}btn.addEventListener('click',function(){if(main)main.click();setTimeout(sync,50)});if(main)new MutationObserver(sync).observe(main,{childList:true,characterData:true,subtree:true});sync();});</script>
+
+<style id="cryptoTwoColFix">
+#langToggle{display:none!important}
+#vortexWrap{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:stretch!important;width:100%!important}
+#agentEval,#vortexRight{min-width:0!important;width:auto!important;max-width:100%!important}
+#agentEval{border-right:1px solid #262626!important;border-bottom:0!important}
+#vortexRight{position:relative!important;overflow:hidden!important}
+#vortexRight canvas{display:block!important;width:100%!important;height:100%!important;max-width:100%!important}
+@media(max-width:980px){main{grid-template-columns:minmax(0,1fr)!important;padding-left:8px!important;padding-right:8px!important}#vortexWrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;min-height:0!important}#agentEval{padding:10px 8px!important}#vortexRight{min-height:340px!important}.optRow{grid-template-columns:30px minmax(0,1fr) 42px!important;gap:5px!important;font-size:11px!important}.optRow>*{min-width:0!important;overflow-wrap:anywhere!important}#agentEval h2,#agentEval h3{font-size:15px!important;line-height:1.35!important;overflow-wrap:anywhere!important}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){var dup=document.getElementById('langToggle');if(dup)dup.remove();var head=document.getElementById('headerLangToggle');if(head&&!head.dataset.singleLang){var btn=head.cloneNode(true);btn.dataset.singleLang='1';head.replaceWith(btn);function sync(){btn.textContent=document.body.classList.contains('lang-ko')?'English':'한국어';}btn.addEventListener('click',function(){var ko=document.body.classList.toggle('lang-ko');document.body.classList.toggle('lang-en',!ko);document.documentElement.lang=ko?'ko':'en';sync();});sync();}});
+</script>
