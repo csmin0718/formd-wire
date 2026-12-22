@@ -1,73 +1,73 @@
 {
  "meta": {
   "product": "FormD Wire",
-  "generated_at": "2026-12-22T19:17:59+00:00",
+  "generated_at": "2026-12-22T23:12:22+00:00",
   "window_start": "2026-12-16",
   "window_end": "2026-12-22",
   "days": 7,
-  "records": 1583,
+  "records": 1572,
   "failures": 0,
   "source": "SEC EDGAR Form D filings (efts.sec.gov, data.sec.gov, sec.gov/Archives)",
   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D",
   "disclaimer": "Form D is a notice of a private offering, not a closing or a performance record. Amounts are self-reported. Not investment advice."
  },
  "stats": {
-  "filings_total": 1583,
-  "new_filings": 999,
-  "amendments": 584,
-  "pooled_new": 597,
-  "operating_new": 402,
-  "emerging_managers": 580,
-  "general_solicitation": 42,
+  "filings_total": 1572,
+  "new_filings": 954,
+  "amendments": 618,
+  "pooled_new": 571,
+  "operating_new": 383,
+  "emerging_managers": 556,
+  "general_solicitation": 43,
   "external_marketer": 26,
-  "stated_capital": 16817512301,
-  "pooled_capital": 10681948759,
-  "median_offering": 702000,
+  "stated_capital": 17638137952,
+  "pooled_capital": 12026111442,
+  "median_offering": 976500,
   "by_strategy": [
    {
     "label": "Venture capital",
-    "count": 194,
-    "capital": 6337998185
+    "count": 205,
+    "capital": 6682909687
+   },
+   {
+    "label": "Private equity",
+    "count": 163,
+    "capital": 2159899947
    },
    {
     "label": "Real estate",
-    "count": 12,
+    "count": 7,
     "capital": 1500125000
    },
    {
     "label": "Other pooled",
-    "count": 82,
-    "capital": 1360935565
-   },
-   {
-    "label": "Private equity",
-    "count": 179,
-    "capital": 1089370996
+    "count": 84,
+    "capital": 1243935565
    },
    {
     "label": "Hedge fund",
-    "count": 45,
+    "count": 42,
     "capital": 200000000
    },
    {
     "label": "Private credit",
-    "count": 28,
-    "capital": 180000000
+    "count": 18,
+    "capital": 150000000
+   },
+   {
+    "label": "Co-investment",
+    "count": 31,
+    "capital": 76199280
    },
    {
     "label": "Secondaries",
-    "count": 8,
+    "count": 9,
     "capital": 10000000
    },
    {
     "label": "Infrastructure",
-    "count": 13,
-    "capital": 3519013
-   },
-   {
-    "label": "Co-investment",
-    "count": 35,
-    "capital": 0
+    "count": 11,
+    "capital": 3041963
    },
    {
     "label": "Fund of funds",
@@ -78,50 +78,50 @@
   "by_industry": [
    {
     "label": "Other Technology",
-    "count": 90,
-    "capital": 1723440692
+    "count": 86,
+    "capital": 1653035686
    },
    {
     "label": "Other",
-    "count": 60,
-    "capital": 1212853529
+    "count": 62,
+    "capital": 1179310933
    },
    {
     "label": "Other Real Estate",
-    "count": 35,
-    "capital": 1014135635
-   },
-   {
-    "label": "Investing",
-    "count": 10,
-    "capital": 528000023
+    "count": 34,
+    "capital": 808603808
    },
    {
     "label": "Commercial",
-    "count": 31,
-    "capital": 527302054
+    "count": 33,
+    "capital": 515632054
    },
    {
     "label": "Other Health Care",
-    "count": 23,
-    "capital": 426426549
+    "count": 22,
+    "capital": 424426549
+   },
+   {
+    "label": "Investing",
+    "count": 8,
+    "capital": 420000023
    },
    {
     "label": "Biotechnology",
-    "count": 14,
-    "capital": 158433509
+    "count": 11,
+    "capital": 155757787
    },
    {
-    "label": "REITS and Finance",
-    "count": 57,
-    "capital": 142437500
+    "label": "Residential",
+    "count": 23,
+    "capital": 139503117
    }
   ],
   "by_state": [
    {
     "label": "CA",
-    "count": 153,
-    "capital": 4186935590
+    "count": 144,
+    "capital": 4126638090
    },
    {
     "label": "VA",
@@ -130,18 +130,18 @@
    },
    {
     "label": "IL",
-    "count": 38,
-    "capital": 1635619996
+    "count": 37,
+    "capital": 1515619996
    },
    {
     "label": "NY",
-    "count": 127,
-    "capital": 1139717739
+    "count": 115,
+    "capital": 1430956971
    },
    {
     "label": "FL",
-    "count": 50,
-    "capital": 1097860269
+    "count": 48,
+    "capital": 1099735269
    },
    {
     "label": "L3",
@@ -150,65 +150,65 @@
    },
    {
     "label": "CO",
-    "count": 24,
-    "capital": 723171962
+    "count": 25,
+    "capital": 731171962
+   },
+   {
+    "label": "NC",
+    "count": 12,
+    "capital": 713655798
+   },
+   {
+    "label": "DE",
+    "count": 90,
+    "capital": 612295301
    },
    {
     "label": "TX",
     "count": 79,
-    "capital": 714626930
-   },
-   {
-    "label": "NC",
-    "count": 13,
-    "capital": 713655798
-   },
-   {
-    "label": "2M",
-    "count": 2,
-    "capital": 380478000
-   },
-   {
-    "label": "WA",
-    "count": 72,
-    "capital": 349402024
+    "capital": 610376930
    },
    {
     "label": "MA",
-    "count": 33,
-    "capital": 336040795
+    "count": 35,
+    "capital": 397290795
+   },
+   {
+    "label": "2M",
+    "count": 1,
+    "capital": 380478000
    }
   ],
   "by_exemption": [
    {
     "label": "3(c) fund",
-    "count": 575
+    "count": 547
    },
    {
     "label": "Rule 506(b)",
-    "count": 555
+    "count": 528
    },
    {
     "label": "3(c)(1) fund",
-    "count": 332
+    "count": 318
    },
    {
     "label": "3(c)(7) fund",
-    "count": 330
+    "count": 308
    },
    {
     "label": "Rule 506(c) general solicitation",
-    "count": 42
+    "count": 43
    },
    {
     "label": "3C.5",
-    "count": 4
+    "count": 5
    }
   ],
   "size_mix": [
    {
     "label": "Under $1M",
-    "count": 145
+    "count": 134
    },
    {
     "label": "$1M-$5M",
@@ -216,25 +216,25 @@
    },
    {
     "label": "$5M-$25M",
-    "count": 30
+    "count": 35
    },
    {
     "label": "$25M-$100M",
-    "count": 18
+    "count": 23
    },
    {
     "label": "$100M+",
-    "count": 26
+    "count": 29
    },
    {
     "label": "Not stated",
-    "count": 332
+    "count": 304
    }
   ],
   "tiers": {
-   "A": 42,
-   "B": 189,
-   "C": 768
+   "A": 44,
+   "B": 204,
+   "C": 706
   }
  },
  "trend": [
@@ -260,15 +260,15 @@
   },
   {
    "date": "2026-12-08",
-   "filings": 403
+   "filings": 426
   },
   {
    "date": "2026-12-09",
-   "filings": 372
+   "filings": 365
   },
   {
    "date": "2026-12-10",
-   "filings": 379
+   "filings": 363
   },
   {
    "date": "2026-12-11",
@@ -296,11 +296,11 @@
   },
   {
    "date": "2026-12-21",
-   "filings": 405
+   "filings": 496
   },
   {
    "date": "2026-12-22",
-   "filings": 258
+   "filings": 336
   }
  ],
  "preview": [
@@ -478,56 +478,6 @@
    "location": "New York, NY",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/2171240/000217124026000001/primary_doc.xml",
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171240/000217124026000001/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
-   "accession": "0002164696-26-000003",
-   "cik": "0002164696",
-   "entity_name": "METASPEAR LTD.",
-   "entity_type": "Limited Liability Company",
-   "year_of_inc": "2025",
-   "city": "New York",
-   "state": "NY",
-   "jurisdiction": "NEW YORK",
-   "industry_group": "Investing",
-   "fund_type": null,
-   "is_pooled": false,
-   "offering": 100000000,
-   "sold": 0,
-   "remaining": 100000000,
-   "investors": 0,
-   "min_investment": 100,
-   "exemptions": [
-    "506C"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": false,
-   "has_external_marketer": true,
-   "strategy": "Investing",
-   "strategy_source": "industry group",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "metaspear",
-   "principal": "JOSHUA MC GREG WASHINGTON",
-   "persons": [
-    {
-     "name": "JOSHUA MC GREG WASHINGTON",
-     "roles": [
-      "Director"
-     ]
-    }
-   ],
-   "signer_title": "Director",
-   "score": 80,
-   "tier": "A",
-   "headline": "Investing offering, targeting $100M, first Form D on record, 506(c) general solicitation",
-   "filed": "2026-12-17",
-   "form": "D",
-   "location": "New York, NY",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2164696/000216469626000003/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2164696/000216469626000003/",
    "non_accredited": false,
    "sibling_filings": 0
   },
@@ -743,9 +693,313 @@
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168326/000216832626000001/",
    "non_accredited": false,
    "sibling_filings": 0
+  },
+  {
+   "accession": "0002171178-26-000001",
+   "cik": "0002171178",
+   "entity_name": "Venus Energy Holdings LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Lewes",
+   "state": "DE",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Private Equity Fund",
+   "is_pooled": true,
+   "offering": 500000000,
+   "sold": 211000000,
+   "remaining": 289000000,
+   "investors": 7,
+   "min_investment": 10000000,
+   "exemptions": [
+    "506C",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Private equity",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "venus energy",
+   "principal": "- Venus Energy LLC",
+   "persons": [
+    {
+     "name": "- Venus Energy LLC",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "- Venus Energy GP LLC",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Daniel Rottenberg",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Elisabeth Eljuri",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Ivan Sandrea",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Manager of the General Partner of the Issuer",
+   "score": 74,
+   "tier": "A",
+   "headline": "Private equity fund, targeting $500M, first Form D on record, $211M already sold, 506(c) general solicitation",
+   "filed": "2026-12-22",
+   "form": "D",
+   "location": "Lewes, DE",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2171178/000217117826000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171178/000217117826000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
   }
  ],
  "latest": [
+  {
+   "accession": "0002171178-26-000001",
+   "cik": "0002171178",
+   "entity_name": "Venus Energy Holdings LP",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Lewes",
+   "state": "DE",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Private Equity Fund",
+   "is_pooled": true,
+   "offering": 500000000,
+   "sold": 211000000,
+   "remaining": 289000000,
+   "investors": 7,
+   "min_investment": 10000000,
+   "exemptions": [
+    "506C",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": false,
+   "strategy": "Private equity",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "venus energy",
+   "principal": "- Venus Energy LLC",
+   "persons": [
+    {
+     "name": "- Venus Energy LLC",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "- Venus Energy GP LLC",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Daniel Rottenberg",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Elisabeth Eljuri",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Ivan Sandrea",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Manager of the General Partner of the Issuer",
+   "score": 74,
+   "tier": "A",
+   "headline": "Private equity fund, targeting $500M, first Form D on record, $211M already sold, 506(c) general solicitation",
+   "filed": "2026-12-22",
+   "form": "D",
+   "location": "Lewes, DE",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2171178/000217117826000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171178/000217117826000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002169811-26-000001",
+   "cik": "0002169811",
+   "entity_name": "Tecum Essential Services Fund, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "Wexford",
+   "state": "PA",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Private Equity Fund",
+   "is_pooled": true,
+   "offering": 300000000,
+   "sold": 21909414,
+   "remaining": 278090586,
+   "investors": 35,
+   "min_investment": 15000,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.1"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": true,
+   "strategy": "Private equity",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "tecum essential services",
+   "principal": "- TECUM ESSENTIAL SERVICES GP, LLC",
+   "persons": [
+    {
+     "name": "- TECUM ESSENTIAL SERVICES GP, LLC",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "STEPHEN GURGOVITS, JR.",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "TYSON SMITH",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "MATTHEW HARNETT",
+     "roles": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    }
+   ],
+   "signer_title": "President of Manager of General Partner",
+   "score": 65,
+   "tier": "A",
+   "headline": "Private equity fund, targeting $300M, first Form D on record, $21.9M already sold",
+   "filed": "2026-12-22",
+   "form": "D",
+   "location": "Wexford, PA",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169811/000216981126000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169811/000216981126000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0000945621-26-001628",
+   "cik": "0002171361",
+   "entity_name": "CSC CVR Holdings, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "New York",
+   "state": "NY",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Private Equity Fund",
+   "is_pooled": true,
+   "offering": 275000000,
+   "sold": 0,
+   "remaining": 275000000,
+   "investors": 0,
+   "min_investment": 0,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.1",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": true,
+   "has_external_marketer": false,
+   "strategy": "Private equity",
+   "strategy_source": "filing type",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "csc cvr",
+   "principal": "N/A CSC CVR GP, LLC",
+   "persons": [
+    {
+     "name": "N/A CSC CVR GP, LLC",
+     "roles": [
+      "Promoter"
+     ]
+    },
+    {
+     "name": "N/A CSC GP V LLC",
+     "roles": [
+      "Promoter"
+     ]
+    },
+    {
+     "name": "David Thomas",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Christopher Bloise",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Michael Delaney",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Chief Compliance Officer",
+   "score": 67,
+   "tier": "A",
+   "headline": "Private equity fund, targeting $275M, first Form D on record, first sale not yet made",
+   "filed": "2026-12-22",
+   "form": "D",
+   "location": "New York, NY",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2171361/000094562126001628/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171361/000094562126001628/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
   {
    "accession": "0002098905-26-000002",
    "cik": "0002098905",
@@ -795,209 +1049,6 @@
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2098905/000209890526000002/",
    "non_accredited": false,
    "sibling_filings": 0
-  },
-  {
-   "accession": "0002168788-26-000002",
-   "cik": "0002168788",
-   "entity_name": "Breaking Wave Ventures Fund I, L.P.",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2026",
-   "city": "Princeton",
-   "state": "NJ",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Venture Capital Fund",
-   "is_pooled": true,
-   "offering": 200000000,
-   "sold": 1000000,
-   "remaining": 199000000,
-   "investors": 1,
-   "min_investment": 0,
-   "exemptions": [
-    "506B",
-    "3C",
-    "3C.1",
-    "3C.7"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": false,
-   "has_external_marketer": false,
-   "strategy": "Venture capital",
-   "strategy_source": "filing type",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "breaking wave ventures",
-   "principal": "N/A Breaking Wave Ventures GP I, LLC",
-   "persons": [
-    {
-     "name": "N/A Breaking Wave Ventures GP I, LLC",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "Pamela Hall",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "N/A BWC Fund Manager LLC",
-     "roles": [
-      "Director"
-     ]
-    }
-   ],
-   "signer_title": "Managing Director of the General Partner of the Issuer",
-   "score": 59,
-   "tier": "B",
-   "headline": "Venture capital fund, targeting $200M, first Form D on record, $1.0M already sold",
-   "filed": "2026-12-22",
-   "form": "D",
-   "location": "Princeton, NJ",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168788/000216878826000002/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168788/000216878826000002/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
-   "accession": "0000912282-26-001722",
-   "cik": "0002099565",
-   "entity_name": "Cross Creek Partners VIII, L.P.",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2025",
-   "city": "Salt Lake City",
-   "state": "UT",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Other Investment Fund",
-   "is_pooled": true,
-   "offering": 200000000,
-   "sold": 147200000,
-   "remaining": 52800000,
-   "investors": 49,
-   "min_investment": 0,
-   "exemptions": [
-    "506B",
-    "3C.7"
-   ],
-   "is_amendment": true,
-   "first_sale_pending": false,
-   "has_external_marketer": false,
-   "strategy": "Other pooled",
-   "strategy_source": "filing type",
-   "first_time": false,
-   "prior_form_d_count": 1,
-   "last_prior_filing": "2025-12-12",
-   "manager_key": "cross creek",
-   "principal": "Karey Barker",
-   "persons": [
-    {
-     "name": "Karey Barker",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Tyler Christenson",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Peter Jarman",
-     "roles": [
-      "Executive Officer"
-     ]
-    }
-   ],
-   "signer_title": "Managing Partner",
-   "score": 28,
-   "tier": "C",
-   "headline": "Other pooled fund, targeting $200M, $147M already sold",
-   "filed": "2026-12-22",
-   "form": "D/A",
-   "location": "Salt Lake City, UT",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2099565/000091228226001722/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2099565/000091228226001722/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
-   "accession": "0001193125-26-505818",
-   "cik": "0001785695",
-   "entity_name": "Payward, Inc.",
-   "entity_type": "Corporation",
-   "year_of_inc": null,
-   "city": "Cheyenne",
-   "state": "WY",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Other Technology",
-   "fund_type": null,
-   "is_pooled": false,
-   "offering": 104342000,
-   "sold": 35112000,
-   "remaining": 69230000,
-   "investors": 30,
-   "min_investment": 0,
-   "exemptions": [
-    "506C"
-   ],
-   "is_amendment": true,
-   "first_sale_pending": false,
-   "has_external_marketer": false,
-   "strategy": "Other Technology",
-   "strategy_source": "industry group",
-   "first_time": false,
-   "prior_form_d_count": 8,
-   "last_prior_filing": "2026-08-04",
-   "manager_key": "payward",
-   "principal": "Jesse Powell",
-   "persons": [
-    {
-     "name": "Jesse Powell",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "Thanh Luu",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "Arjun Sethi",
-     "roles": [
-      "Executive Officer",
-      "Director"
-     ]
-    },
-    {
-     "name": "Daniel Ciporin",
-     "roles": [
-      "Director"
-     ]
-    },
-    {
-     "name": "Alison Davis",
-     "roles": [
-      "Director"
-     ]
-    }
-   ],
-   "signer_title": "Vice President and Corporate Secretary",
-   "score": 37,
-   "tier": "C",
-   "headline": "Other Technology offering, targeting $104M, $35.1M already sold, 506(c) general solicitation",
-   "filed": "2026-12-22",
-   "form": "D/A",
-   "location": "San Francisco, CA",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1785695/000119312526505818/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1785695/000119312526505818/",
-   "non_accredited": false,
-   "sibling_filings": 1
   }
  ]
 }

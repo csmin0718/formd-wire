@@ -1,4 +1,11 @@
 ﻿Company / Fund Name,Date Filed,Filing Type,Investment Fund?,Business / Strategy,US State,Target Raise ($),Already Raised ($),SEC Rule,Official SEC Link
+"Qwestly, Inc.",2026-12-22,New Filing,No,Other Technology,CA,1500000,855000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171695/000217169526000001/
+"Blobit, Inc.",2026-12-22,New Filing,No,Other Technology,CA,1550000,1500000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171678/000217167826000001/
+"Carlyle NGP XIV Coinvestment, L.P.",2026-12-22,New Filing,Yes,Co-investment,DC,,18720000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171677/000217167726000001/
+"Alsabi lll, LP",2026-12-22,New Filing,Yes,Venture capital,FL,,0,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2171667/000217166726000001/
+"Alsabi ll, LP",2026-12-22,New Filing,Yes,Private equity,FL,,0,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2171666/000217166626000001/
+"Turner Workforce Housing Preservation Fund, L.P.",2026-12-22,New Filing,Yes,Other pooled,CA,,0,Rule 506(c) · 3(c)(5)/(6)/(7) fund,https://www.sec.gov/Archives/edgar/data/2171649/000217164926000001/
+"Grenze Holdings III, LLC",2026-12-22,New Filing,Yes,Venture capital,WY,2500000,810000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171647/000217164726000001/
 VentureUs Fund III a series of VentureUs LLC,2026-12-22,New Filing,Yes,Venture capital,WA,,0,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2171511/000217151126000001/
 "WEST PARK TOWNHOMES NR, LLC",2026-12-22,New Filing,No,Residential,UT,12057783,12057783,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171495/000217149526000001/
 Lyric Fund III Feeder AIV LP,2026-12-22,New Filing,Yes,Private equity,SC,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2171483/000217148326000001/
@@ -6,9 +13,13 @@ Transition Scale V LP,2026-12-22,New Filing,Yes,Venture capital,X0,,2126741,Rule
 Ares Secondaries Co-Investment Rutab Fund LP,2026-12-22,New Filing,Yes,Secondaries,CT,,250000000,Rule 506(c) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171470/000217147026000001/
 Ares Secondaries Co-Investment Rutab Master B LP,2026-12-22,New Filing,Yes,Secondaries,CT,,250000000,Rule 506(c) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171469/000217146926000001/
 "GCM Insurance Partners Offshore Feeder Fund, L.P.",2026-12-22,New Filing,Yes,Private equity,IL,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171468/000217146826000001/
+"BOLD Longevity Growth I, LLC",2026-12-22,New Filing,Yes,Venture capital,CA,80000000,0,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2171457/000217145726000001/
 Four Corners American Sound Project I Fund LLC,2026-12-22,New Filing,No,Investing,OH,2000000,1930000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171425/000217142526000001/
 Deerpath Capital SLP-RAIF - Compartment U,2026-12-22,New Filing,Yes,Other pooled,N4,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171419/000217141926000001/
 "GCM Insurance Partners, L.P.",2026-12-22,New Filing,Yes,Private equity,IL,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171417/000217141726000001/
+"PAVC Syndicate 13, LLC",2026-12-22,New Filing,Yes,Venture capital,NY,456000,456000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2171402/000217140226000001/
+MANTENLIS CAPITAL LLC,2026-12-22,New Filing,No,Other,CO,9000000,0,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2171390/000217139026000001/
+"Wingra Capital Fund I, LLC - Series A Units",2026-12-22,New Filing,Yes,Venture capital,WI,1000000,1000000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171363/000217136326000003/
 A&Q CONFLUX SPC - P72 SP,2026-12-22,New Filing,Yes,Hedge fund,E9,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171313/000217131326000001/
 Pemberton Evergreen Solutions SCSp SICAV-RAIF - MDF EVG (LEV),2026-12-22,New Filing,Yes,Other pooled,N4,100000000,0,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171309/000217130926000001/
 "60 Athens, LLC",2026-12-22,New Filing,No,Commercial,TN,1225000,1225000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171307/000217130726000001/
@@ -16,13 +27,24 @@ Pemberton Evergreen Solutions SCSp SICAV-RAIF - MDF EVG (LEV),2026-12-22,New Fil
 Abscopex Inc.,2026-12-22,New Filing,No,Biotechnology,C3,5349993,5349993,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171246/000217124626000001/
 "SIV Lebanon REIT Holdings, LLC",2026-12-22,New Filing,No,REITS and Finance,CA,125000,125000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171233/000217123326000001/
 "HVC Fund I: Adrenal & Pituitary, LP",2026-12-22,New Filing,Yes,Venture capital,P7,15000000,4150000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2171218/000217121826000001/
+Venus Energy Holdings LP,2026-12-22,New Filing,Yes,Private equity,DE,500000000,211000000,Rule 506(c) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171178/000217117826000001/
 Arniel Ventures Syndicates LLC - Series 1,2026-12-22,New Filing,Yes,Venture capital,DE,516999,516999,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2171174/000217117426000001/
 Guild Capital - Pluto I LLC,2026-12-22,New Filing,Yes,Other pooled,FL,1338205,1338205,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2171162/000217116226000001/
 Vice Versa Holdings LLC,2026-12-22,New Filing,No,Other,CA,10000000,6000000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171157/000217115726000001/
+"Siftsy, LLC",2026-12-22,New Filing,No,Other Technology,NY,395000,395000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171147/000217114726000001/
+Hi2 Venture Fund III LP,2026-12-22,New Filing,Yes,Venture capital,NY,10000000,0,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2171145/000217114526000001/
+Griffin Two Pack Industrial I LLC,2026-12-22,New Filing,No,Commercial,TX,10000000,0,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171139/000217113926000001/
 "MP Presidio JV, LLC",2026-12-22,New Filing,No,Commercial,UT,16000000,13000000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171101/000217110126000001/
 "MP Presidio Investor, LLC",2026-12-22,New Filing,No,Commercial,UT,6000000,5725000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171082/000217108226000001/
 "Lumida Series LLC, Tranche X",2026-12-22,New Filing,Yes,Private equity,NJ,3452000,3446798,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171078/000217107826000001/
 Corinth Homes LLC,2026-12-22,New Filing,No,Construction,TX,350000,350000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2171044/000217104426000001/
+"Fundomo FA-003, LP",2026-12-22,New Filing,Yes,Venture capital,NH,21499817,21499817,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2171033/000217103326000001/
+WILDLIFE TAKIN VENTURES JOINT VENTURE,2026-12-22,New Filing,No,Venture capital,TX,1500000,1500000,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2171018/000217101826000001/
+Winterbird SPV (TX) LP,2026-12-22,New Filing,Yes,Private equity,MA,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2171015/000217101526000001/
+"Drive Capital SPV II, LLC",2026-12-22,New Filing,Yes,Venture capital,OH,36000000,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170977/000217097726000001/
+Kadelly Capital LLC,2026-12-22,New Filing,No,Other,CO,9000000,0,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2170902/000217090226000001/
+PCRED III REIT Inc.,2026-12-22,New Filing,No,REITS and Finance,CA,125000,8000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170885/000217088526000001/
+Exhibit REIT LLC,2026-12-22,New Filing,No,REITS and Finance,CA,125000,8000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170883/000217088326000001/
 PEMBERTON NAV FINANCING SCSP SICAVRAIF - STRATEGIC FUND (LEVERED),2026-12-22,New Filing,Yes,Other pooled,N4,72000000,0,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2170857/000217085726000001/
 HeaviMultib 1226 a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,686501,686501,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2170854/000217085426000001/
 Reference ISC LP,2026-12-22,New Filing,Yes,Hedge fund,CO,,0,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2170822/000217082226000001/
@@ -30,72 +52,50 @@ TC II IS LLC - Series C268,2026-12-22,New Filing,Yes,Other pooled,DE,,300000,Rul
 "Symmor Co-Invest, SCSp",2026-12-22,New Filing,Yes,Co-investment,N4,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170791/000217079126000001/
 "CSCP GFS Investco, LLC",2026-12-22,New Filing,Yes,Private equity,CT,5125000,5125000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2170748/000217074826000001/
 PAPERCUT STUDIOS INC,2026-12-22,New Filing,No,Other Technology,CA,500000,60000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2170716/000217071626000001/
+"RA-1208 Fund I, a series of MV Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,976500,976500,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2170600/000217060026000001/
 "BioSkryb Genomics, Inc.",2026-12-22,New Filing,No,Biotechnology,NC,30032798,18639394,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2170570/000217057026000001/
 1860 LLC,2026-12-22,New Filing,No,Residential,CA,1025000,650000,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2170568/000217056826000001/
 Windsor Unity Village LLC,2026-12-22,New Filing,No,Commercial,OH,8000000,0,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2170510/000217051026000001/
+Belmere Realty Corp,2026-12-22,New Filing,No,Real estate,MA,125000,8000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170460/000217046026000001/
 HANRBPC 2025 a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,98101,98101,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2170453/000217045326000001/
 Winterleap AS,2026-12-22,New Filing,No,Agriculture,Q8,1300000,75000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2170417/000217041726000002/
+Clearmont Realty Corp,2026-12-22,New Filing,No,Real estate,MA,125000,8000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170406/000217040626000001/
+"TPG Tech Adjacencies III Dusk CI, L.P.",2026-12-22,New Filing,Yes,Private equity,TX,,10050000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170390/000217039026000001/
+TC I IS LLC - Series I265,2026-12-22,New Filing,Yes,Other pooled,DE,,312500,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170380/000217038026000003/
 "Triple 8 Mines, Inc.",2026-12-22,New Filing,No,Other,WY,5000000,500025,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2170317/000217031726000001/
 "DV Monarch 2026-3 NMTC Fund, LLC",2026-12-22,New Filing,Yes,Other pooled,AZ,6975262,6975262,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2170252/000217025226000001/
+Winterbird Co-Invest (TX) LP,2026-12-22,New Filing,Yes,Co-investment,MA,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2170239/000217023926000001/
 Fuel Dash Inc,2026-12-22,New Filing,No,Oil and Gas,CO,4000000,25000,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2170183/000217018326000001/
 Guardian Net Lease Fund I LP,2026-12-22,New Filing,No,Commercial,CA,100000000,2300000,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2170152/000217015226000001/
 Princeton Venture Partners I LP,2026-12-22,New Filing,Yes,Venture capital,NJ,,2710000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2170138/000217013826000001/
+"Applied-EA-1029 Fund I, a series of Platform Funds 2026, LP",2026-12-22,New Filing,Yes,Venture capital,WA,765000,765000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2170116/000217011626000001/
+WMA Systematic Alpha Innovation Long/Short Onshore Fund LP,2026-12-22,New Filing,Yes,Hedge fund,NY,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170102/000217010226000001/
+"WMA Systematic Alpha Innovation Long/Short Offshore Fund, Ltd.",2026-12-22,New Filing,Yes,Hedge fund,NY,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2170101/000217010126000001/
+"PAVC Syndicate 14, LLC",2026-12-22,New Filing,Yes,Venture capital,NY,390000,390000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2170088/000217008826000001/
 "SCC RE DEBT FUND II, LP",2026-12-22,New Filing,No,Private credit,NY,25000000,9200000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2170001/000217000126000001/
+WildLife Partners EBP 9 LLC,2026-12-22,New Filing,No,Other,TX,7500000,6500000,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2169978/000216997826000001/
+EQ I Alpha LP,2026-12-22,New Filing,Yes,Private equity,X0,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2169930/000216993026000001/
 WILDLIFE MAXIMUS VENTURES JOINT VENTURES,2026-12-22,New Filing,No,Other,TX,1000000,1000000,Rule 506(c),https://www.sec.gov/Archives/edgar/data/2169925/000216992526000001/
 "Inspired Capital OSMO, L.P.",2026-12-22,New Filing,Yes,Venture capital,NY,7000000,7000000,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2169846/000216984626000001/
+"Tecum Essential Services Fund, L.P.",2026-12-22,New Filing,Yes,Private equity,PA,300000000,21909414,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2169811/000216981126000001/
+HPC II Preferred Inv LP,2026-12-22,New Filing,Yes,Private equity,NY,,100000000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2169783/000216978326000001/
 Hub Conduit Capital 3 ECTI 1226 a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,245000,245000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2169745/000216974526000001/
 "AE Industrial Partners M Aggregator, LP",2026-12-22,New Filing,Yes,Private equity,FL,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2169719/000216971926000001/
 3i North American Infrastructure Fund II A LP,2026-12-22,New Filing,Yes,Infrastructure,NY,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2169639/000216963926000002/
+"GCM Grosvenor Diversified Alternatives CFO 2026, L.P.",2026-12-22,New Filing,Yes,Other pooled,IL,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2169623/000216962326000001/
 3i North American Infrastructure Fund II B LP,2026-12-22,New Filing,Yes,Infrastructure,NY,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2169619/000216961926000002/
 "IS-1130 Fund I, a series of Sajid Rahman Angel Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,110950,110950,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2169610/000216961026000001/
 Project Bullion Gold Fund LP,2026-12-22,New Filing,Yes,Other pooled,AZ,,0,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2169561/000216956126000001/
 PRIVATE TECHNOLOGY HOLDINGS LLC - A,2026-12-22,New Filing,Yes,Private equity,CA,,3738738,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2169535/000216953526000001/
 oVio Technologies Partners LLC,2026-12-22,New Filing,No,Biotechnology,CA,50000000,0,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2169532/000216953226000001/
 "Worldview Capital Funds, LP - Series 2",2026-12-22,New Filing,Yes,Venture capital,IN,3485000,3485000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2169465/000216946526000001/
+"TFG MONTERRA ONLY, LLC",2026-12-22,New Filing,No,Residential,AZ,16500000,3775000,Rule 506(c) · 3(c)(5) fund,https://www.sec.gov/Archives/edgar/data/2169425/000216942526000001/
+"TFG MONTERRA BUYOUT, LLC",2026-12-22,New Filing,No,Private equity,AZ,16500000,1625000,Rule 506(c) · 3(c)(5) fund,https://www.sec.gov/Archives/edgar/data/2169410/000216941026000001/
 "SWC Red Bluff, LLC",2026-12-22,New Filing,No,Other Real Estate,VA,1850000,0,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2169358/000216935826000001/
 MA7 Ventures - Gather 1226 a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,1067053,1067053,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2169325/000216932526000001/
+"UVC Fund II, L.P.",2026-12-22,New Filing,Yes,Venture capital,MA,65000000,0,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2169279/000216927926000001/
 World of Hurt Inc.,2026-12-22,New Filing,No,Other Health Care,CA,750000,225000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2169258/000216925826000001/
 "Artea Secondaries III, LP",2026-12-22,New Filing,Yes,Secondaries,Y9,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2169243/000216924326000001/
 "PI-1130 Fund I, a series of MV Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,124501,124501,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2169240/000216924026000001/
 Entrepreneurs Capital LP - Series 6,2026-12-22,New Filing,Yes,Venture capital,DE,479000,479000,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2168963/000216896326000001/
 PV Series A a Series of Secret Chord Ventures SPV LLC,2026-12-22,New Filing,Yes,Venture capital,DE,842520,842520,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2168957/000216895726000001/
-AEQ POWER a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Infrastructure,DE,3041963,3041963,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2168945/000216894526000001/
-GSBackers Veeda Fund I a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Venture capital,DE,5273000,5273000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2168939/000216893926000001/
-Dajji Rapid Investment LLC,2026-12-22,New Filing,No,Other,CA,700000,700000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2168917/000216891726000002/
-FENRAY VENTURE FUND I LP,2026-12-22,New Filing,Yes,Venture capital,CA,,114370,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2168867/000216886726000001/
-"Breaking Wave Ventures Fund I, L.P.",2026-12-22,New Filing,Yes,Venture capital,NJ,200000000,1000000,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2168788/000216878826000002/
-"AU-1124 Fund II, a series of Hamilton Ventures Investments, LP",2026-12-22,New Filing,Yes,Venture capital,WA,285000,285000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2168652/000216865226000001/
-SentryStack Inc.,2026-12-22,New Filing,No,Other Technology,MA,50000,50000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2168638/000216863826000001/
-"OR-1127 Fund I, a series of Sajid Rahman Angel Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,74757,74757,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2168578/000216857826000001/
-"Helios Core Holding, Inc.",2026-12-22,New Filing,No,Other Technology,MI,1500000,250000,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2168284/000216828426000001/
-"Terra Atlas Credit Sub 1, LLC",2026-12-22,New Filing,No,Private credit,NY,125000,125000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2168242/000216824226000001/
-Lamsar TE2 a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Venture capital,DE,900000,900000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2168227/000216822726000001/
-"GA-1123 Fund I, a series of Ventioneers Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,200000,200000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2167923/000216792326000001/
-"JA-1125 Fund I, a series of MV Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,250000,250000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2167867/000216786726000001/
-"EP-1125 Fund I, a series of Sajid Rahman Angel Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,81504,81504,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2167816/000216781626000001/
-Altitude Capital I LP,2026-12-22,New Filing,Yes,Venture capital,DE,1000000,0,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2167769/000216776926000001/
-Context Partners Offshore Fund L.P.,2026-12-22,New Filing,Yes,Hedge fund,E9,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2167454/000216745426000001/
-"RY-1119 Fund I, a series of Delk-SPV, LP",2026-12-22,New Filing,Yes,Venture capital,WA,499991,499991,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2167373/000216737326000001/
-"Matt-VI-1117 Fund I, a series of Platform Funds 2026, LP",2026-12-22,New Filing,Yes,Venture capital,WA,331756,331756,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2167245/000216724526000001/
-LVCSPV 0010 a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,205000,205000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2166958/000216695826000001/
-Project Zora Aug 2026 a Series of CGF2021 LLC,2026-12-22,New Filing,Yes,Private equity,DE,964000,964000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2166947/000216694726000001/
-Downriver E - Credit Fund LP,2026-12-22,New Filing,Yes,Private credit,NY,,0,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2166568/000216656826000001/
-"DE-1117 Fund II, a series of JJ Fliegelman Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,349907,349907,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2166400/000216640026000001/
-GHV SweetChem 2026 a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,200000,200000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2166256/000216625626000001/
-"Affiniti Solutions, Inc.",2026-12-22,New Filing,No,Other Technology,OH,211689,211689,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2166093/000216609326000001/
-"MA-1113 Fund I, a series of The Fund Series, LP",2026-12-22,New Filing,Yes,Venture capital,WA,500000,500000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2166053/000216605326000001/
-"CIM Rural Opportunity Zone Company, L.P.",2026-12-22,New Filing,Yes,Private equity,CA,,0,Rule 506(b),https://www.sec.gov/Archives/edgar/data/2165924/000216592426000002/
-"GR-1109 Fund I, a series of Climate Collective, LP",2026-12-22,New Filing,Yes,Venture capital,WA,67500,67500,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2165844/000216584426000001/
-"BQP-QL-1109 Fund I, a series of Platform Funds 2026, LP",2026-12-22,New Filing,Yes,Venture capital,WA,437390,437390,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2165840/000216584026000001/
-"LC-11031 Fund I, a series of Coelius Capital, LP",2026-12-22,New Filing,Yes,Venture capital,WA,722484,722484,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2165837/000216583726000001/
-PHI SERIES 2 ATOMIZER XIII SPV a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,54836,54836,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2165216/000216521626000001/
-"Transpose Qubit Fund II Cayman, L.P.",2026-12-22,New Filing,Yes,Venture capital,TX,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2165202/000216520226000002/
-"Transpose Qubit Fund II, L.P.",2026-12-22,New Filing,Yes,Venture capital,TX,,0,Rule 506(b) · 3(c)(1)/(7) fund,https://www.sec.gov/Archives/edgar/data/2165190/000216519026000002/
-PHI SERIES 2 FTW I SPV a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,94102,94102,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2165168/000216516826000001/
-"CU-1103 Fund I, a series of Hustle Fund Angel Squad Verticals, LP",2026-12-22,New Filing,Yes,Venture capital,WA,82700,82700,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2165002/000216500226000001/
-"FO-1029 Fund I, a series of Roll Up Vehicles, LP",2026-12-22,New Filing,Yes,Venture capital,WA,615000,615000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2164741/000216474126000001/
-Hartmann Capital NM SPV 2026 a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Venture capital,DE,355000,355000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2164452/000216445226000001/
-Continuum Structify SPV a Series of CGF2026 LLC,2026-12-22,New Filing,Yes,Private equity,DE,57967,57967,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2164183/000216418326000001/
-"AS-1022 Fund II, a series of MV Funds, LP",2026-12-22,New Filing,Yes,Venture capital,WA,85500,85500,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2164153/000216415326000001/
-"PS-0923 Fund I, a series of Hustle&Trust Investments, LP",2026-12-22,New Filing,Yes,Venture capital,WA,250000,250000,Rule 506(b) · 3(c)(1) fund,https://www.sec.gov/Archives/edgar/data/2164029/000216402926000001/
-ARED EE Co-Invest A LP,2026-12-22,New Filing,Yes,Co-investment,CA,,5650000,Rule 506(b) · 3(c)(7) fund,https://www.sec.gov/Archives/edgar/data/2163749/000216374926000001/
