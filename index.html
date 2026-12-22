@@ -679,3 +679,9 @@ linkify(document.getElementById('crypto-nav'));
 #crypto-btn{background:#c2410c !important;border-color:#c2410c !important;color:#fff !important;font-weight:700;text-decoration:none}
 #crypto-btn:hover,#crypto-btn:focus{background:#9a3412 !important;border-color:#9a3412 !important;color:#fff !important}
 </style>
+<!-- Cryptocurrency 버튼: 공개 페이지 crypto.html로 연결 (초대링크·로그인 불필요) -->
+<script>
+(function(){
+['crypto-btn','crypto-nav'].forEach(function(id){var el=document.getElementById(id);if(el){el.href='crypto.html';el.removeAttribute('target');el.removeAttribute('rel');}});
+})();
+</script>
