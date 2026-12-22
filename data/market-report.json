@@ -4045,73 +4045,73 @@
  },
  "vc_pe_flows": {
   "window": {
-   "start": "2026-12-15",
-   "end": "2026-12-21",
-   "generated_at": "2026-12-21T23:08:41+00:00"
+   "start": "2026-12-16",
+   "end": "2026-12-22",
+   "generated_at": "2026-12-22T19:17:59+00:00"
   },
   "note": {
    "en": "Computed live in the browser from data/data.json (this week's SEC EDGAR Form D filings). The prior-snapshot comparator is the previous 7-day snapshot stored below. Amounts are stated offering amounts as filed and self-reported.",
    "ko": "브라우저에서 data/data.json(이번 주 SEC EDGAR Form D 공시)을 직접 계산해 표시합니다. 직전 스냅샷 비교값은 아래에 저장된 이전 7일 스냅샷입니다. 금액은 공시에 적힌 자기신고 목표 조달액입니다."
   },
   "prior_window": {
-   "start": "2026-12-12",
-   "end": "2026-12-18",
-   "generated_at": "2026-12-20T23:07:10+00:00",
-   "filings_total": 1669,
-   "new_filings": 1059,
-   "amendments": 610,
-   "pooled_new": 647,
-   "operating_new": 412,
-   "emerging_managers": 634,
-   "general_solicitation": 54,
-   "external_marketer": 31,
-   "stated_capital": 18773806977,
-   "pooled_capital": 13427457215,
-   "median_offering": 1130000,
+   "start": "2026-12-15",
+   "end": "2026-12-21",
+   "generated_at": "2026-12-21T23:08:41+00:00",
+   "filings_total": 1465,
+   "new_filings": 831,
+   "amendments": 634,
+   "pooled_new": 475,
+   "operating_new": 356,
+   "emerging_managers": 462,
+   "general_solicitation": 38,
+   "external_marketer": 26,
+   "stated_capital": 10775346303,
+   "pooled_capital": 6219060518,
+   "median_offering": 1149346,
    "by_strategy": [
     {
      "label": "Venture capital",
-     "count": 215,
-     "capital": 7986745926
+     "count": 133,
+     "capital": 4261321844
     },
     {
      "label": "Other pooled",
-     "count": 98,
-     "capital": 2205150255
-    },
-    {
-     "label": "Real estate",
-     "count": 17,
-     "capital": 1503735000
+     "count": 90,
+     "capital": 1154325943
     },
     {
      "label": "Private equity",
-     "count": 197,
-     "capital": 1448208984
-    },
-    {
-     "label": "Private credit",
-     "count": 35,
-     "capital": 172400000
+     "count": 145,
+     "capital": 589677731
     },
     {
      "label": "Hedge fund",
-     "count": 34,
-     "capital": 100000000
+     "count": 30,
+     "capital": 200000000
     },
     {
      "label": "Secondaries",
-     "count": 7,
+     "count": 5,
      "capital": 10000000
     },
     {
-     "label": "Infrastructure",
-     "count": 10,
-     "capital": 1217050
+     "label": "Real estate",
+     "count": 9,
+     "capital": 3735000
     },
     {
      "label": "Co-investment",
-     "count": 32,
+     "count": 35,
+     "capital": 0
+    },
+    {
+     "label": "Private credit",
+     "count": 21,
+     "capital": 0
+    },
+    {
+     "label": "Infrastructure",
+     "count": 5,
      "capital": 0
     },
     {
@@ -4127,50 +4127,50 @@
    ],
    "by_industry": [
     {
-     "label": "Other",
-     "count": 67,
-     "capital": 1280334392
-    },
-    {
      "label": "Other Real Estate",
-     "count": 41,
-     "capital": 1211900950
+     "count": 29,
+     "capital": 1150905872
     },
     {
      "label": "Other Technology",
-     "count": 84,
-     "capital": 763701163
+     "count": 70,
+     "capital": 1127840708
+    },
+    {
+     "label": "Other",
+     "count": 59,
+     "capital": 530102885
     },
     {
      "label": "Other Health Care",
-     "count": 26,
-     "capital": 510130205
+     "count": 24,
+     "capital": 493300820
     },
     {
      "label": "Commercial",
-     "count": 27,
-     "capital": 508793387
+     "count": 23,
+     "capital": 349347788
     },
     {
      "label": "Investing",
-     "count": 9,
-     "capital": 336100023
-    },
-    {
-     "label": "Biotechnology",
-     "count": 11,
-     "capital": 244345936
+     "count": 8,
+     "capital": 333000023
     },
     {
      "label": "Pharmaceuticals",
-     "count": 4,
+     "count": 3,
      "capital": 121770560
+    },
+    {
+     "label": "Biotechnology",
+     "count": 12,
+     "capital": 99194946
     }
    ]
   },
   "sources": [
    {
-    "label": "data/data.json — this week's parsed SEC EDGAR Form D filings (1465 records)",
+    "label": "data/data.json — this week's parsed SEC EDGAR Form D filings (1583 records)",
     "url": "data/data.json"
    },
    {
@@ -4184,14 +4184,14 @@
   ]
  },
  "korea": {
-  "as_of": "2026-12-21 15:30 KST",
+  "as_of": "2026-12-22 15:30 KST",
   "headline": {
-   "en": "KOSPI +2.72% to 5,290.34 on record chip exports and robot rally; KOSDAQ +1.64% to 759.19; won at 1,332.4",
-   "ko": "반도체 수출 역대 최대·로봇 랠리에 코스피 +2.72%(5,290.34), 코스닥 +1.64%(759.19), 원/달러 1,332.4원"
+   "en": "KOSPI −2.21% to 5,173.41 on U.S. chip export-control bill; KOSDAQ −1.97% to 744.27; won at 1,339.3",
+   "ko": "미 반도체 수출통제법 통과에 코스피 −2.21%(5,173.41), 코스닥 −1.97%(744.27), 원/달러 1,339.3원"
   },
   "summary": {
-   "en": "Seoul shares surged on Monday, lifting the KOSPI to its highest close since Dec 10. Customs data showing Dec 1–20 exports at a record $78.9B (+83.5% YoY) with chip exports up 237.3% revived memory heavyweights after last week's Micron-led selloff, while Hyundai Motor Group stocks jumped on CES 2027 robotics expectations and institutions bought a net 1.3 trillion won. KOSDAQ extended its gain to a third session as telemedicine stocks hit limit-up ahead of the formal launch of remote care on Dec 24. Foreigners sold for a 12th straight session but the pace slowed; the won firmed for a third day.",
-   "ko": "서울 증시는 반도체 수출 역대 최대와 로봇 기대감에 급등하며 코스피가 12월 10일 이후 가장 높은 종가를 기록했습니다. 12월 1~20일 수출이 789억달러(+83.5%)로 같은 기간 역대 최대를 찍고 반도체 수출이 237.3% 늘었다는 관세청 발표에 메모리 대형주가 반등했고, 현대차그룹주는 CES 2027 로봇 기대에 동반 급등했습니다. 기관은 코스피에서 1조 3,000억원 가까이 순매수했습니다. 코스닥은 3거래일 연속 올랐고, 24일 비대면 진료 정식 시행을 앞둔 원격진료주는 상한가를 기록했습니다. 외국인은 12거래일 연속 팔았지만 규모는 줄었고, 원화는 3일 연속 강세였습니다."
+   "en": "Seoul shares fell on Tuesday after the U.S. House passed the chip export-control package 331–0, with KOSPI down 2.21% to 5,173.41 and giving back all of Monday's +2.72% gain. Samsung Electronics (−3.61%) and SK hynix (−5.21%) led the decline as foreigners net sold the KOSPI for a 13th straight session (−1조1,358억; about 66% of it in those two stocks), while individuals bought a net 1조 45억. The KOSPI 200 fell 2.69% to 792.02 and KOSDAQ dropped 1.97% to 744.27, but 486 KOSPI stocks rose against 377 decliners as money rotated into defense/aerospace (AP Satellite limit-up +29.97%, KAI +6.93%, Hanwha Aerospace +3.86%), biotech/biosimilars (Samsung Epis Holdings +14.16%, Celltrion +2.89%, Samsung Biologics +2.93%), security (Hancom With +25.86%, AhnLab +3.79%) and autos (Kia +3.68%). The won weakened for the first time in four sessions, with USD/KRW at 1,339.3 (+6.9 won), and 3-year KTB yields fell 5.3bp to 3.475%.",
+   "ko": "서울 증시는 미국 하원이 반도체 수출통제 패키지를 331–0으로 가결한 여파로 하락해 코스피가 2.21% 내린 5,173.41로 마감하며 전일(+2.72%) 상승분을 하루 만에 모두 반납했습니다. 삼성전자(−3.61%)와 SK하이닉스(−5.21%)가 하락을 이끌었고, 외국인은 코스피에서 13거래일 연속 순매도(−1조 1,358억, 이 가운데 약 66%가 두 종목)했으며 개인은 1조 45억원을 순매수했습니다. 코스피200은 2.69% 내린 792.02, 코스닥은 1.97% 내린 744.27이었지만 코스피 상승 종목(486)이 하락 종목(377)보다 많았습니다 — 자금이 방산·우주항공(AP위성 상한가 +29.97%, 한국항공우주 +6.93%, 한화에어로스페이스 +3.86%), 바이오·바이오시밀러(삼성에피스홀딩스 +14.16%, 셀트리온 +2.89%, 삼성바이오로직스 +2.93%), 보안(한컴위드 +25.86%, 안랩 +3.79%), 자동차(기아 +3.68%)로 옮겨 갔습니다. 원/달러 환율은 4거래일 만에 오른 1,339.3원(+6.9원), 국고채 3년물은 5.3bp 내린 3.475%로 마감했습니다."
   },
   "indices": [
    {
@@ -4200,13 +4200,13 @@
      "en": "KOSPI",
      "ko": "코스피"
     },
-    "value": "5,290.34",
-    "change": "+2.72%",
-    "delta": "+139.86",
-    "dir": "up",
+    "value": "5,173.41",
+    "change": "−2.21%",
+    "delta": "−116.93",
+    "dir": "down",
     "note": {
-     "en": "Prev close 5,150.48 · open 5,212.94 (+1.21%) · low 5,156.03 · high 5,305.79 (+3.02%) · highest close since Dec 10 (5,351.09) · 504 up / 237 down · turnover 14.52 trillion won",
-     "ko": "전일 5,150.48 · 시가 5,212.94(+1.21%) · 저가 5,156.03 · 고가 5,305.79(+3.02%) · 12월 10일(5,351.09) 이후 최고 종가 · 상승 504·하락 237 · 거래대금 14조 5,246억원"
+     "en": "Prev close 5,290.34 · open 5,261.63 (−0.54%) · high 5,289.79 · low 5,152.49 (−2.61%) · 486 up / 377 down / 45 unchanged · turnover 11.31 trillion won · gave back Monday's +2.72% gain",
+     "ko": "전일 5,290.34 · 시가 5,261.63(−0.54%) · 고가 5,289.79 · 저가 5,152.49(−2.61%) · 상승 486·하락 377·보합 45 · 거래대금 11조 3,081억원 · 전일 +2.72% 상승분 반납"
     }
    },
    {
@@ -4215,13 +4215,13 @@
      "en": "KOSDAQ",
      "ko": "코스닥"
     },
-    "value": "759.19",
-    "change": "+1.64%",
-    "delta": "+12.27",
-    "dir": "up",
+    "value": "744.27",
+    "change": "−1.97%",
+    "delta": "−14.92",
+    "dir": "down",
     "note": {
-     "en": "Prev 746.92 · open 756.89 (+1.33%) · high 765.96 (+2.55%) · low 755.03 · 3rd straight gain · turnover 8.69 trillion won",
-     "ko": "전일 746.92 · 시가 756.89(+1.33%) · 고가 765.96(+2.55%) · 저가 755.03 · 3거래일 연속 상승 · 거래대금 8조 6,907억원"
+     "en": "Prev 759.19 · open 759.56 (+0.05%) · high 759.99 · low 741.34 · 578 up / 1,069 down / 102 unchanged · 5 limit-up, 1 limit-down · turnover 7.03 trillion won",
+     "ko": "전일 759.19 · 시가 759.56(+0.05%) · 고가 759.99 · 저가 741.34 · 상승 578·하락 1,069·보합 102 · 상한가 5·하한가 1 · 거래대금 7조 268억원"
     }
    },
    {
@@ -4230,13 +4230,13 @@
      "en": "KOSPI 200",
      "ko": "코스피 200"
     },
-    "value": "813.95",
-    "change": "+2.92%",
-    "delta": "+23.07",
-    "dir": "up",
+    "value": "792.02",
+    "change": "−2.69%",
+    "delta": "−21.93",
+    "dir": "down",
     "note": {
-     "en": "Prev 790.88 · open 801.07 · high 816.97 · low 790.57",
-     "ko": "전일 790.88 · 시가 801.07 · 고가 816.97 · 저가 790.57"
+     "en": "Prev 813.95 · open 808.41 · high 813.74 · low 788.63 · 114 up / 79 down · KRX 300 −2.71% to 3,459.06 · KOSDAQ150 −2.59% to 1,201.19 · KOSPI 200 March futures 785.45 (−2.79%), basis −6.57p (backwardation)",
+     "ko": "전일 813.95 · 시가 808.41 · 고가 813.74 · 저가 788.63 · 상승 114·하락 79 · KRX 300 −2.71%(3,459.06) · 코스닥150 −2.59%(1,201.19) · 코스피200 3월물 785.45(−2.79%), 베이시스 −6.57p(백워데이션)"
     }
    },
    {
@@ -4245,16 +4245,16 @@
      "en": "USD/KRW (15:30 close)",
      "ko": "원/달러 환율(15:30 종가)"
     },
-    "value": "1,332.4",
+    "value": "1,339.3",
     "change": {
-     "en": "−5.7 won",
-     "ko": "−5.7원"
+     "en": "+6.9 won",
+     "ko": "+6.9원"
     },
-    "delta": "−0.42%",
-    "dir": "down",
+    "delta": "+0.52%",
+    "dir": "up",
     "note": {
-     "en": "Prev 1,338.1 · 3rd straight decline after Dec 17's 1,356 spike · opened 1,342–1,343 · dollar index 106.32",
-     "ko": "전일 1,338.1 · 12월 17일 장중 1,356원 이후 3거래일 연속 하락 · 1,342~1,343원 출발 · 달러지수 106.32"
+     "en": "Prev 1,332.4 · opened 1,333.5 · high 1,340.6 (13:08) · low 1,332.4 · first rise in 4 sessions (since Dec 16) · dollar index 106.28 (prev 106.16) · spot volume $9.18B (−25.9% vs prior day) · foreigners turned net buyers of dollar futures (+3,825 contracts after −69,666)",
+     "ko": "전일 1,332.4 · 시가 1,333.5 · 고가 1,340.6(13:08) · 저가 1,332.4 · 12월 16일 이후 4거래일 만에 상승 · 달러지수 106.28(전일 106.16) · 현물환 거래량 91억 8,300만달러(전일 대비 −25.9%) · 외국인 달러선물 3,825계약 순매수 전환(전일 −6만 9,666계약)"
     }
    },
    {
@@ -4263,13 +4263,13 @@
      "en": "Korea 3-year yield",
      "ko": "국고채 3년"
     },
-    "value": "3.53%",
-    "change": "−0.02%p",
+    "value": "3.475%",
+    "change": "−0.053%p",
     "delta": "",
     "dir": "down",
     "note": {
-     "en": "16:06 KST (Newsgloo) · 10-year 3.671% (−1.1bp) · 5-year KTB auction cleared at 3.600%",
-     "ko": "16:06 기준(뉴스글루) · 10년 3.671%(-1.1bp) · 5년물 입찰 낙찰금리 3.600%"
+     "en": "Prev 3.528% (−5.3bp) · back below 3.5% for the first time since Dec 16 · 10-year 3.651% (−2.0bp) · 5-year 3.557% (−4.3bp) · 30-year 3.825% (−4.8bp) · foreigners net sold 3-year KTB futures 11,502 contracts and 10-year 1,365 contracts",
+     "ko": "전일 3.528%(−5.3bp) · 12월 16일 이후 처음 3.5% 아래로 · 10년 3.651%(−2.0bp) · 5년 3.557%(−4.3bp) · 30년 3.825%(−4.8bp) · 외국인 3년 국채선물 1만 1,502계약·10년 1,365계약 순매도"
     }
    }
   ],
@@ -4280,7 +4280,7 @@
       "en": "Institutions",
       "ko": "기관"
      },
-     "value": "+1조2,962억",
+     "value": "+63억",
      "dir": "up"
     },
     {
@@ -4288,7 +4288,7 @@
       "en": "Foreigners",
       "ko": "외국인"
      },
-     "value": "−4,137억",
+     "value": "−1조1,358억",
      "dir": "down"
     },
     {
@@ -4296,15 +4296,15 @@
       "en": "Individuals",
       "ko": "개인"
      },
-     "value": "−9,076억",
-     "dir": "down"
+     "value": "+1조 45억",
+     "dir": "up"
     },
     {
      "who": {
       "en": "Other corporates",
       "ko": "기타법인"
      },
-     "value": "+324억",
+     "value": "+1,212억",
      "dir": "up"
     }
    ],
@@ -4314,15 +4314,15 @@
       "en": "Institutions",
       "ko": "기관"
      },
-     "value": "+1,284억",
-     "dir": "up"
+     "value": "−1,499억",
+     "dir": "down"
     },
     {
      "who": {
       "en": "Foreigners",
       "ko": "외국인"
      },
-     "value": "−1,027억",
+     "value": "−1,500억",
      "dir": "down"
     },
     {
@@ -4330,259 +4330,217 @@
       "en": "Individuals",
       "ko": "개인"
      },
-     "value": "+46억",
+     "value": "+3,169억",
      "dir": "up"
+    },
+    {
+     "who": {
+      "en": "Other corporates",
+      "ko": "기타법인"
+     },
+     "value": "−175억",
+     "dir": "down"
     }
    ],
    "note": {
-    "en": "KRX provisional tally at the 15:35 close (KRX/Infomax via Yonhap-Korea Economic TV). A later tentative tally around 15:50–16:07 (Etoday, MK, Toss) showed KOSPI institutions +1조4,375억~1조4,384억, foreigners −1,343억~−1,437억 and individuals −1조3,085억~1조3,301억, and KOSDAQ institutions +1,364억, foreigners −1,129억, individuals −3억; final confirmed figures come from KRX. Foreigners net sold the KOSPI for a 12th straight session since Dec 4, roughly 12.2–12.7 trillion won cumulative; their net selling was concentrated in Samsung Electronics (−2,727억), Samsung Electronics Pref (−1,590억) and SK hynix (−712억). KOSPI program trading was a net buy of +3,651억 (arbitrage +227억, non-arbitrage +3,424억). KOSDAQ institutions were net buyers for a third straight session.",
-    "ko": "장 마감 직후 15:35 한국거래소 잠정 집계(연합인포맥스·한국경제TV). 15:50~16:07 재집계(이투데이·매일경제·토스증권)에서는 코스피 기관 +1조4,375억~1조4,384억·외국인 −1,343억~−1,437억·개인 −1조3,085억~1조3,301억, 코스닥 기관 +1,364억·외국인 −1,129억·개인 −3억으로 보도돼 차이가 나며, 최종 확정치는 거래소 확정 통계입니다. 외국인은 12월 4일부터 12거래일 연속 코스피를 순매도했고 이 기간 누적 규모는 약 12조 2,000억~12조 7,000억원대로 추산됩니다. 외국인 순매도는 삼성전자 -2,727억·삼성전자우 -1,590억·SK하이닉스 -712억에 집중됐습니다. 코스피 프로그램 매매는 차익 +227억·비차익 +3,424억 합계 +3,651억 순매수. 코스닥 기관은 3거래일 연속 순매수."
+    "en": "KRX provisional tally at the 15:35 close (KRX/Infomax table via Korea Economic TV; Yonhap). KOSPI: institutions +63억 (financial investment +518억, insurance +650억, investment trusts −581억, private funds −798억, pension funds +194억, banks +49억), foreigners −1조1,358억, individuals +1조 45억, other corporates +1,212억. KOSDAQ: institutions −1,499억 (financial investment −303억, investment trusts −540억, private funds −455억, pension funds −121억, banks −14억), foreigners −1,500억, individuals +3,169억, other corporates −175억. Later snapshots differed slightly — KOSPI foreigners −1조1,294억 to −1조1,396억, individuals +9,833억 to +1조 62억, institutions +60억 to +80억 (Daum Finance, WAISOD, MarketView); final confirmed figures come from KRX. Foreigners net sold the KOSPI for a 13th straight session since Dec 4; the 13-session cumulative net selling is about 13조 7,472억 (BOSOOP). Their selling was concentrated in Samsung Electronics (−4,380억), SK hynix (−3,067억) and Samsung Electronics Pref (−2,239억) — Samsung Electronics and SK hynix alone made up 7,447억, or about 66% of the KOSPI foreign net sell. Program trading was a net sell, led by non-arbitrage (KOSPI non-arbitrage −5,763억 to −1조2,368억 and arbitrage about −178억 depending on the tally; KOSDAQ −1,869억).",
+    "ko": "장 마감 직후 15:35 한국거래소 잠정 집계(한국경제TV·연합인포맥스 표, 연합뉴스). 코스피: 기관 +63억(금융투자 +518억·보험 +650억·투신 −581억·사모 −798억·연기금 +194억·은행 +49억), 외국인 −1조 1,358억, 개인 +1조 45억, 기타법인 +1,212억. 코스닥: 기관 −1,499억(금융투자 −303억·투신 −540억·사모 −455억·연기금 −121억·은행 −14억), 외국인 −1,500억, 개인 +3,169억, 기타법인 −175억. 이후 재집계(다음금융·WAISOD·마켓뷰)에서는 코스피 외국인 −1조 1,294억~−1조 1,396억, 개인 +9,833억~+1조 62억, 기관 +60억~+80억으로 조금씩 다르며 최종 확정치는 거래소 확정 통계입니다. 외국인은 12월 4일부터 13거래일 연속 코스피를 순매도했고 이 기간 누적 순매도는 약 13조 7,472억원입니다(보숲). 외국인 순매도는 삼성전자(−4,380억)·SK하이닉스(−3,067억)·삼성전자우(−2,239억)에 집중됐고, 삼성전자와 SK하이닉스 두 종목만 7,447억원으로 코스피 외국인 순매도의 약 66%를 차지했습니다. 프로그램 매매는 비차익 중심의 순매도로, 코스피 비차익 −5,763억~−1조 2,368억·차익 약 −178억(집계별 차이), 코스닥 −1,869억이었습니다."
    }
   },
   "sectors_up": [
    {
     "name": {
+     "en": "Pharmaceuticals",
+     "ko": "제약"
+    },
+    "pct": 2.43
+   },
+   {
+    "name": {
+     "en": "Entertainment & culture",
+     "ko": "오락·문화"
+    },
+    "pct": 2.14
+   },
+   {
+    "name": {
      "en": "Transport equipment & parts",
      "ko": "운송장비·부품"
     },
-    "pct": 7.51
+    "pct": 1.87
    },
    {
     "name": {
-     "en": "Securities",
-     "ko": "증권"
+     "en": "Textiles & apparel",
+     "ko": "섬유·의류"
     },
-    "pct": 4.9
-   },
-   {
-    "name": {
-     "en": "Insurance",
-     "ko": "보험"
-    },
-    "pct": 4.72
-   },
-   {
-    "name": {
-     "en": "Retail / distribution",
-     "ko": "유통"
-    },
-    "pct": 3.87
-   },
-   {
-    "name": {
-     "en": "Electric & gas",
-     "ko": "전기·가스"
-    },
-    "pct": 3.41
-   },
-   {
-    "name": {
-     "en": "Electrical & electronics",
-     "ko": "전기·전자"
-    },
-    "pct": 2.82
-   },
-   {
-    "name": {
-     "en": "Construction",
-     "ko": "건설"
-    },
-    "pct": 2.79
-   },
-   {
-    "name": {
-     "en": "Financials",
-     "ko": "금융"
-    },
-    "pct": 2.67
-   },
-   {
-    "name": {
-     "en": "Machinery & equipment",
-     "ko": "기계·장비"
-    },
-    "pct": 2.34
+    "pct": 1.73
    },
    {
     "name": {
      "en": "Transport & storage",
      "ko": "운송·창고"
     },
-    "pct": 1.22
-   },
-   {
-    "name": {
-     "en": "Textiles & apparel",
-     "ko": "섬유·의복"
-    },
-    "pct": 0.95
+    "pct": 1.1
    },
    {
     "name": {
      "en": "Steel & metals",
-     "ko": "철강·금속"
+     "ko": "금속"
     },
-    "pct": 0.84
-   },
-   {
-    "name": {
-     "en": "Paper & wood",
-     "ko": "종이·목재"
-    },
-    "pct": 0.83
-   },
-   {
-    "name": {
-     "en": "Medical & precision instruments",
-     "ko": "의료·정밀기기"
-    },
-    "pct": 0.76
+    "pct": 0.86
    },
    {
     "name": {
      "en": "Non-metallic minerals",
-     "ko": "비금속광물"
+     "ko": "비금속"
     },
-    "pct": 0.74
-   },
-   {
-    "name": {
-     "en": "Telecom",
-     "ko": "통신"
-    },
-    "pct": 0.52
-   },
-   {
-    "name": {
-     "en": "Chemicals",
-     "ko": "화학"
-    },
-    "pct": 0.33
-   }
-  ],
-  "sectors_down": [
-   {
-    "name": {
-     "en": "Pharmaceuticals",
-     "ko": "제약"
-    },
-    "pct": -1.16
+    "pct": 0.69
    },
    {
     "name": {
      "en": "Food & tobacco",
      "ko": "음식료·담배"
     },
-    "pct": -0.8
+    "pct": 0.51
+   },
+   {
+    "name": {
+     "en": "Paper & wood",
+     "ko": "종이·목재"
+    },
+    "pct": 0.31
+   },
+   {
+    "name": {
+     "en": "Chemicals",
+     "ko": "화학"
+    },
+    "pct": 0.3
+   },
+   {
+    "name": {
+     "en": "IT services",
+     "ko": "IT 서비스"
+    },
+    "pct": 0.3
+   },
+   {
+    "name": {
+     "en": "Retail / distribution",
+     "ko": "유통"
+    },
+    "pct": 0.2
+   },
+   {
+    "name": {
+     "en": "General services",
+     "ko": "일반서비스"
+    },
+    "pct": 0.18
+   },
+   {
+    "name": {
+     "en": "Telecom",
+     "ko": "통신"
+    },
+    "pct": 0.11
+   }
+  ],
+  "sectors_down": [
+   {
+    "name": {
+     "en": "Securities",
+     "ko": "증권"
+    },
+    "pct": -0.23
+   },
+   {
+    "name": {
+     "en": "Construction",
+     "ko": "건설"
+    },
+    "pct": -0.34
+   },
+   {
+    "name": {
+     "en": "Real estate",
+     "ko": "부동산"
+    },
+    "pct": -0.85
+   },
+   {
+    "name": {
+     "en": "Financials",
+     "ko": "금융"
+    },
+    "pct": -0.96
+   },
+   {
+    "name": {
+     "en": "Insurance",
+     "ko": "보험"
+    },
+    "pct": -1.28
+   },
+   {
+    "name": {
+     "en": "Machinery & equipment",
+     "ko": "기계·장비"
+    },
+    "pct": -1.69
+   },
+   {
+    "name": {
+     "en": "Medical & precision instruments",
+     "ko": "의료·정밀기기"
+    },
+    "pct": -1.94
+   },
+   {
+    "name": {
+     "en": "Electric & gas",
+     "ko": "전기·가스"
+    },
+    "pct": -2.15
+   },
+   {
+    "name": {
+     "en": "Electrical & electronics",
+     "ko": "전기·전자"
+    },
+    "pct": -4.06
    }
   ],
   "themes_note": {
-   "en": "KOSPI industry indices (KRX close): 17 of 21 sectors rose; only pharmaceuticals (−1.16%) and food & tobacco (−0.80%) fell (services +0.02% was flat). KOSDAQ: medical & precision instruments +5.05%, machinery & equipment +2.75%, construction +1.34%, pharmaceuticals +1.18%, retail +1.05%; textiles & apparel −1.68%, publishing −0.31%, telecom −0.10%. Naver Finance themes: organoids +12.4%, telemedicine / remote care +8.3%, medical AI +7.3~8.3%, autos +7.1%, gene therapy / analysis +6.5%, microbiome +5.6%, robot / humanoid +2.2%; steel & metals −0.6%, cosmetics −0.3%.",
-   "ko": "코스피 업종지수(KRX 마감): 21개 업종 중 17개 상승, 하락은 제약(-1.16%)과 음식료·담배(-0.80%)뿐(서비스업 +0.02% 보합). 코스닥은 의료·정밀기기 +5.05%, 기계·장비 +2.75%, 건설 +1.34%, 제약 +1.18%, 유통 +1.05% 상승, 섬유·의류 -1.68%, 출판·매체복제 -0.31%, 통신 -0.10% 하락. 네이버 금융 테마: 오가노이드 +12.4%, 원격진료·비대면진료 +8.3%, 의료AI +7.3~8.3%, 자동차 대표주 +7.1%, 유전자치료·분석 +6.5%, 마이크로바이옴 +5.6%, 로봇·휴머노이드 +2.2%. 약세는 철강·금속 -0.6%, 화장품 -0.3%."
+   "en": "KOSPI industry indices (KRX close, 23 sectors): 14 rose and 9 fell. Electrical & electronics (−4.06%) led the decline, followed by electric & gas (−2.15%), medical & precision instruments (−1.94%), machinery & equipment (−1.69%), insurance (−1.28%), financials (−0.96%) and real estate (−0.85%); gainers were led by pharmaceuticals (+2.43%), entertainment & culture (+2.14%), transport equipment & parts (+1.87%), textiles & apparel (+1.73%), transport & storage (+1.10%), steel & metals (+0.86%) and non-metallic minerals (+0.69%). On the KOSDAQ (21 sectors) machinery & equipment −4.58%, non-metallic minerals −3.23%, electrical & electronics −3.15% and chemicals −2.32% fell, while entertainment & culture +1.67% and transport & storage +0.92% rose. Leading themes: security / quantum security (Hancom With +25.86% after registering a post-quantum-cryptography web-security patent, Fasoo AI +8.51%, Igloo +8.16%, Korea Information Certificate +6.68%, AhnLab +3.79%), biotech / biosimilars (Samsung Epis Holdings +14.16%, Peptron +10.93%, Voronoi +3.06%, Samsung Biologics +2.93%, Celltrion +2.89%), defense / aerospace (AP Satellite +29.97% limit-up, Hana Aero +23.58%, LumiR +17.88%, Intellian Technologies +10.12%, KAI +6.93%, Hanwha Aerospace +3.86%; the aerospace theme's turnover was 1조 3,571억, up 53.4% from the prior session and a third straight gain) and autos (Kia +3.68%, Hyundai Motor +0.64%) while robot names fell (Rainbow Robotics −4.74%, Robostar −3.30%). Chip equipment and materials sold off sharply (PSK −8.49%, Jusung Engineering −8.48%, Wonik IPS −6.87%, PSK Holdings −6.37%, Simmtech −5.83%, EO Technics −5.49%, Intekplus −12.46%, Daeduck Electronics −7.96%), and batteries fell (Samsung SDI −6.17%, Ecopro BM −3.70%). KOSDAQ had 5 limit-ups — Bitmax (+29.98%, plan to sell all 551.5 bitcoins and convert to USDT), AP Satellite, CreoSG (+29.95%), DSK (+29.87%), Quantum Rail (+29.85%) — and 1 limit-down (디티앤씨알오 −29.98%). VKOSPI fell 2.89% to 41.04.",
+   "ko": "코스피 업종지수(KRX 마감, 23개 업종): 14개 상승·9개 하락. 전기·전자(−4.06%)가 하락을 주도했고 전기·가스(−2.15%), 의료·정밀기기(−1.94%), 기계·장비(−1.69%), 보험(−1.28%), 금융(−0.96%), 부동산(−0.85%)이 뒤를 이었습니다. 상승은 제약(+2.43%), 오락·문화(+2.14%), 운송장비·부품(+1.87%), 섬유·의류(+1.73%), 운송·창고(+1.10%), 금속(+0.86%), 비금속(+0.69%)이 주도했습니다. 코스닥(21개 업종)은 기계·장비 −4.58%, 비금속 −3.23%, 전기·전자 −3.15%, 화학 −2.32% 하락, 오락·문화 +1.67%·운송·창고 +0.92% 상승. 주도 테마: 보안·양자보안(양자내성암호 웹 보안 특허 등록 소식에 한컴위드 +25.86%, 파수AI +8.51%, 이글루 +8.16%, 한국정보인증 +6.68%, 안랩 +3.79%), 바이오·바이오시밀러(삼성에피스홀딩스 +14.16%, 펩트론 +10.93%, 보로노이 +3.06%, 삼성바이오로직스 +2.93%, 셀트리온 +2.89%), 방산·우주항공(AP위성 상한가 +29.97%, 하나에어로 +23.58%, 루미르 +17.88%, 인텔리안테크 +10.12%, 한국항공우주 +6.93%, 한화에어로스페이스 +3.86% — 우주항공 테마 거래대금 1조 3,571억원으로 전일 대비 53.4% 증가, 3거래일 연속 상승), 자동차(기아 +3.68%, 현대차 +0.64%). 로봇주는 하락(레인보우로보틱스 −4.74%, 로보티즈 −3.30%). 반도체 장비·소재는 급락(피에스케이 −8.49%, 주성엔지니어링 −8.48%, 원익IPS −6.87%, 피에스케이홀딩스 −6.37%, 심텍 −5.83%, 이오테크닉스 −5.49%, 인텍플러스 −12.46%, 대덕전자 −7.96%), 2차전지도 약세(삼성SDI −6.17%, 에코프로비엠 −3.70%). 코스닥 상한가는 비트맥스(+29.98%, 보유 비트코인 551.5개 전량 매각·USDT 전환 계획), AP위성, 크레오에스지(+29.95%), 디에스케이(+29.87%), 퀀텀레일(+29.85%) 5개, 하한가는 디티앤씨알오(−29.98%) 1개. VKOSPI는 2.89% 내린 41.04."
   },
   "leaders": [
-   {
-    "name": {
-     "en": "Hyundai Motor",
-     "ko": "현대차"
-    },
-    "price": "314,000",
-    "change": "+15.23%",
-    "dir": "up",
-    "note": {
-     "en": "CES 2027 robotics hopes: Kia's Jan 5 media day to detail the Atlas humanoid's logistics entry, Easy Swap and four PBV concepts; Boston Dynamics' Atlas logistics demo video; brokerage re-ratings and the EU's compromise on recognizing Korean auto parts also helped.",
-     "ko": "CES 2027 로봇 기대: 기아가 1월 5일 미디어데이에서 아틀라스 휴머노이드 물류 진출·이지스왑·PBV 콘셉트 4종 공개 예정, 보스턴다이내믹스 아틀라스 물류 실증 영상, 증권가 로보틱스 재평가. EU의 한국산 자동차부품 한시 인정 절충안 논의도 우호적."
-    }
-   },
-   {
-    "name": {
-     "en": "Hyundai AutoEver",
-     "ko": "현대오토에버"
-    },
-    "price": "—",
-    "change": "+13.69%",
-    "dir": "up",
-    "note": {
-     "en": "Hyundai Motor Group IT/robotics affiliate — CES robotics theme.",
-     "ko": "현대차그룹 IT·로보틱스 계열 — CES 로봇 테마."
-    }
-   },
-   {
-    "name": {
-     "en": "Hanwha Aerospace",
-     "ko": "한화에어로스페이스"
-    },
-    "price": "—",
-    "change": "+11.48%",
-    "dir": "up",
-    "note": {
-     "en": "Signed an 861.2 billion won contract with the Defense Acquisition Program Administration; defense names rose together.",
-     "ko": "방위사업청과 8,612억원 규모 계약 체결, 방산주 동반 강세."
-    }
-   },
-   {
-    "name": {
-     "en": "Hyundai Mobis",
-     "ko": "현대모비스"
-    },
-    "price": "447,000",
-    "change": "+8.50%",
-    "dir": "up",
-    "note": {
-     "en": "Proceeding with the lamp-business spin-off despite 1.6 trillion won in appraisal rights; to unveil robot core parts (actuators, grippers) at CES 2027; expectations of treasury-share cancellation.",
-     "ko": "주식매수청구권 1조 6,000억원에도 램프사업 물적분할 강행, CES 2027에서 액추에이터·그리퍼 등 로봇 핵심부품 공개 예정, 자사주 소각 기대."
-    }
-   },
-   {
-    "name": {
-     "en": "Kia",
-     "ko": "기아"
-    },
-    "price": "103,200",
-    "change": "+7.17%",
-    "dir": "up",
-    "note": {
-     "en": "CES 2027 media day on Jan 5: Atlas logistics entry, Easy Swap, PBV concepts.",
-     "ko": "CES 2027 미디어데이(1월 5일) — 아틀라스 물류 진출·이지스왑·PBV 콘셉트 공개."
-    }
-   },
-   {
-    "name": {
-     "en": "Samsung Life",
-     "ko": "삼성생명"
-    },
-    "price": "284,000",
-    "change": "+7.37%",
-    "dir": "up",
-    "note": {
-     "en": "Insurers rallied on the FSC's push to ease surrender-value reserve rules for dividends and plans to raise indemnity and auto insurance premiums next year.",
-     "ko": "금융위의 해약환급금준비금 기준 연내 완화 추진과 내년 실손·자동차보험료 인상 추진에 보험주 강세."
-    }
-   },
-   {
-    "name": {
-     "en": "Samsung C&T",
-     "ko": "삼성물산"
-    },
-    "price": "—",
-    "change": "+6.94%",
-    "dir": "up",
-    "note": {
-     "en": "Holdings and construction names rose together.",
-     "ko": "지주·건설주 동반 강세."
-    }
-   },
    {
     "name": {
      "en": "Samsung Electronics",
      "ko": "삼성전자"
     },
-    "price": "185,600",
-    "change": "+4.21%",
-    "dir": "up",
+    "price": "178,900",
+    "change": "−3.61%",
+    "dir": "down",
     "note": {
-     "en": "Dec 1–20 exports hit a record $78.9B (+83.5%) with chip exports at $39.27B (+237.3%, 49.8% of total); shares fell to 177,300 early before reversing. Still the top foreign net-sell name (−2,727억).",
-     "ko": "12월 1~20일 수출 789억달러(+83.5%)로 역대 최대, 반도체 수출 393억달러(+237.3%, 전체의 49.8%). 장중 17만 7,300원까지 밀렸다가 반등. 외국인 순매도 1위(-2,727억)."
+     "en": "Top foreign net-sell name (−4,380억) on an 8th straight session; individuals bought +3,381억 and institutions +494억. Opened at 183,900 (−0.92%), briefly reached the prior close of 185,600, then fell to a session low in the afternoon.",
+     "ko": "외국인 순매도 1위(−4,380억)로 8거래일 연속 순매도. 개인 +3,381억·기관 +494억 순매수. 18만 3,900원(−0.92%)에 출발해 장중 전일 종가(18만 5,600원)까지 반등을 시도했으나 오후 낙폭을 키웠습니다."
+    }
+   },
+   {
+    "name": {
+     "en": "SK hynix",
+     "ko": "SK하이닉스"
+    },
+    "price": "1,182,000",
+    "change": "−5.21%",
+    "dir": "down",
+    "note": {
+     "en": "Foreign net sell −3,067억, institutions −574억, individuals +3,531억 (top individual net buy). Opened at 1,228,000 (−1.52%) and hit an intraday low of 1,170,000 (−6.17%) at 15:07 amid chip export-control and 2027 DRAM oversupply concerns.",
+     "ko": "외국인 −3,067억·기관 −574억 순매도, 개인 +3,531억 순매수(개인 순매수 1위). 122만 8,000원(−1.52%)에 출발해 오후 3시 7분 장중 117만원(−6.17%)까지 밀렸습니다. 반도체 수출통제와 내년 D램 공급과잉 우려가 겹쳤습니다."
     }
    },
    {
@@ -4590,120 +4548,142 @@
      "en": "SK Square",
      "ko": "SK스퀘어"
     },
-    "price": "734,000",
-    "change": "+3.09%",
-    "dir": "up",
-    "note": ""
+    "price": "691,000",
+    "change": "−5.86%",
+    "dir": "down",
+    "note": {
+     "en": "Intraday low −6.81%; reports that the company is restructuring its portfolio after selling control of TMAP Mobility and moving to sell its stake in logistics unit FSK L&S.",
+     "ko": "장중 저가 −6.81%. 티맵모빌리티 경영권 매각에 이어 물류 자회사 FSK L&S 지분도 정리하며 투자 포트폴리오를 바꾸고 있다는 보도가 나왔습니다."
+    }
    },
    {
     "name": {
      "en": "Samsung Electro-Mechanics",
      "ko": "삼성전기"
     },
-    "price": "1,000,000",
-    "change": "+2.35%",
-    "dir": "up",
-    "note": ""
-   },
-   {
-    "name": {
-     "en": "NAVER",
-     "ko": "네이버"
-    },
-    "price": "—",
-    "change": "+3.78%",
-    "dir": "up",
-    "note": {
-     "en": "Internet / IT services strong; Kakao +3.06%, LG CNS +1.34%.",
-     "ko": "인터넷·IT서비스 강세, 카카오 +3.06%, LG씨엔에스 +1.34%."
-    }
-   },
-   {
-    "name": {
-     "en": "KB Financial",
-     "ko": "KB금융"
-    },
-    "price": "140,200",
-    "change": "+1.96%",
-    "dir": "up",
-    "note": ""
-   },
-   {
-    "name": {
-     "en": "SK hynix",
-     "ko": "SK하이닉스"
-    },
-    "price": "1,247,000",
-    "change": "+1.80%",
-    "dir": "up",
-    "note": {
-     "en": "Slipped to 1,202,000 (−1.88%) early, then turned higher on the chip-export data; 3rd-largest foreign net sell (−712억).",
-     "ko": "장중 120만 2,000원(-1.88%)까지 내렸다가 상승 전환. 반도체 수출 호조. 외국인 순매도 3위(-712억)."
-    }
-   },
-   {
-    "name": {
-     "en": "Rainbow Robotics",
-     "ko": "레인보우로보틱스"
-    },
-    "price": "—",
-    "change": "+3.98%",
-    "dir": "up",
-    "note": {
-     "en": "KOSDAQ robot names followed the CES humanoid theme.",
-     "ko": "코스닥 로봇주 — CES 휴머노이드 기대."
-    }
-   },
-   {
-    "name": {
-     "en": "Jusung Engineering",
-     "ko": "주성엔지니어링"
-    },
-    "price": "—",
-    "change": "+3.36%",
-    "dir": "up",
-    "note": {
-     "en": "KOSDAQ semiconductor equipment.",
-     "ko": "코스닥 반도체 장비."
-    }
-   },
-   {
-    "name": {
-     "en": "Macrogen",
-     "ko": "마크로젠"
-    },
-    "price": "—",
-    "change": "+29.98%",
-    "dir": "up",
-    "note": {
-     "en": "Limit-up: formal implementation of telemedicine from Dec 24 (revised Medical Act); operates genetic-testing platform GeneTalk.",
-     "ko": "상한가: 24일 비대면 진료 정식 시행 — 유전자검사 플랫폼 '젠톡' 운영."
-    }
-   },
-   {
-    "name": {
-     "en": "GC Genome",
-     "ko": "지씨지놈"
-    },
-    "price": "—",
-    "change": "+29.96%",
-    "dir": "up",
-    "note": {
-     "en": "Limit-up in the telemedicine / genetic-analysis theme; 84.2 billion won traded.",
-     "ko": "상한가 — 비대면 진료·유전자 분석 테마, 거래대금 842억원."
-    }
-   },
-   {
-    "name": {
-     "en": "Alteogen",
-     "ko": "알테오젠"
-    },
-    "price": "—",
-    "change": "−0.05%",
+    "price": "943,000",
+    "change": "−5.70%",
     "dir": "down",
     "note": {
-     "en": "The only KOSDAQ top-10 name to close lower.",
-     "ko": "코스닥 시가총액 상위 10개 중 유일한 하락."
+     "en": "Foreign net sell −824억, institutions −340억, individuals +1,135억; AI substrate and component names fell together (Daeduck Electronics −7.96%).",
+     "ko": "외국인 −824억·기관 −340억 순매도, 개인 +1,135억 순매수. AI 기판·부품주 동반 약세(대덕전자 −7.96%)."
+    }
+   },
+   {
+    "name": {
+     "en": "Samsung SDI",
+     "ko": "삼성SDI"
+    },
+    "price": "441,000",
+    "change": "−6.17%",
+    "dir": "down",
+    "note": {
+     "en": "Institutions net sold −1,077억 (top institutional net sell) while individuals bought +1,508억; a report said the approval process for its Hungary battery plant was halted.",
+     "ko": "기관 순매도 1위(−1,077억), 개인 +1,508억 순매수. 헝가리 배터리 공장의 사용승인 절차가 정지됐다는 보도가 나왔습니다."
+    }
+   },
+   {
+    "name": {
+     "en": "Samsung Electronics Pref",
+     "ko": "삼성전자우"
+    },
+    "price": "155,000",
+    "change": "−3.97%",
+    "dir": "down",
+    "note": {
+     "en": "Foreign net sell −2,239억 (3rd-largest), individuals +2,002억.",
+     "ko": "외국인 순매도 −2,239억(3위), 개인 +2,002억 순매수."
+    }
+   },
+   {
+    "name": {
+     "en": "Hyundai Motor",
+     "ko": "현대차"
+    },
+    "price": "316,000",
+    "change": "+0.64%",
+    "dir": "up",
+    "note": {
+     "en": "Rose as much as 4.3% in the morning before giving most of it back; institutions bought +473억 and foreigners sold −499억. News that the EU's 'Made in Europe' talks broke down weighed.",
+     "ko": "오전 장중 +4.3%까지 올랐다가 상승분 대부분을 반납했습니다. 기관 +473억 순매수, 외국인 −499억. EU '메이드 인 유럽' 협상 결렬 소식이 부담으로 작용했습니다."
+    }
+   },
+   {
+    "name": {
+     "en": "Kia",
+     "ko": "기아"
+    },
+    "price": "107,000",
+    "change": "+3.68%",
+    "dir": "up",
+    "note": {
+     "en": "Second straight session of strength (intraday high +5.04%); began PV5 cargo high-roof contracts; institutions bought +371억. The company will unveil its CES 2027 robotics strategy in January.",
+     "ko": "이틀 연속 강세(장중 고가 +5.04%). 전기 화물밴 PV5 카고 하이루프 계약을 시작했고 CES 2027에서 로보틱스 사업 전략을 공개할 예정입니다. 기관 +371억 순매수."
+    }
+   },
+   {
+    "name": {
+     "en": "Hyundai Mobis",
+     "ko": "현대모비스"
+    },
+    "price": "450,500",
+    "change": "+0.78%",
+    "dir": "up",
+    "note": {
+     "en": "Institutions bought +305억; Hyundai Motor Group stocks stayed relatively firm on CES robotics expectations.",
+     "ko": "기관 +305억 순매수. 현대차그룹주는 CES 로봇 기대에 비교적 견조했습니다."
+    }
+   },
+   {
+    "name": {
+     "en": "Hanwha Aerospace",
+     "ko": "한화에어로스페이스"
+    },
+    "price": "726,000",
+    "change": "+3.86%",
+    "dir": "up",
+    "note": {
+     "en": "Defense names held up on Middle East export expectations; intraday high +6.72%; a single-sales/supply contract disclosure was filed in corrected form (the prior day's 861.2 billion won DAPA contract).",
+     "ko": "중동 수출 확대에 따른 실적 개선 기대에 방산주 강세. 장중 고가 +6.72%. 단일판매·공급계약 체결 공시가 정정 형태로 올라왔습니다(전일 8,612억원 방위사업청 계약)."
+    }
+   },
+   {
+    "name": {
+     "en": "Korea Aerospace Industries",
+     "ko": "한국항공우주"
+    },
+    "price": "106,500",
+    "change": "+6.93%",
+    "dir": "up",
+    "note": {
+     "en": "A 233.9 billion won contract extension to supply Boeing 787 engine-mount structures was cited; institutions were net buyers.",
+     "ko": "보잉 787 엔진 장착 구조물 부품 공급 연장 계약(2,339억원)이 재료로 거론됐고 기관 순매수 상위에 올랐습니다."
+    }
+   },
+   {
+    "name": {
+     "en": "AP Satellite",
+     "ko": "AP위성"
+    },
+    "price": "13,530",
+    "change": "+29.97%",
+    "dir": "up",
+    "note": {
+     "en": "Limit-up after signing a contract with the Korea Aerospace Research Institute to develop a high-capacity, high-speed data interface unit (IDHU) for ultra-high-resolution optical satellites; turnover about 141.7 billion won. Had already risen 67.9% over the prior 20 sessions.",
+     "ko": "한국항공우주연구원과 초고해상도 광학위성용 '초고용량 데이터 초고속 인터페이스 유닛(IDHU)' 개발 계약 체결 소식에 상한가. 거래대금 약 1,417억원. 최근 20거래일 동안 이미 67.9% 상승했던 종목입니다."
+    }
+   },
+   {
+    "name": {
+     "en": "Hana Aero",
+     "ko": "하나에어로"
+    },
+    "price": "8,700",
+    "change": "+23.58%",
+    "dir": "up",
+    "note": {
+     "en": "KOSDAQ space/defense small cap; no company-specific disclosure or news was confirmed.",
+     "ko": "코스닥 우주·방산 소형주. 회사 관련 공시나 기사는 확인되지 않았습니다."
     }
    },
    {
@@ -4711,148 +4691,263 @@
      "en": "Samsung Biologics",
      "ko": "삼성바이오로직스"
     },
-    "price": "1,365,000",
-    "change": "−0.87%",
-    "dir": "down",
-    "note": ""
+    "price": "1,405,000",
+    "change": "+2.93%",
+    "dir": "up",
+    "note": {
+     "en": "Reached 1,415,000 intraday; reported to have entered EU merger review for the acquisition of peptide CDMO PolyPeptide Group. Reports that the U.S. Congress passed a bill easing pharmacy substitution and clinical requirements for biosimilars were cited as a sector-friendly factor.",
+     "ko": "장중 141만 5,000원까지 상승. 글로벌 펩타이드 CDMO 폴리펩타이드그룹 인수를 위한 EU 기업결합 심사에 들어갔다는 소식이 있었습니다. 미국 의회의 바이오시밀러 약국 대체 조제·임상 요건 완화 법안 통과 보도도 우호적 재료로 거론됐습니다."
+    }
    },
    {
     "name": {
      "en": "Celltrion",
      "ko": "셀트리온"
     },
-    "price": "—",
-    "change": "−2.84%",
-    "dir": "down",
+    "price": "213,500",
+    "change": "+2.89%",
+    "dir": "up",
     "note": {
-     "en": "Large biotech names lagged while small telemedicine stocks jumped.",
-     "ko": "대형 바이오주는 원격진료 중소형주 급등과 달리 약세."
+     "en": "Top foreign net buy (+320억); said it completed key toxicity tests for quadruple-action obesity drug candidate CT-G32 and plans to file an IND with the U.S. FDA around January 2027.",
+     "ko": "외국인 순매수 1위(+320억). 4중 작용 비만치료제 후보 CT-G32의 주요 독성시험을 마치고 2027년 1월쯤 미국 FDA에 임상시험계획을 제출하겠다고 밝혔습니다."
     }
    },
    {
     "name": {
-     "en": "LG Energy Solution",
-     "ko": "LG에너지솔루션"
-    },
-    "price": "352,000",
-    "change": "−0.14%",
-    "dir": "down",
-    "note": ""
-   },
-   {
-    "name": {
-     "en": "POSCO Future M",
-     "ko": "포스코퓨처엠"
+     "en": "Samsung Epis Holdings",
+     "ko": "삼성에피스홀딩스"
     },
     "price": "—",
-    "change": "−4.09%",
-    "dir": "down",
+    "change": "+14.16%",
+    "dir": "up",
     "note": {
-     "en": "Battery materials names were soft.",
-     "ko": "2차전지 소재주 약세."
+     "en": "Foreign net buy +172억 (2nd-largest); U.S. biosimilar substitution legislation cited.",
+     "ko": "외국인 순매수 2위(+172억). 미국 바이오시밀러 대체 조제 법안 통과 보도가 재료로 거론됐습니다."
     }
    },
    {
     "name": {
-     "en": "Hanmi Science",
-     "ko": "한미사이언스"
+     "en": "Peptron",
+     "ko": "펩트론"
     },
-    "price": "—",
-    "change": "−6.24%",
+    "price": "102,500",
+    "change": "+10.93%",
+    "dir": "up",
+    "note": {
+     "en": "Biotech small cap strong while Samchundang Pharm fell 5.98%.",
+     "ko": "바이오 중소형주 강세. 삼천당제약은 −5.98%."
+    }
+   },
+   {
+    "name": {
+     "en": "Alteogen",
+     "ko": "알테오젠"
+    },
+    "price": "180,500",
+    "change": "−0.99%",
     "dir": "down",
-    "note": ""
+    "note": {
+     "en": "Retained the No. 1 market cap on KOSDAQ despite the decline.",
+     "ko": "하락에도 코스닥 시가총액 1위를 유지했습니다."
+    }
+   },
+   {
+    "name": {
+     "en": "Jusung Engineering",
+     "ko": "주성엔지니어링"
+    },
+    "price": "143,500",
+    "change": "−8.48%",
+    "dir": "down",
+    "note": {
+     "en": "Chip equipment names slumped on the MATCH Act; intraday high 154,600 at 09:01 to low 143,000 at 15:08.",
+     "ko": "매치법 여파로 반도체 장비주 급락. 장중 고가 15만 4,600원(오전 9시 1분)에서 저가 14만 3,000원(오후 3시 8분)까지 밀렸습니다."
+    }
+   },
+   {
+    "name": {
+     "en": "PSK",
+     "ko": "피에스케이"
+    },
+    "price": "88,400",
+    "change": "−8.49%",
+    "dir": "down",
+    "note": {
+     "en": "Largest drop among chip equipment names; PSK Holdings −6.37%, Wonik IPS −6.87%, EO Technics −5.49%.",
+     "ko": "반도체 장비주 가운데 낙폭이 가장 컸습니다. 피에스케이홀딩스 −6.37%, 원익IPS −6.87%, 이오테크닉스 −5.49%."
+    }
+   },
+   {
+    "name": {
+     "en": "Rainbow Robotics",
+     "ko": "레인보우로보틱스"
+    },
+    "price": "522,000",
+    "change": "−4.74%",
+    "dir": "down",
+    "note": {
+     "en": "Robot names fell after Monday's CES-driven rally; Robostar −3.30%.",
+     "ko": "전일 CES 로봇 기대 랠리 이후 로봇주 하락. 로보티즈 −3.30%."
+    }
+   },
+   {
+    "name": {
+     "en": "AhnLab",
+     "ko": "안랩"
+    },
+    "price": "342,500",
+    "change": "+3.79%",
+    "dir": "up",
+    "note": {
+     "en": "Security theme strong; swung from −5.3% early to +8.33% at 10:12 before closing +3.79%.",
+     "ko": "보안 테마 강세. 장 초반 −5.3%에서 오전 10시 12분 +8.33%까지 오른 뒤 +3.79%로 마감했습니다."
+    }
+   },
+   {
+    "name": {
+     "en": "Hancom With",
+     "ko": "한컴위드"
+    },
+    "price": "8,080",
+    "change": "+25.86%",
+    "dir": "up",
+    "note": {
+     "en": "Surged on news of a registered post-quantum-cryptography (PQC) web security patent; turnover about 249.9 billion won.",
+     "ko": "양자내성암호(PQC) 웹 보안 기술 특허 등록 소식에 급등. 거래대금 약 2,499억원."
+    }
+   },
+   {
+    "name": {
+     "en": "Destin Power",
+     "ko": "데스틴파워"
+    },
+    "price": "8,670",
+    "change": "+44.50%",
+    "dir": "up",
+    "note": {
+     "en": "KOSDAQ debut day: opened at 17,310 (+188.5% vs the 6,000-won IPO price), rose as much as 208.2% early, then gave back most gains. Makes fuel-cell inverters and ESS power conversion systems.",
+     "ko": "코스닥 상장 첫날: 공모가 6,000원 대비 +188.5%(1만 7,310원)에 시초가를 형성하고 장 초반 +208.2%까지 올랐다가 상승분을 대부분 반납했습니다. 연료전지 인버터·ESS용 전력변환장치(PCS) 제조사입니다."
+    }
    }
   ],
   "drivers": [
    {
-    "en": "Overnight U.S. rally and chip rules: the Dow rose 1.23% to 49,574.63, the S&P 500 1.46% to 7,301.33 and the Nasdaq 1.92% to 24,888.18 for a third straight gain; the Philadelphia Semiconductor Index closed +0.14% after falling as much as 3.3% on Micron (−6.22%). Over the weekend the U.S. Senate passed chip export-control bills (AI monitoring, chip security, equipment match provisions), with a House vote expected Monday U.S. time. Last week the Nasdaq gained 5.51% and the SOX 11.20% versus the KOSPI's 1.70%, feeding a valuation-gap argument.",
-    "ko": "간밤 미국 랠리와 반도체 규제: 다우 +1.23%(49,574.63), S&P 500 +1.46%(7,301.33), 나스닥 +1.92%(24,888.18)로 3거래일 연속 상승. 필라델피아 반도체지수는 마이크론(-6.22%) 여파로 장중 3.3% 급락했다가 +0.14%로 마감했습니다. 주말 사이 미 상원은 AI 감시·칩 보안·장비 규제 조항을 담은 대중 반도체 수출통제 법안을 가결했고 하원 표결이 예상됩니다. 지난주 나스닥 +5.51%·SOX +11.20% 대비 코스피는 +1.70%에 그쳐 저평가 인식이 확산했습니다."
+    "en": "U.S. chip export-control bill: on Dec 21 U.S. time the House passed the Senate-approved package (S.6088) 331–0 — combining the AI Overwatch Act, Chip Security Act and MATCH Act; only President Trump's signature remains. The MATCH Act presses allies to match U.S. controls on advanced chipmaking-equipment exports to China, with an exception for existing foreign-owned plants in China. Korean memory and equipment names fell on uncertainty over equipment imports and maintenance at China plants; brokerages (Daishin Securities' Lee Kyung-min, Shinhan Investment's Kim Ki-baek) said the direct impact on Samsung Electronics and SK hynix may be limited and the bill was not a new shock after the Senate vote, pointing instead to a lack of rebound momentum. The KOSPI gave back all of Monday's +2.72% gain in one session.",
+    "ko": "미 반도체 수출통제법: 12/21(미국시간) 하원은 상원을 통과한 반도체 수출통제 패키지(S.6088 — AI 오버워치법·칩 시큐리티법·매치법)를 331–0으로 가결해 트럼프 대통령 서명만 남았습니다. 매치법은 동맹국에 중국행 첨단 반도체 제조장비 수출통제를 미국 수준으로 맞추도록 요구하되 중국 내 기존 외국인 보유 생산시설은 예외로 둡니다. 국내 메모리·장비주는 중국 공장 장비 반입·유지보수 규제 불확실성에 하락했으나, 대신증권 이경민·신한투자증권 김기백 연구원은 삼성전자·SK하이닉스에 대한 직접 영향은 제한적일 수 있고 상원 통과 이후 예상됐던 재료라며 반등 모멘텀 부족을 더 큰 요인으로 꼽았습니다. 코스피는 전일 +2.72% 상승분을 하루 만에 모두 반납했습니다."
    },
    {
-    "en": "Record exports: customs data showed Dec 1–20 exports of $78.9B, up 83.5% from a year earlier and the highest on record for the first 20 days of any month; chip exports jumped 237.3% to $39.27B, or 49.8% of the total (+22.7pp), with a trade surplus of about $28.8B. Samsung Electronics rose 4.21% to 185,600 won and SK hynix 1.80% to 1,247,000 won after early dips.",
-    "ko": "역대 최대 수출: 관세청 집계 12월 1~20일 수출액은 789억달러로 전년 동기 대비 83.5% 늘어 같은 기간 역대 최대치였고, 반도체 수출은 237.3% 급증한 393억달러로 전체의 49.8%(+22.7%p)를 차지했습니다. 무역수지는 약 288억달러 흑자. 삼성전자는 4.21%(185,600원), SK하이닉스는 1.80%(1,247,000원) 상승하며 장 초반 하락을 만회했습니다."
+    "en": "Flows: foreigners net sold 1조1,358억 on the KOSPI at the 15:35 provisional tally (later snapshots −1조1,294억 to −1조1,396억), a 13th straight session since Dec 4, taking the cumulative net selling to about 13조 7,472억. Samsung Electronics (−4,380억) and SK hynix (−3,067억) alone accounted for 7,447억, about 66% of the foreign net sell, followed by Samsung Electronics Pref (−2,239억), Samsung Electro-Mechanics (−824억) and Hyundai Motor (−499억). Individuals bought a net 1조 45억 (SK hynix +3,531억, Samsung Electronics +3,381억, Samsung Electronics Pref +2,002억, Samsung SDI +1,508억) and institutions only +63억 (Samsung Electronics +494억, Hyundai Motor +473억, Kia +371억; Samsung SDI −1,077억). Foreign net buys were led by Celltrion (+320억), Samsung Epis Holdings (+172억), Korean Air (+152억), KB Financial (+146억) and Ecopro (+127억). On the KOSDAQ, foreigners (−1,500억) and institutions (−1,499억) were both net sellers while individuals bought +3,169억.",
+    "ko": "수급: 코스피는 15:35 잠정 집계로 외국인 −1조 1,358억(이후 재집계 −1조 1,294억~−1조 1,396억)으로 12월 4일부터 13거래일 연속 순매도였고 누적 순매도는 약 13조 7,472억원입니다. 삼성전자(−4,380억)와 SK하이닉스(−3,067억) 두 종목만 7,447억원으로 외국인 순매도의 약 66%를 차지했고, 삼성전자우(−2,239억)·삼성전기(−824억)·현대차(−499억)가 뒤를 이었습니다. 개인은 1조 45억원 순매수(SK하이닉스 +3,531억·삼성전자 +3,381억·삼성전자우 +2,002억·삼성SDI +1,508억), 기관은 +63억원에 그쳤습니다(삼성전자 +494억·현대차 +473억·기아 +371억, 삼성SDI −1,077억). 외국인 순매수 상위는 셀트리온(+320억)·삼성에피스홀딩스(+172억)·대한항공(+152억)·KB금융(+146억)·에코프로(+127억). 코스닥은 외국인 −1,500억·기관 −1,499억 순매도, 개인 +3,169억 순매수였습니다."
    },
    {
-    "en": "Robot and auto rally: Hyundai Motor Group stocks jumped on CES 2027 robot expectations — Kia will hold its CES media day on Jan 5 to detail the Atlas humanoid's logistics expansion, Easy Swap and four PBV concepts; Boston Dynamics released an Atlas parts-logistics demo filmed at HMGMA in Georgia; Hyundai Mobis will show actuators and grippers and is pressing ahead with its lamp spin-off and treasury-share cancellation. The transport equipment sector rose 7.51% (Hyundai Motor +15.23%, Hyundai AutoEver +13.69%, Hyundai Mobis +8.50%, Kia +7.17%), and talk of an EU compromise recognizing Korean auto parts added to the mood.",
-    "ko": "로봇·자동차 랠리: 현대차그룹주가 CES 2027 로봇 기대에 급등. 기아는 1월 5일 미디어데이에서 아틀라스 물류 진출·이지스왑·PBV 콘셉트 4종을 공개하고, 보스턴다이내믹스는 조지아 HMGMA에서 촬영한 아틀라스 부품 물류 실증 영상을 공개했으며, 현대모비스는 액추에이터·그리퍼를 선보이고 램프 분할·자사주 소각을 밀어붙였습니다. 운송장비 업종 +7.51%(현대차 +15.23%, 현대오토에버 +13.69%, 현대모비스 +8.50%, 기아 +7.17%). EU의 한국산 자동차부품 한시 인정 절충안 논의도 가세했습니다."
+    "en": "Sector rotation: 14 of 23 KOSPI sectors rose, but electrical & electronics fell 4.06% (Samsung Electronics −3.61% to 178,900 won, SK hynix −5.21% to 1,182,000 won, SK Square −5.86%, Samsung Electro-Mechanics −5.70%), alongside batteries (Samsung SDI −6.17% on a report that the approval process for its Hungary plant was halted) and chip equipment (PSK −8.49%, Jusung Engineering −8.48%, Wonik IPS −6.87%, PSK Holdings −6.37%, EO Technics −5.49%). Money rotated into defense/aerospace — AP Satellite limit-up (+29.97%) on a KARI contract for a satellite data interface unit, Hana Aero +23.58%, LumiR +17.88%, Intellian Technologies +10.12%, KAI +6.93% on a 233.9 billion won Boeing 787 supply extension, Hanwha Aerospace +3.86% — as well as biotech (Samsung Epis Holdings +14.16%, Peptron +10.93%, Samsung Biologics +2.93%, Celltrion +2.89%), security/quantum security (Hancom With +25.86%, Fasoo AI +8.51%, Igloo +8.16%, Korea Information Certificate +6.68%, AhnLab +3.79%) and autos (Kia +3.68%, Hyundai Motor +0.64%). Aerospace theme turnover rose 53.4% to 1조 3,571억. KOSDAQ had five limit-ups (Bitmax, AP Satellite, CreoSG, DSK, Quantum Rail) and one limit-down (디티앤씨알오 −29.98%); newly listed Destin Power closed +44.50% at 8,670 won after opening +188.5% above its 6,000-won IPO price. KOSPI breadth was 486 up / 377 down, so the decline was concentrated in large caps; VKOSPI fell 2.89% to 41.04.",
+    "ko": "업종 순환매: 코스피 23개 업종 중 14개 상승. 전기·전자(−4.06% — 삼성전자 −3.61% 17만 8,900원, SK하이닉스 −5.21% 118만 2,000원, SK스퀘어 −5.86%, 삼성전기 −5.70%)가 하락을 주도했고 2차전지(삼성SDI −6.17%, 헝가리 공장 사용승인 정지 보도), 반도체 장비(피에스케이 −8.49%, 주성엔지니어링 −8.48%, 원익IPS −6.87%, 피에스케이홀딩스 −6.37%, 이오테크닉스 −5.49%)가 약했습니다. 자금은 방산·우주항공(한국항공우주연구원 IDHU 개발 계약에 AP위성 상한가 +29.97%, 하나에어로 +23.58%, 루미르 +17.88%, 인텔리안테크 +10.12%, 보잉 787 공급 연장 2,339억원에 한국항공우주 +6.93%, 한화에어로스페이스 +3.86%), 바이오(삼성에피스홀딩스 +14.16%, 펩트론 +10.93%, 삼성바이오로직스 +2.93%, 셀트리온 +2.89%), 보안·양자보안(한컴위드 +25.86%, 파수AI +8.51%, 이글루 +8.16%, 한국정보인증 +6.68%, 안랩 +3.79%), 자동차(기아 +3.68%, 현대차 +0.64%)로 이동했습니다. 우주항공 테마 거래대금은 53.4% 늘어난 1조 3,571억원. 코스닥은 상한가 5개(비트맥스·AP위성·크레오에스지·디에스케이·퀀텀레일), 하한가 1개(디티앤씨알오 −29.98%), 상장 첫날 데스틴파워는 공모가(6,000원) 대비 +188.5%에 시초가를 형성한 뒤 +44.50%(8,670원)로 마감했습니다. 코스피는 상승 486·하락 377로 대형주 주도 하락이었고 VKOSPI는 2.89% 내린 41.04."
    },
    {
-    "en": "Flows: institutions bought a net 1조2,962억 on the KOSPI at the 15:35 provisional tally (later raised to about 1조4,375억), led by financial investment (+8,834억), private funds (+2,856억) and investment trusts (+1,472억). Individuals sold 9,076억 and foreigners 4,137억; foreigners' selling was a 12th straight session since Dec 4 but the pace slowed, with 1,343억–4,137억 depending on the tally. Foreigners sold Samsung Electronics (−2,727억), Samsung Electronics Pref (−1,590억) and SK hynix (−712억) most. On the KOSPI 200, institutions bought +12,311억, foreigners sold −2,937억 and individuals −9,449억.",
-    "ko": "수급: 코스피 15:35 잠정 집계로 기관이 1조 2,962억원 순매수(이후 재집계에서 약 1조 4,375억원)했고 금융투자 +8,834억·사모 +2,856억·투신 +1,472억이 주도했습니다. 개인 -9,076억, 외국인 -4,137억(집계별 -1,343억~-4,137억). 외국인은 12일 연속 순매도였지만 강도가 둔화됐고, 삼성전자(-2,727억)·삼성전자우(-1,590억)·SK하이닉스(-712억)를 많이 팔았습니다. 코스피200은 기관 +12,311억, 외국인 -2,937억, 개인 -9,449억."
+    "en": "Won: USD/KRW closed at 1,339.3, up 6.9 won (0.52%) — the first rise in four sessions (since Dec 16). It opened at 1,333.5 and climbed to 1,340.6 at 13:08 as foreign equity selling continued and foreigners turned net buyers of dollar futures (+3,825 contracts, from −69,666 the prior day), with custodial dollar buying and a firmer dollar index (106.28 vs 106.16) adding pressure; spot volume was $9.18 billion, down 25.9% from the prior session on thin year-end trade.",
+    "ko": "원화: 원/달러는 6.9원(+0.52%) 오른 1,339.3원으로 12월 16일 이후 4거래일 만에 반등했습니다. 1,333.5원에 출발해 외국인의 국내 주식 매도가 이어지고 외국인이 달러선물을 3,825계약 순매수(전일 −6만 9,666계약)로 전환하며 오후 1시 8분 1,340.6원까지 올랐습니다. 커스터디 달러 매수세와 달러지수 상승(106.28, 전일 106.16), 연말 거래 감소(현물환 거래량 91억 8,300만달러, 전일 대비 −25.9%)가 배경입니다."
    },
    {
-    "en": "Sector rotation: 17 of 21 KOSPI sectors rose. Transport equipment (+7.51%), securities (+4.90%), insurance (+4.72%, FSC push to ease surrender-value reserves and planned premium hikes), retail (+3.87%), electric & gas (+3.41%), electrical & electronics (+2.82%) and construction (+2.79%) led; only pharmaceuticals (−1.16%) and food & tobacco (−0.80%) fell. On the KOSDAQ, medical & precision instruments rose 5.05% and machinery 2.75%, while textiles & apparel fell 1.68%. Telemedicine stocks hit limit-up (Macrogen +29.98%, GC Genome +29.96%, Oncocross +29.95%) ahead of the formal launch of remote care on Dec 24; Hanwha Aerospace rose 11.48% on an 861.2 billion won DAPA contract. The AI-security theme spiked early then faded (AhnLab +21.54% intraday, +1.54% at the close; AutechCrypt −18.22%). VKOSPI fell 6.79% to 44.17.",
-    "ko": "업종 순환매: 코스피 21개 업종 중 17개 상승. 운송장비(+7.51%), 증권(+4.90%), 보험(+4.72% — 금융위 해약환급금준비금 완화·보험료 인상 추진), 유통(+3.87%), 전기·가스(+3.41%), 전기·전자(+2.82%), 건설(+2.79%)이 주도했고 제약(-1.16%)·음식료(-0.80%)만 하락했습니다. 코스닥은 의료·정밀기기 +5.05%, 기계 +2.75%, 섬유·의류 -1.68%. 24일 비대면 진료 정식 시행을 앞두고 마크로젠 +29.98%·지씨지놈 +29.96%·온코크로스 +29.95% 등이 상한가를 쳤고, 한화에어로스페이스는 8,612억원 방사청 계약에 +11.48%. AI 보안 테마는 장중 급등 뒤 상승분을 반납(안랩 장중 +21.54% → 종가 +1.54%, 아우토크립트 -18.22%). VKOSPI는 6.79% 하락한 44.17."
+    "en": "Bonds: Korea's 3-year treasury yield fell 5.3bp to 3.475%, back below 3.5% for the first time since Dec 16, while the 10-year fell 2.0bp to 3.651% and the 30-year 4.8bp to 3.825%. Yields opened higher after the U.S. 10-year rose to 5.02% overnight, then turned lower as the KOSPI slump drove safe-haven demand and the government presented a 2027 growth forecast of 3.9%, below the Bank of Korea's; foreigners net sold 3-year KTB futures (11,502 contracts) and 10-year futures (1,365).",
+    "ko": "채권: 국고채 3년물은 5.3bp 내린 3.475%로 12월 16일 이후 처음 3.5% 아래로 내려왔고, 10년물은 2.0bp 내린 3.651%, 30년물은 4.8bp 내린 3.825%를 기록했습니다. 간밤 미국 10년물이 5.02%로 오르며 약세로 출발했으나 코스피 급락에 따른 안전자산 선호와 정부의 내년 성장률 전망 3.9%(한국은행보다 낮음) 제시가 강세 요인으로 작용했습니다. 외국인은 3년 국채선물 1만 1,502계약·10년 국채선물 1,365계약을 순매도했습니다."
    },
    {
-    "en": "Won: USD/KRW closed at 1,332.4, down 5.7 won (0.42%), a third straight decline after Dec 17's intraday 1,356 spike. It opened at 1,342–1,343 on U.S. investment remittance and foreign net-selling concerns, then turned lower as the dollar index eased to 106.2–106.3 and the record export data helped sentiment; semiconductor exporters' dollar sales drove the move.",
-    "ko": "원화: 원/달러는 5.7원(-0.42%) 내린 1,332.4원으로 3거래일 연속 하락했습니다. 대미 투자 송금·외국인 순매도 우려로 1,342~1,343원에 출발했다가 달러지수가 106.2~106.3으로 소폭 진정되고 역대 최대 수출 소식이 더해지며 1,330원대로 내려왔습니다. 반도체 기업의 달러 매도 물량이 하락을 이끌었습니다."
-   },
-   {
-    "en": "What to watch: the U.S. November PCE price index on Dec 23 (KST night; core expected +0.2% m/m, +3.3% y/y), the House vote on the chip export-control bills, Micron's U.S. session, Korea's full-month December exports, reinvestment of the iShares MSCI Korea (EWY) distribution paid Dec 18 (about $2.3B), and the Christmas holiday on Dec 25 that leaves four trading days this week. The KOSPI's rebound stalled near 5,300 during the session and foreign selling has yet to turn to buying.",
-    "ko": "관전 포인트: 12월 23일(한국시간 밤) 미국 11월 PCE 물가지수(근원 전월비 +0.2%, 전년비 +3.3% 예상), 하원의 반도체 수출통제 법안 표결, 마이크론의 미국 정규장 반응, 한국 12월 전체 수출, 18일 지급된 아이셰어즈 MSCI 코리아(EWY) 분배금(약 23억달러) 재투자 유입, 25일 성탄절 휴장(이번 주 4거래일). 장중 5,300선 부근에서 상승이 주춤했고 외국인 순매도가 매수로 돌아설지가 관건입니다."
+    "en": "What to watch: the U.S. November PCE price index on Dec 23 (U.S. time), President Trump's signature on the chip export-control package, the U.S. session reaction in Micron and other chip names, and the Christmas holiday on Dec 25 (four trading days this week; no earnings releases are scheduled for Dec 24). The KOSPI 200 March futures closed at 785.45 (−2.79%) with a −6.57p backwardation to the cash index, and VKOSPI at 41.04 (−2.89%) shows volatility expectations eased slightly; foreign selling has yet to turn to buying.",
+    "ko": "관전 포인트: 12월 23일(미국시간) 미국 11월 PCE 물가지수, 반도체 수출통제 패키지에 대한 트럼프 대통령 서명, 마이크론 등 미국 반도체주의 정규장 반응, 25일 성탄절 휴장(이번 주 4거래일, 24일 실적 발표 일정 없음). 코스피200 3월물은 785.45(−2.79%)로 현물 대비 −6.57p 백워데이션을 기록했고 VKOSPI는 41.04(−2.89%)로 변동성 기대가 소폭 낮아졌습니다. 외국인 순매도가 매수로 돌아설지가 관건입니다."
    }
   ],
   "sources": [
    {
-    "label": "Yonhap (EN) — Seoul shares end nearly 3 pct higher on eased AI woes",
-    "url": "https://en.yna.co.kr/view/AEN20261221005100320"
+    "label": "Yonhap (KR) — 코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261222137751008"
    },
    {
-    "label": "Yonhap (KR) — 산타랠리 기대 키우나…코스피 2.7% 오른 5,290 마감",
-    "url": "https://www.yna.co.kr/view/AKR20261221122800008"
+    "label": "Yonhap (KR) — 코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려",
+    "url": "https://www.yna.co.kr/view/AKR20261222137700008"
    },
    {
-    "label": "Yonhap (KR) — 삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)",
-    "url": "https://www.yna.co.kr/view/AKR20261221031951008"
+    "label": "Financial News (Newsis) — '18만전자·120만닉스' 무너졌다…외국인 1조 매도에 코스피 5100선 후퇴",
+    "url": "https://www.fnnews.com/news/202612221634564611"
    },
    {
-    "label": "Hankyung — 코스피, 3% 가까이 급등해 5300선 턱밑 마감…코스닥도 상승",
-    "url": "https://www.hankyung.com/article/2026122131426"
+    "label": "Financial News (Newsis) — 올해 삼전·하닉 197兆 던진 外人…연말에도 멈추지 않는 '셀 코리아'",
+    "url": "https://www.fnnews.com/news/202612221627122224"
    },
    {
-    "label": "Etoday — 코스피, 장중 5300선 찍고 5290 마감…삼성전자 4%대 급등",
-    "url": "https://www.etoday.co.kr/news/view/2663555"
+    "label": "MK — 코스피 마감, 5,173.41P (-2.21%↓) SK스퀘어, 삼성전기등 하락세",
+    "url": "https://www.mk.co.kr/news/stock/12240371"
    },
    {
-    "label": "MK — 코스피, 기관 1.4조 순매수에 2.72% 상승…현대차 15%대 급등",
-    "url": "https://www.mk.co.kr/news/stock/12239329"
+    "label": "News1 — 반도체에 발목 잡힌 코스피 2.2%↓…방산·자동차가 버텼다[시황종합]",
+    "url": "https://www.news1.kr/finance/market-exr/6395413"
    },
    {
-    "label": "Korea Economic TV (Yonhap Infomax) — [표] 투자자별 매매동향(21일)",
-    "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=AKR20261221123500008"
+    "label": "Ajunews — [마감시황] 美 반도체 수출규제에 삼전닉스 '휘청'…자동차·방산株만 웃었다",
+    "url": "https://www.ajunews.com/view/20261222153215777"
    },
    {
-    "label": "Chosunbiz — 원·달러 환율, 5.7원 내린 1332.4원",
-    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/21/G45AQPTNC5F3ZFUBSGPD2437DQ/"
+    "label": "Korea Economic TV (Yonhap Infomax) — [표] 투자자별 매매동향(22일)",
+    "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=AKR20261222138200008"
    },
    {
-    "label": "Newsis — 원·달러 환율, 5.7원 내린 1332.4원 마감",
-    "url": "https://www.newsis.com/view/NISX20261221_0003917892"
+    "label": "Daum Finance — 투자자별 매매동향 (2026-12-22)",
+    "url": "https://finance.daum.net/domestic/flow"
    },
    {
-    "label": "Daily Daily — 반도체·자동차 동반 강세...코스피 2.72% 상승 [마감시황]",
-    "url": "https://www.m-i.kr/news/articleView.html?idxno=2033640"
+    "label": "BOSOOP — 2026.12.22 코스피 장마감: 수출통제 법안에 장비주 급락, 한화에어로스페이스 강세",
+    "url": "https://www.bosoop.com/market/2026-12-22/"
    },
    {
-    "label": "ETNews — [ET특징주] 24일부터 '비대면 진료' 정식 시행…마크로젠 등 급등",
-    "url": "https://www.etnews.com/20261221000230"
+    "label": "KOSPIMAP — 오늘의 급등주·급락주 이유 (12월 22일 장 마감)",
+    "url": "https://kospimap.com/movers"
    },
    {
-    "label": "Mirae Asset Securities (Moneytoring) — 비대면진료·AI·로봇·보안 관련주 강세 지속",
-    "url": "https://www.moneytoring.ai/mv/2694258/document/VG9waWNEb2N1bWVudENhcmRUeXBlOjM4OTQzNzc="
+    "label": "Jinbago — 12월 22일 장마감 시황 정리: 코스피 -2.21% 마감",
+    "url": "https://jinbago.tistory.com/69"
    },
    {
-    "label": "MK — 코스닥 마감, 759.19P (1.64%↑) 레인보우로보틱스, 주성엔지니어링등 상승세",
-    "url": "https://www.mk.co.kr/news/stock/12239289"
+    "label": "Mulstock — 업종 등락률 (12.22 화 장 마감)",
+    "url": "https://mulstock.com/시장/업종/"
    },
    {
-    "label": "Etomato 증권통 — 코스피 업종별 등락 (2026.12.21 15:30)",
-    "url": "https://mobilestock.etomato.com/mobilestock/Market/MarketDomestic.aspx?tab=0&thm=0&web=1"
+    "label": "MOAJOO — 2026년 12월 22일 국내증시 마감",
+    "url": "https://moajoo.com/korea-market-20261222/"
    },
    {
-    "label": "Newsgloo — 국고채 3년 (12.21 마감)",
-    "url": "https://newsgloo.com/i/ktb3y"
+    "label": "Etoday — [급등락주 짚어보기] 비트맥스·AP위성 '상한가'…유상증자 앞둔 디티앤씨알오 下",
+    "url": "https://www.etoday.co.kr/news/view/2664203"
+   },
+   {
+    "label": "Yonhap — [특징주] 데스틴파워, 코스닥 입성 첫날 44% 상승(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261222045751008"
+   },
+   {
+    "label": "Yonhap — 코스피 약세 속 원/달러 환율 올라…1,330원대 후반",
+    "url": "https://www.yna.co.kr/view/AKR20261222141000002"
+   },
+   {
+    "label": "Etoday — [환율마감] 원·달러 나흘만 반등, 커스터디 매수세",
+    "url": "https://www.etoday.co.kr/news/view/2664129"
+   },
+   {
+    "label": "Yonhap Infomax (Ksure) — [외환-마감] 연말휴가에 거래량 줄고, 환율은 뛰고…6.90원↑",
+    "url": "https://ksureapi.einfomax.co.kr/v2/datafeed/ksure/fxview?id=20261222163454708"
+   },
+   {
+    "label": "Yonhap (KR) — 증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261222156051008"
+   },
+   {
+    "label": "Stockplus (Yonhap Infomax) — [채권-마감] 정부 성장률 전망·코스피 하락에 강세…3년물 3.475%",
+    "url": "https://newsroom.stockplus.com/news/16699606"
+   },
+   {
+    "label": "WAEDGE — 코스피 2.21% 급락… 외국인 13거래일 순매도 (VKOSPI·KOSPI200)",
+    "url": "https://news.waedge.ai/brief/kr.html"
+   },
+   {
+    "label": "Sohnmul — 코스피 야간선물 대시보드 12월 22일",
+    "url": "https://sonmul.co.kr/news/2026-12-22"
    }
   ]
  },
