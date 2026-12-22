@@ -618,3 +618,40 @@
 <style>#fdw-finre{margin-top:18px;padding:15px 16px;border:1px solid rgba(96,150,255,.30);border-radius:16px;background:rgba(11,42,91,.38);box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:10px}#fdw-finre h3{margin:0;font-size:15px;line-height:1.35;color:#eef4ff}#fdw-finre .fr-rows{display:flex;flex-direction:column;gap:10px}#fdw-finre .fr-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:13px;align-items:baseline}#fdw-finre .fr-name{color:#dbe7ff;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#fdw-finre .fr-amt{color:#fff;font-weight:700;white-space:nowrap}#fdw-finre .fr-bar{grid-column:1/-1;height:5px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}#fdw-finre .fr-bar i{display:block;height:100%;border-radius:999px;background:#4f8cff}#fdw-finre .fr-note{margin:0;font-size:11.5px;line-height:1.45;color:rgba(219,231,255,.75)}@media(min-width:921px){.hero-grid>div:first-child{display:flex;flex-direction:column;min-width:0}#fdw-finre{flex:1 1 0;min-height:0;overflow:hidden}}</style>
 <div id="fdw-finre"><h3 id="fdw-finre-title">금융·부동산 자금 흐름 · 공개 데이터</h3><div class="fr-rows" id="fdw-finre-rows"></div><p class="fr-note" id="fdw-finre-note">공개 Form D 데이터(data/meta.json) 기준 · 투자 추천이 아닙니다.</p></div>
 <script>(function(){var box=document.getElementById('fdw-finre');var left=document.querySelector('.hero-grid>div:first-child');if(box&&left)left.appendChild(box);var labels={'Other Real Estate':['Other Real Estate','기타 부동산'],'Commercial':['Commercial','상업용 부동산'],'Investing':['Investing','투자']};var data=null;function money(v){v=Number(v||0);if(v>=1e9)return '\u0024'+(v/1e9).toFixed(2)+'B';return '\u0024'+(v/1e6).toFixed(1)+'M';}function render(){var ko=(document.documentElement.lang||'').toLowerCase().indexOf('ko')===0;document.getElementById('fdw-finre-title').textContent=ko?'금융·부동산 자금 흐름 · 공개 데이터':'Finance & Real Estate Capital Flow · Public Data';document.getElementById('fdw-finre-note').textContent=ko?'공개 Form D 데이터(data/meta.json) 기준 · 투자 추천이 아닙니다.':'Based on public Form D data (data/meta.json). Not investment advice.';var rows=document.getElementById('fdw-finre-rows');rows.innerHTML='';if(!data)return;var max=1;data.forEach(function(d){max=Math.max(max,Number(d.capital||0));});data.forEach(function(d){var pct=Math.max(4,Math.round(Number(d.capital||0)/max*100));var row=document.createElement('div');row.className='fr-row';row.innerHTML='<span class="fr-name"></span><span class="fr-amt"></span><span class="fr-bar"><i style="width:'+pct+'%"></i></span>';row.children[0].textContent=labels[d.label][ko?1:0]+' · '+d.count+(ko?'건':' filings');row.children[1].textContent=money(d.capital);rows.appendChild(row);});}fetch('data/meta.json').then(function(r){return r.json();}).then(function(m){var list=((m&&m.stats&&m.stats.by_industry)||(m&&m.by_industry)||[]);data=Object.keys(labels).map(function(n){return list.filter(function(d){return d.label===n;})[0];}).filter(Boolean);render();}).catch(function(){render();});new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render();})();</script>
+<!-- Cryptocurrency menu: AI trading terminal 안내 (공개 링크 준비 중) -->
+<style>
+.crypto-modal-overlay{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.55)}
+.crypto-modal-overlay.open{display:flex}
+.crypto-modal-card{width:100%;max-width:520px;background:#fff;color:#111;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.35);line-height:1.6}
+.crypto-modal-card h2{margin:8px 0;font-size:22px}
+.crypto-modal-card p{margin:8px 0}
+.crypto-modal-badge{display:inline-block;padding:3px 10px;border-radius:999px;background:#f59e0b;color:#111;font-size:12px;font-weight:700}
+.crypto-modal-close{float:right;border:0;background:transparent;font-size:22px;line-height:1;cursor:pointer;color:inherit;padding:2px 6px}
+@media(prefers-color-scheme:dark){.crypto-modal-card{background:#17181c;color:#f5f5f5;border:1px solid rgba(255,255,255,.16)}}
+</style>
+<script>
+(function(){
+var overlay=document.createElement('div');
+overlay.className='crypto-modal-overlay';
+overlay.id='crypto-modal';
+overlay.setAttribute('role','dialog');
+overlay.setAttribute('aria-modal','true');
+overlay.innerHTML='<div class="crypto-modal-card"><button type="button" class="crypto-modal-close" aria-label="Close">&times;</button><span class="crypto-modal-badge" id="crypto-modal-badge"></span><h2 id="crypto-modal-title"></h2><p id="crypto-modal-desc"></p><p id="crypto-modal-note"></p></div>';
+document.body.appendChild(overlay);
+function render(){
+var ko=(document.documentElement.lang||'').toLowerCase().indexOf('ko')===0;
+document.getElementById('crypto-modal-badge').textContent=ko?'준비 중':'Coming soon';
+document.getElementById('crypto-modal-title').textContent=ko?'AI 트레이딩 터미널':'AI Trading Terminal';
+document.getElementById('crypto-modal-desc').textContent=ko?'AI 에이전트가 암호화폐 시장을 분석하고 모의거래로 전략을 검증하는 터미널입니다. 실제 자금으로 거래하지 않으며, 전략의 성과를 안전하게 확인할 수 있는 공간으로 준비하고 있습니다.':'A terminal where an AI agent analyzes crypto markets and validates strategies with mock trading, without using real funds.';
+document.getElementById('crypto-modal-note').textContent=ko?'공개 링크는 아직 준비 중입니다. 공개되면 이 메뉴에서 바로 연결됩니다.':'The public link is not ready yet. This menu will connect directly once it opens.';
+}
+function open(ev){if(ev)ev.preventDefault();render();overlay.classList.add('open');}
+function close(){overlay.classList.remove('open');}
+overlay.addEventListener('click',function(ev){if(ev.target===overlay||ev.target.classList.contains('crypto-modal-close'))close();});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')close();});
+var top=document.getElementById('top20-btn');
+if(top&&!document.getElementById('crypto-btn')){var b=document.createElement('button');b.type='button';b.id='crypto-btn';b.className='btn ghost monitor-btn';b.textContent='\u20BF Cryptocurrency';b.setAttribute('aria-haspopup','dialog');b.addEventListener('click',open);top.after(b);}
+var nav=document.getElementById('nav-t20');
+if(nav&&!document.getElementById('crypto-nav')){var a=document.createElement('a');a.id='crypto-nav';a.href='#cryptocurrency';a.textContent='Cryptocurrency';a.setAttribute('aria-haspopup','dialog');a.addEventListener('click',open);nav.after(a);}
+})();
+</script>
