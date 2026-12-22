@@ -386,3 +386,32 @@ if(dash&&dash.parentNode)dash.parentNode.insertBefore(sec,dash.nextSibling);else
 window.dispatchEvent(new Event('resize'));
 });
 </script>
+<!-- Premium coin price rows + live social via HN/Stocktwits -->
+<style>
+#priceSection{padding-top:12px}#priceSection .panel{background:linear-gradient(180deg,#0c0c0e,#070708);border-color:#2e2a26;border-radius:18px;padding:18px}
+#coins{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px}
+.coin{display:grid!important;grid-template-columns:78px 1fr 128px;align-items:center;gap:14px;background:linear-gradient(135deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:14px 16px;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.coin>div:first-child b{font-size:19px;letter-spacing:.02em}.coin>div:first-child small{color:#8b8b93;font-size:11px;letter-spacing:.08em}
+.coin>div:last-child{text-align:right;font-variant-numeric:tabular-nums}.coin>div:last-child b{font-size:17px}.coin>div:last-child small{font-size:12px;font-weight:700}
+.coinMid{min-width:0}.coinMid svg{width:100%;height:46px;display:block}.coinMeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.coinMeta span{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:3px 8px;font-size:11px;color:#c9c9cf;font-variant-numeric:tabular-nums}.coinMeta b{color:#fdba74}.coinMeta .blue{color:#7dd3fc}
+@media(max-width:560px){.coin{grid-template-columns:62px 1fr 104px;gap:10px;padding:12px}.coin>div:last-child b{font-size:14px}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var SYMS=['BTC','ETH','SOL','XRP','DOGE','ADA'];
+function fmt(n){return n>=100?'$'+n.toLocaleString('en-US',{maximumFractionDigits:0}):'$'+n.toFixed(n>=1?2:4);}
+function premiumSpark(c,up){var mn=Math.min.apply(null,c),mx=Math.max.apply(null,c),rg=(mx-mn)||1;var pts=c.map(function(v,i){return [i/(c.length-1)*100,38-(v-mn)/rg*32];});var line=pts.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1);}).join(' ');var area='0,42 '+line+' 100,42';var col=up?'#34d399':'#fb7185';return '<svg viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true"><polygon fill="'+col+'" opacity="0.14" points="'+area+'"/><polyline fill="none" stroke="'+col+'" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="'+line+'"/></svg>';}
+function upgrade(){document.querySelectorAll('#coins .coin').forEach(function(row,i){var mid=row.querySelector('.coinMid');if(mid&&mid.classList.contains('premium'))return;var sym=SYMS[i];if(!sym)return;if(!mid){mid=document.createElement('div');mid.className='coinMid';row.insertBefore(mid,row.children[1]||null);}mid.classList.add('premium');
+Promise.all([fetch('https://api.binance.com/api/v3/klines?symbol='+sym+'USDT&interval=1h&limit=24').then(function(r){return r.json();}),fetch('https://api.binance.com/api/v3/ticker/24hr?symbol='+sym+'USDT').then(function(r){return r.json();})]).then(function(res){var closes=res[0].map(function(k){return parseFloat(k[4]);});var t=res[1],ch=parseFloat(t.priceChangePercent);var a=Math.max(2,Math.min(98,Math.round(50+ch*8))),o=Math.max(2,Math.min(98,Math.round(50-ch*8)));var vol=parseFloat(t.quoteVolume);var vt=vol>=1e9?'$'+(vol/1e9).toFixed(2)+'B':vol>=1e6?'$'+(vol/1e6).toFixed(1)+'M':'$'+vol.toFixed(0);
+mid.innerHTML=premiumSpark(closes,ch>=0)+'<div class="coinMeta"><span>H '+fmt(parseFloat(t.highPrice))+'</span><span>L '+fmt(parseFloat(t.lowPrice))+'</span><span>Vol '+vt+'</span><span><b>ASTRA '+a+'</b></span><span class="blue">ORION '+o+'</span></div>';}).catch(function(){mid.classList.remove('premium');});});}
+upgrade();setInterval(upgrade,2500);
+/* Live professional social: Hacker News Algolia (CORS-friendly) + Stocktwits retry */
+function esc(t){var d=document.createElement('div');d.textContent=t||'';return d.innerHTML;}
+function bad(t){return /giveaway|free crypto|double your|guaranteed|100x|airdrop claim|casino/i.test(t||'');}
+var items=[];
+Promise.allSettled([
+fetch('https://hn.algolia.com/api/v1/search_by_date?query=bitcoin%20OR%20ethereum%20OR%20crypto&tags=story&hitsPerPage=30').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){(j.hits||[]).forEach(function(h){if(!h.title||bad(h.title)||(h.points||0)<15)return;items.push({src:'Hacker News · '+h.points+' points',when:new Date(h.created_at).toLocaleString(),title:h.title,body:'Professional discussion thread — read comments critically; sentiment is not research.',url:h.url||('https://news.ycombinator.com/item?id='+h.objectID)});});}),
+fetch('https://api.stocktwits.com/api/2/streams/symbol/BTC.X.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){(j.messages||[]).forEach(function(m){if(bad(m.body)||m.body.length<80)return;items.push({src:'Stocktwits BTC.X · @'+m.user.username,when:new Date(m.created_at).toLocaleString(),title:'BTC.X post',body:m.body.slice(0,240),url:'https://stocktwits.com/symbol/BTC.X'});});})
+]).then(function(){if(!items.length)return;var html=items.slice(0,6).map(function(it){return '<article class="socialCard"><small>'+esc(it.src)+' · '+esc(it.when)+'</small><p><b>'+esc(it.title)+'</b></p><p>'+esc(it.body)+'</p><p><a href="'+it.url+'" target="_blank" rel="noopener">Open source</a></p></article>';}).join('');['socialGridEn','socialGridKo'].forEach(function(id){var el=document.getElementById(id);if(el)el.innerHTML=html;});var now=new Date().toLocaleString();var a=document.getElementById('socialStatusEn'),b=document.getElementById('socialStatusKo');if(a)a.textContent='Live professional posts fetched '+now+' via public APIs (Hacker News / Stocktwits; Reddit & X links below). Filtered for substance; social sentiment is not research.';if(b)b.textContent='공개 API(Hacker News / Stocktwits; Reddit·X는 아래 링크)로 '+now+'에 실시간 전문 글을 가져왔습니다. 실질적인 글만 골랐으며 소셜 심리는 리서치가 아닙니다.';});
+});
+</script>
