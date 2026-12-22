@@ -500,3 +500,23 @@ document.addEventListener('DOMContentLoaded',function(){var dup=document.getElem
 </script>
 
 <style id="cryptoTwoColFill">#vortexWrap{overflow:visible!important}#vortexRight{position:sticky!important;top:8px!important;align-self:start!important;height:min(760px,calc(100vh - 16px))!important;min-height:420px!important;border-radius:0 14px 14px 0!important}@media(max-width:980px){#agentEval .optRow{grid-template-columns:58px minmax(0,1fr) 38px!important}#agentEval .optLegend{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important;font-size:11px!important}}</style>
+
+<style id="portfolioOneCell">
+.bottom{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important;padding:0 18px 16px!important}
+.bottom>.panel{min-height:0!important;width:100%!important}
+.pfPanel{display:grid!important;grid-template-columns:minmax(210px,.75fr) minmax(0,2.25fr)!important;grid-template-areas:"head rules" "total rules" "pnl rules" "reset rules" "pos pos"!important;column-gap:18px!important;row-gap:4px!important;align-items:start!important;padding:14px!important}
+.pfPanel>h2{grid-area:head;margin:0!important}
+.pfPanel>#total{grid-area:total;line-height:1.1!important}
+.pfPanel>#pnl{grid-area:pnl;margin:0!important}
+.pfPanel>#reset{grid-area:reset;justify-self:start;margin-top:6px!important}
+.pfPanel>#positions{grid-area:pos;margin:8px 0 0!important;padding-top:8px!important;border-top:1px solid #1f1f1f!important;font-size:13px!important;line-height:1.5!important}
+.pfPanel>.pfRules{grid-area:rules;margin:0!important;padding:0!important;border:0!important;min-width:0!important}
+.pfRules .fillGrid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
+.pfRules .fillGrid>*{min-width:0!important;height:100%!important;margin:0!important}
+.pfRules h3{margin:0 0 8px!important}
+.bottom .log{max-height:190px!important}
+@media(max-width:980px){.bottom{padding:0 8px 12px!important}.pfPanel{grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"head reset" "total total" "pnl pnl" "rules rules" "pos pos"!important;column-gap:10px!important;padding:12px!important}.pfPanel>#reset{justify-self:end;margin-top:0!important}.pfPanel>#total{font-size:32px!important}.pfRules{margin-top:10px!important}.pfRules .fillGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.bottom>.panel');if(!p)return;p.classList.add('pfPanel');var r=p.querySelector('.fillBox');if(r)r.classList.add('pfRules');});
+</script>
