@@ -463,3 +463,19 @@ function sync(){var ko=document.body.classList.contains('lang-ko');topBtn.textCo
 topBtn.addEventListener('click',function(){var bottom=document.getElementById('langToggle');if(bottom)bottom.click();sync();});
 new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});sync();});
 </script>
+<!-- Table layout reorder: purple toggle, summary, prices, index/3D, debate, portfolio, news/social, guides -->
+<style>
+body{display:flex;flex-direction:column}header{position:static}.topbar,#dashFill,#priceSection,main,.bottom,.content,.guide{width:100%;margin:0 auto}main{padding-top:12px}.content,.guide{padding-top:12px}.panel,.dashCard{border-radius:14px}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){setTimeout(function(){
+var order=[];function add(el){if(el&&order.indexOf(el)<0)order.push(el);}
+add(document.getElementById('topLangBar'));add(document.querySelector('header'));add(document.getElementById('perspectiveBar'));add(document.querySelector('.topbar'));add(document.getElementById('dashFill'));add(document.getElementById('priceSection'));add(document.querySelector('main'));add(document.querySelector('.bottom'));
+var sections=[].slice.call(document.querySelectorAll('section.content,section.guide,#guide'));
+var news=sections.filter(function(s){return /Hot News|Reddit Crypto|Volatility & Fear|Macro & Financial|Crypto Experts|Crypto Social|핫뉴스|레딧|공포지수|경제금융|고수들|소셜/.test(s.textContent);});
+var guides=sections.filter(function(s){return news.indexOf(s)<0;});
+news.forEach(add);guides.forEach(add);add(document.querySelector('footer'));
+order.forEach(function(el){document.body.appendChild(el);});
+window.dispatchEvent(new Event('resize'));
+},300);});
+</script>
