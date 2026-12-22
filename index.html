@@ -658,7 +658,7 @@ if(nav&&!document.getElementById('crypto-nav')){var a=document.createElement('a'
 <!-- Cryptocurrency menu: AI 트레이딩 터미널 공개 링크로 바로 연결 (새 탭) -->
 <script>
 (function(){
-var url='https://muse.ai/peer/accept?preview=space&pv=Q5qeHQGFF1CG5rg1fsNPsvf65H-JngOeH59Zu7XlhQTPtTqB_o5AFtWsBFQW-xLbE4ftmrCLangM0Vg3np8NBo_85JqYlM43OEQOj8o2q2Z3eN4rg2e79n_BGkKJHip4td4cMYkQdoWymQh_5KsSsU6aB4RjpaToczdn#pc1.Cv4CCAIQi5CAspSz2gIaEK59-sL1pk4VkQR5OqLosTAiEIWjHL4GNUsQvaQyBA4xPZEqIAkC1V1-QHBtHLKY_QctL3KBqsMzubCaVZZgyeygYLUJMIKqqfmpNDior9uZrDRCIG4kL52IINkweUbVazi5cmN8-f1NBs-ggN59pKcJ4vJ8ShAuQaXmJyzmOozfel75SCaeUiC69HogYRZ-LHvflcIdrDEMpig1Rg8dYnERlwo6zhGRBFpXChZTbG9iYmllcyBTbG9iYmllcyBDaG9pEgRNdXNlIjcKIPnMJoJxFJFHeXLx9gBi7DywiSYNeI9PnYwd88OlC_xXEgppbWFnZS9qcGVnGNowIIABKIABYgpzcGFjZV9vbmx5cmIKXAoQC-bg7gXqSvWklmlauVoHmRImQUkg7JeQ7J207KCE7Yq4IO2KuOugiOydtOuUqSDthLDrr7jrhJAaIHjgk2WDxAHMdYHPskPaJPurOCkIbkxJ2rrJzTeQMpXoEAIYARJAxjUJ_2vBTyfvko8ZccrDpZztV5r7Wwx6XDB3N4jGoHda-RFONlKbjW1xyEi33Bx5A_3WgcKVKXHjOhgo4xymBQ';
+var url='crypto.html?v=20261223';
 function linkify(el){
 if(!el)return;
 var a=document.createElement('a');
@@ -684,4 +684,8 @@ linkify(document.getElementById('crypto-nav'));
 (function(){
 ['crypto-btn','crypto-nav'].forEach(function(id){var el=document.getElementById(id);if(el){el.href='crypto.html';el.removeAttribute('target');el.removeAttribute('rel');}});
 })();
+</script>
+<!-- Cryptocurrency 버튼 캐시 방지: crypto.html?v=20261223 -->
+<script>
+(function(){['crypto-btn','crypto-nav'].forEach(function(id){var el=document.getElementById(id);if(el){el.href='crypto.html?v=20261223';el.removeAttribute('target');el.removeAttribute('rel');}});})();
 </script>
