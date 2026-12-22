@@ -651,7 +651,7 @@ overlay.addEventListener('click',function(ev){if(ev.target===overlay||ev.target.
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')close();});
 var top=document.getElementById('top20-btn');
 if(top&&!document.getElementById('crypto-btn')){var b=document.createElement('button');b.type='button';b.id='crypto-btn';b.className='btn ghost monitor-btn';b.textContent='\u20BF Cryptocurrency';b.setAttribute('aria-haspopup','dialog');b.addEventListener('click',open);top.after(b);}
-var nav=document.getElementById('nav-t20');
+var nav=document.querySelector('.nav-t20');
 if(nav&&!document.getElementById('crypto-nav')){var a=document.createElement('a');a.id='crypto-nav';a.href='#cryptocurrency';a.textContent='Cryptocurrency';a.setAttribute('aria-haspopup','dialog');a.addEventListener('click',open);nav.after(a);}
 })();
 </script>
