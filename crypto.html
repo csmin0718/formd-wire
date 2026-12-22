@@ -440,3 +440,6 @@ if(koEl)koEl.textContent='내일 공부 초점 ('+time+'): '+best.s+'의 옵션�
 refresh();setInterval(refresh,5000);window.dispatchEvent(new Event('resize'));
 });
 </script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){function fix(){var prices=[].slice.call(document.querySelectorAll('#coins .coin')).map(function(r){var b=r.querySelector('div:last-child b');return b?b.textContent:'';});['optRowsEn','optRowsKo'].forEach(function(id){var el=document.getElementById(id);if(!el)return;[].slice.call(el.querySelectorAll('.optRow')).forEach(function(row,i){var sm=row.querySelector('b small');if(sm&&prices[i])sm.textContent=prices[i];});});}setInterval(fix,1000);fix();});
+</script>
