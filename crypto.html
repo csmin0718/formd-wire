@@ -302,3 +302,34 @@ applyLang();new MutationObserver(applyLang).observe(document.body,{attributes:tr
 setInterval(function(){if(document.body.classList.contains('lang-ko'))return;['phase','centerPhase'].forEach(function(id){var el=document.getElementById(id);if(el&&phaseMap[el.textContent])el.textContent=phaseMap[el.textContent];});},1000);
 });
 </script>
+<!-- Vortex panel renewal: left ASTRA/ORION live evaluation, right 3D graphic -->
+<style>
+#vortexWrap{display:grid!important;grid-template-columns:1fr 1fr;gap:0;padding:0!important;min-height:0!important;background:#050505}
+#agentEval{padding:14px;border-right:1px solid #262626;line-height:1.6;min-width:0}#agentEval h2{font-size:16px;color:#fff;margin:0 0 8px}.evalRow{display:grid;grid-template-columns:52px 1fr 44px;gap:8px;align-items:center;margin:7px 0;font-size:13px}.scoreBar{height:10px;background:#222;border-radius:999px;overflow:hidden}.scoreBar i{display:block;height:100%;background:#f97316}.scoreBar.blue i{background:#38bdf8}.verdict{background:#160b02;border:1px solid #c2410c;border-radius:10px;padding:10px;margin-top:10px;font-size:14px}
+#vortexRight{position:relative;min-height:420px;overflow:hidden;background:radial-gradient(circle at 50% 45%,#1a0e02 0,#000 58%)}
+@media(max-width:980px){#vortexWrap{grid-template-columns:1fr}#agentEval{border-right:0;border-bottom:1px solid #262626}#vortexRight{min-height:360px}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var wrap=document.getElementById('vortexWrap');if(!wrap||document.getElementById('agentEval'))return;
+var left=document.createElement('div');left.id='agentEval';
+left.innerHTML='<div class="lang-en"><h2>ASTRA vs ORION — Live Evaluation</h2><p style="color:#a3a3a3;font-size:13px">Scores from live 24h moves (Binance public API). ASTRA rewards sustained uptrends; ORION rewards oversold mean-reversion setups. Scores are a teaching lens, not signals.</p><h3 style="color:#fdba74">ASTRA · Trend score</h3><div id="astraScoresEn"></div><p id="astraOpEn"></p><h3 style="color:#7dd3fc">ORION · Mean-reversion score</h3><div id="orionScoresEn"></div><p id="orionOpEn"></p><div class="verdict" id="verdictEn"></div></div><div class="lang-ko"><h2>ASTRA vs ORION — 실시간 평가</h2><p style="color:#a3a3a3;font-size:13px">실시간 24시간 변동(Binance 공개 API) 기반 점수입니다. ASTRA는 지속 상승 추세에, ORION은 과매도 평균회귀 셋업에 점수를 줍니다. 점수는 신호가 아닌 학습용 렌즈입니다.</p><h3 style="color:#fdba74">ASTRA · 추세 점수</h3><div id="astraScoresKo"></div><p id="astraOpKo"></p><h3 style="color:#7dd3fc">ORION · 평균회귀 점수</h3><div id="orionScoresKo"></div><p id="orionOpKo"></p><div class="verdict" id="verdictKo"></div></div>';
+var right=document.createElement('div');right.id='vortexRight';
+var moving=[].slice.call(wrap.children);wrap.appendChild(left);wrap.appendChild(right);moving.forEach(function(el){right.appendChild(el);});
+window.dispatchEvent(new Event('resize'));
+function clamp(n){return Math.max(2,Math.min(98,Math.round(n)));}
+function rows(data,fn,blue){return data.map(function(d){var sc=clamp(fn(d.ch));return '<div class="evalRow"><b>'+d.s+'</b><div class="scoreBar'+(blue?' blue':'')+'"><i style="width:'+sc+'%"></i></div><span>'+sc+'</span></div>';}).join('');}
+function refresh(){var els=[].slice.call(document.querySelectorAll('#coins .coin'));var data=els.map(function(r){var t=r.innerText.replace(/\s+/g,' ');var m=t.match(/^(BTC|ETH|SOL|XRP|DOGE|ADA).*?([+-]?[0-9.]+)%/);var p=t.match(/\$[0-9,.]+/);return m?{s:m[1],ch:parseFloat(m[2]),price:p?p[0]:''}:null;}).filter(Boolean);if(!data.length)return;
+var astra=function(ch){return 50+ch*8;},orion=function(ch){return 50-ch*8;};
+['En','Ko'].forEach(function(sfx){var a=document.getElementById('astraScores'+sfx),o=document.getElementById('orionScores'+sfx);if(a)a.innerHTML=rows(data,astra,false);if(o)o.innerHTML=rows(data,orion,true);});
+var avg=data.reduce(function(x,d){return x+d.ch},0)/data.length;var best=data.slice().sort(function(a,b){return b.ch-a.ch})[0],worst=data.slice().sort(function(a,b){return a.ch-b.ch})[0];var time=new Date().toLocaleTimeString();
+var set=function(id,t){var el=document.getElementById(id);if(el)el.textContent=t;};
+set('astraOpEn','ASTRA ('+time+'): strongest trend is '+best.s+' ('+(best.ch>=0?'+':'')+best.ch.toFixed(2)+'%, '+best.price+'). '+(avg>=0?'Breadth supports trend-following, but chasing after the move raises risk.':'Breadth is weak; trend rules say stand aside rather than force trades.'));
+set('astraOpKo','ASTRA ('+time+'): 가장 강한 추세는 '+best.s+' ('+(best.ch>=0?'+':'')+best.ch.toFixed(2)+'%, '+best.price+')입니다. '+(avg>=0?'시장 폭은 추세추종을 지지하지만, 움직임 뒤 추격하면 위험이 커집니다.':'시장 폭이 약합니다. 추세 규칙은 억지 거래보다 관망을 말합니다.'));
+set('orionOpEn','ORION ('+time+'): most stretched down is '+worst.s+' ('+worst.ch.toFixed(2)+'%, '+worst.price+'). '+(worst.ch<=-2?'Oversold bounce is possible, not promised — falling knives stay sharp.':'No extreme dislocation; mean reversion has little edge here.'));
+set('orionOpKo','ORION ('+time+'): 가장 눌린 코인은 '+worst.s+' ('+worst.ch.toFixed(2)+'%, '+worst.price+')입니다. '+(worst.ch<=-2?'과매도 반등은 가능하지만 약속된 것은 아닙니다. 떨어지는 칼은 여전히 날카롭습니다.':'극단적 괴리가 없어 평균회귀 우위가 작습니다.'));
+set('verdictEn','Joint verdict: '+(Math.abs(avg)<1?'agents disagree / market is undecided — waiting is a position.':avg>0?'trend leads, but risk-first sizing still applies.':'defense leads — protect paper capital, spot only, no leverage.')+' Slow down, spot only, risk first. No profit guaranteed. Not investment advice.');
+set('verdictKo','공동 평가: '+(Math.abs(avg)<1?'의견이 갈리고 시장이 결정하지 못했습니다 — 기다림도 포지션입니다.':avg>0?'추세가 앞서지만 리스크 먼저 비중 규칙은 그대로입니다.':'방어가 앞섭니다 — 모의자본을 지키고, 현물만, 레버리지 없이.')+' 천천히, 현물만, 리스크 먼저. 수익 보장 없음. Not investment advice.');}
+refresh();setInterval(refresh,5000);
+});
+</script>
