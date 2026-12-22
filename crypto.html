@@ -479,3 +479,6 @@ order.forEach(function(el){document.body.appendChild(el);});
 window.dispatchEvent(new Event('resize'));
 },300);});
 </script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){setTimeout(function(){var first=document.querySelector('section.content');if(!first)return;var wrap=document.createElement('section');wrap.className='content';wrap.id='newsSocialSection';var keys=['Hot News','Reddit Crypto','Volatility & Fear','Macro & Financial','Crypto Experts','Crypto Social'];var panels=[].slice.call(document.querySelectorAll('section.content .panel'));keys.forEach(function(k){panels.forEach(function(p){if(p.textContent.indexOf(k)>=0&&wrap.contains(p)===false)wrap.appendChild(p);});});if(wrap.children.length)first.parentNode.insertBefore(wrap,first);},600);});
+</script>
