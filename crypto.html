@@ -449,3 +449,17 @@ document.addEventListener('DOMContentLoaded',function(){function fix(){var price
 <script>
 document.addEventListener('DOMContentLoaded',function(){function fix(){var prices=[].slice.call(document.querySelectorAll('#coins .coin')).map(function(r){var last=r.children[r.children.length-1];var b=last?last.querySelector('b'):null;return b?b.textContent:'';});['optRowsEn','optRowsKo'].forEach(function(id){var el=document.getElementById(id);if(!el)return;[].slice.call(el.querySelectorAll('.optRow')).forEach(function(row,i){var sm=row.querySelector('b small');if(sm){var sp=document.createElement('span');sp.className='optPrice';sp.style.cssText='display:block;color:#8b8b93;font-size:11px;font-weight:400';sm.replaceWith(sp);}var p=row.querySelector('.optPrice');if(p&&prices[i])p.textContent=prices[i];});});}setInterval(fix,400);fix();});
 </script>
+<!-- Top purple EN/KO toggle, synced with bottom button -->
+<style>
+#topLangBar{position:sticky;top:0;z-index:60;display:flex;justify-content:flex-end;align-items:center;gap:10px;padding:10px 18px;background:linear-gradient(90deg,#2e1065,#581c87);border-bottom:2px solid #a855f7}
+#topLangBar span{color:#e9d5ff;font-size:13px;font-weight:700}
+#topLangToggle{background:#7c3aed;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 20px;font-size:15px;font-weight:800;cursor:pointer;box-shadow:0 6px 18px rgba(124,58,237,.55)}
+#topLangToggle:hover,#topLangToggle:focus{background:#6d28d9}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){if(document.getElementById('topLangBar'))return;var bar=document.createElement('div');bar.id='topLangBar';bar.innerHTML='<span>EN / 한국어</span><button id="topLangToggle" type="button">한국어로 보기</button>';document.body.insertBefore(bar,document.body.firstChild);
+var topBtn=document.getElementById('topLangToggle');
+function sync(){var ko=document.body.classList.contains('lang-ko');topBtn.textContent=ko?'View in English':'한국어로 보기';}
+topBtn.addEventListener('click',function(){var bottom=document.getElementById('langToggle');if(bottom)bottom.click();sync();});
+new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});sync();});
+</script>
