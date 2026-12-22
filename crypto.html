@@ -531,3 +531,25 @@ document.addEventListener('DOMContentLoaded',function(){var p=document.querySele
 
 <style id="portfolioScreenshotLayout2">.pfPanel{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"head reset" "total total" "pnl pnl" "rules rules" "pos pos"!important;column-gap:10px!important;row-gap:8px!important;align-items:start!important}.pfPanel>h2{grid-area:head!important;margin:0!important;align-self:center!important}.pfPanel>#reset{grid-area:reset!important;justify-self:end!important;align-self:center!important;margin:0!important;white-space:normal!important;text-align:center!important}.pfPanel>#total{grid-area:total!important}.pfPanel>#pnl{grid-area:pnl!important;margin:0!important}.pfPanel>.pfRules{grid-area:rules!important;margin:0!important;padding:0!important;border:0!important;min-width:0!important}.pfPanel>#positions{grid-area:pos!important;margin:0!important}.pfRules .fillGrid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}.pfRules .fillGrid>*{min-width:0!important;height:auto!important;margin:0!important}</style>
 <script>(function(){function fix(){var t=document.getElementById('total');if(!t||!t.parentElement)return;var p=t.parentElement;p.classList.add('pfPanel');var h=p.querySelector('h2');if(h)h.textContent='Paper Portfolio Total';var r=document.getElementById('reset');if(r){r.textContent='Reset paper funds to $10,000';if(r.parentElement!==p)p.appendChild(r);}var rules=p.querySelector('.pfRules');if(!rules){var all=document.querySelectorAll('.pfRules');if(all.length){rules=all[0];p.appendChild(rules);}}var pos=document.getElementById('positions');if(pos&&pos.parentElement!==p)p.appendChild(pos);}fix();document.addEventListener('DOMContentLoaded',fix);setInterval(fix,1000);})();</script>
+
+<style id="desktopResponsive20261223">
+@media(min-width:981px){
+header{padding-left:24px!important;padding-right:24px!important}
+.topbar{grid-template-columns:repeat(4,minmax(0,1fr))!important;padding:12px 24px!important}
+main{grid-template-columns:minmax(0,1fr) 380px!important;gap:14px!important;padding:0 24px 14px!important;max-width:none!important}
+#vortexWrap{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)!important;min-height:560px!important}
+.bottom{grid-template-columns:minmax(0,760px) minmax(0,1fr)!important;gap:14px!important;padding:0 24px 24px!important;align-items:start!important}
+.bottom>.panel{width:auto!important}
+.pfPanel{grid-template-columns:max-content max-content minmax(0,1fr)!important;grid-template-areas:"head reset reset" "total total total" "pnl pnl pnl" "rules rules rules" "loss loss loss" "cash cash cash" "pos pos pos"!important;column-gap:16px!important;row-gap:10px!important;align-items:center!important;padding:22px 24px!important}
+.pfPanel>h2{grid-area:head!important;font-size:22px!important;white-space:nowrap!important}
+.pfPanel>#reset{grid-area:reset!important;justify-self:start!important;align-self:center!important;margin:0!important;white-space:nowrap!important}
+.pfPanel>#total{grid-area:total!important;font-size:48px!important;line-height:1.05!important}
+.pfPanel>#pnl{grid-area:pnl!important;font-size:18px!important}
+.pfPanel>.pfRules{grid-area:rules!important;margin:6px 0 0!important;width:100%!important}
+.pfRules.fillGrid,.pfRules .fillGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.pfPanel>.pfLoss{grid-area:loss!important}
+.pfPanel>.pfCash{grid-area:cash!important}
+.pfPanel>#positions{grid-area:pos!important}
+.bottom .log{max-height:none!important}
+}
+</style>
