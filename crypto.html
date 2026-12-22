@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 트레이딩 터미널 — Cryptocurrency</title>
+<meta name="description" content="AI 에이전트 모의거래 터미널. 실제 주문 없음. Not investment advice.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#000;color:#e8e8e8;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+a{color:#fb923c}header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #262626;background:#050505;position:sticky;top:0;z-index:5}
+h1{font-size:20px;margin:0}h1 span{color:#f97316}.badges{display:flex;gap:8px;flex-wrap:wrap}.badge{border:1px solid #444;border-radius:999px;padding:4px 10px;font-size:12px}.badge.orange{background:#c2410c;border-color:#c2410c;color:#fff;font-weight:700}
+.topbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;padding:12px 18px}.stat{background:#0b0b0b;border:1px solid #262626;border-radius:12px;padding:10px 12px}.stat small{color:#9ca3af;display:block;letter-spacing:.08em}.stat b{font-size:18px}.up{color:#4ade80}.down{color:#f87171}
+main{display:grid;grid-template-columns:280px 1fr 320px;gap:12px;padding:0 18px 18px}@media(max-width:980px){main{grid-template-columns:1fr}}
+.panel{background:#070707;border:1px solid #262626;border-radius:14px;padding:14px;min-height:120px}.panel h2{font-size:14px;margin:0 0 10px;letter-spacing:.06em;color:#d4d4d4}
+#vortexWrap{position:relative;min-height:520px;overflow:hidden;background:radial-gradient(circle at 50% 45%,#1a0e02 0,#000 55%)}#vortex{position:absolute;inset:0;width:100%;height:100%}.centerLabel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-align:center}.centerLabel b{font-size:28px}.centerLabel small{color:#a3a3a3}
+.coin{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #1f1f1f}.coin:last-child{border:0}.coin small{color:#9ca3af;display:block}
+.msg{border-left:3px solid #f97316;background:#0d0d0d;border-radius:8px;padding:9px 10px;margin:0 0 9px;line-height:1.5;font-size:14px}.msg.orion{border-color:#38bdf8}.msg b{color:#fdba74}.msg.orion b{color:#7dd3fc}.msg time{color:#737373;font-size:11px;display:block}
+.bottom{display:grid;grid-template-columns:320px 1fr;gap:12px;padding:0 18px 22px}@media(max-width:980px){.bottom{grid-template-columns:1fr}}
+#total{font-size:34px;font-weight:800}.log{max-height:260px;overflow:auto;font-size:13px;line-height:1.7}.log div{border-bottom:1px solid #1c1c1c;padding:5px 0}button{background:#c2410c;color:#fff;border:0;border-radius:9px;padding:9px 14px;font-weight:700;cursor:pointer}button:hover{background:#9a3412}
+footer{padding:16px 18px 30px;color:#a3a3a3;border-top:1px solid #262626;line-height:1.6;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>₿ AI 트레이딩 터미널 <span>Cryptocurrency</span></h1>
+<div class="badges"><span class="badge orange">모의거래 $10,000</span><span class="badge">실제 주문 없음</span><span class="badge">로그인 불필요</span><span class="badge">Not investment advice</span><a class="badge" href="index.html">← FormD Wire</a></div>
+</header>
+<section class="topbar" aria-label="상태">
+<div class="stat"><small>CHECKS</small><b id="checks">0 / 12</b></div>
+<div class="stat"><small>PHASE</small><b id="phase">시장 스캔</b></div>
+<div class="stat"><small>시장 심리</small><b id="sentiment">—</b></div>
+<div class="stat"><small>가격 업데이트</small><b id="updated">연결 중…</b></div>
+<div class="stat"><small>리스크 규칙</small><b>손절 -3% · 익절 +5%</b></div>
+</section>
+<main>
+<section class="panel"><h2>코인 실시간 가격 (공개 API · Binance)</h2><div id="coins">가격을 불러오는 중…</div><p style="color:#737373;font-size:12px;line-height:1.6">가격은 공개 API에서 가져오며 지연·오류가 있을 수 있습니다. 이 페이지는 어떤 거래소에도 주문을 보내지 않습니다.</p></section>
+<section class="panel" id="vortexWrap"><canvas id="vortex" aria-label="입자 소용돌이 동적 그래프"></canvas><div class="centerLabel"><small>AI AGENT VORTEX</small><b id="centerPhase">시장 스캔</b><small id="centerSub">ASTRA × ORION</small></div></section>
+<section class="panel"><h2>ASTRA / ORION 토론</h2><div id="debate"></div></section>
+</main>
+<section class="bottom">
+<div class="panel"><h2>모의 포트폴리오 총액</h2><div id="total">$10,000.00</div><p id="pnl">손익 $0.00 (0.00%)</p><p id="cash" style="color:#a3a3a3">현금 $10,000.00 · 보유 0개</p><button id="reset" type="button">모의자금 $10,000으로 초기화</button></div>
+<div class="panel"><h2>거래 로그 (모의 체결 · 손절/익절 자동 기록)</h2><div class="log" id="log"></div></div>
+</section>
+<footer><b>Not investment advice.</b> 이 페이지는 교육·시연용 모의거래 터미널입니다. 실제 자금 거래나 실제 주문은 없으며, 표시되는 에이전트 판단은 투자 권유가 아닙니다. 암호화폐는 변동성이 크므로 실제 투자 결정은 본인의 판단과 책임으로 하세요.</footer>
+<script>
+var COINS=[['BTC','BTCUSDT'],['ETH','ETHUSDT'],['SOL','SOLUSDT'],['XRP','XRPUSDT'],['DOGE','DOGEUSDT'],['ADA','ADAUSDT']];
+var prices={},changes={},cash=10000,positions={},tick=0;
+try{var saved=JSON.parse(localStorage.getItem('crypto-terminal')||'null');if(saved&&typeof saved.cash==='number'){cash=saved.cash;positions=saved.positions||{};}}catch(e){}
+function $(id){return document.getElementById(id)}
+function money(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function fmtPrice(n){return n>=100?money(n):'$'+n.toFixed(n>=1?4:6)}
+function now(){return new Date().toLocaleTimeString('ko-KR')}
+function save(){try{localStorage.setItem('crypto-terminal',JSON.stringify({cash:cash,positions:positions}))}catch(e){}}
+function addLog(text){var d=document.createElement('div');d.textContent=now()+' · '+text;$('log').prepend(d);while($('log').children.length>60)$('log').lastChild.remove();}
+function equity(){var total=cash;for(var s in positions){if(prices[s])total+=positions[s].qty*prices[s];else total+=positions[s].cost;}return total;}
+function renderPortfolio(){var total=equity(),pnl=total-10000;$('total').textContent=money(total);$('pnl').innerHTML='손익 <span class="'+(pnl>=0?'up':'down')+'">'+(pnl>=0?'+':'')+money(pnl)+' ('+(pnl/100).toFixed(2)+'%)</span>';$('cash').textContent='현금 '+money(cash)+' · 보유 '+Object.keys(positions).length+'개';}
+function renderCoins(){$('coins').innerHTML=COINS.map(function(c){var s=c[0],p=prices[s],ch=changes[s];return '<div class="coin"><div><b>'+s+'</b><small>'+c[1]+'</small></div><div style="text-align:right"><b>'+(p?fmtPrice(p):'—')+'</b><small class="'+(ch>=0?'up':'down')+'">'+(typeof ch==='number'?(ch>=0?'+':'')+ch.toFixed(2)+'% (24h)':'—')+'</small></div></div>';}).join('');var vals=COINS.map(function(c){return changes[c[0]]}).filter(function(v){return typeof v==='number'});if(vals.length){var avg=vals.reduce(function(a,b){return a+b},0)/vals.length;$('sentiment').innerHTML='<span class="'+(avg>=0?'up':'down')+'">'+(avg>=0?'▲ ':'▼ ')+avg.toFixed(2)+'%</span>';window._sentiment=avg;}}
+function fetchPrices(){var symbols=encodeURIComponent(JSON.stringify(COINS.map(function(c){return c[1]})));fetch('https://api.binance.com/api/v3/ticker/24hr?symbols='+symbols).then(function(r){return r.json()}).then(function(rows){rows.forEach(function(row){var sym=row.symbol.replace('USDT','');prices[sym]=parseFloat(row.lastPrice);changes[sym]=parseFloat(row.priceChangePercent);});$('updated').textContent=now();renderCoins();checkExits();renderPortfolio();}).catch(function(){$('updated').textContent='API 재시도 중';});}
+function checkExits(){for(var s in positions){if(!prices[s])continue;var pos=positions[s],ret=(prices[s]/pos.entry-1)*100;if(ret<=-3||ret>=5){var proceeds=pos.qty*prices[s];cash+=proceeds;addLog((ret<=-3?'🛑 손절':'🎯 익절')+' 모의 매도 '+s+' '+ret.toFixed(2)+'% · 회수 '+money(proceeds)+' ('+pos.agent+')');delete positions[s];save();}}}
+function debate(){var ready=COINS.map(function(c){return c[0]}).filter(function(s){return prices[s]});if(!ready.length)return;var s=ready[Math.floor(Math.random()*ready.length)],ch=changes[s]||0;
+var astra=ch>=0?'ASTRA: '+s+' 24시간 흐름이 '+ch.toFixed(2)+'%로 우상향입니다. 추세 추종 관점에서는 작은 비중의 모의 진입을 검토할 수 있습니다.':'ASTRA: '+s+' 흐름이 '+ch.toFixed(2)+'%로 약합니다. 추세가 돌아서기 전에는 비중을 줄이는 편이 낫습니다.';
+var orion=ch>=0?'ORION: 과열 구간일 수 있습니다. 평균회귀 관점에서는 눌림을 기다리고, 진입하더라도 손절 -3%를 엄격히 지켜야 합니다.':'ORION: 과매도 반등 가능성도 봅니다. 다만 확인 신호 없이 크게 들어가지 말고 익절 +5% 규칙을 먼저 정합시다.';
+[astra,orion].forEach(function(text,i){var d=document.createElement('div');d.className='msg'+(i?' orion':'');d.innerHTML='<time>'+now()+'</time>';var b=document.createElement('b');b.textContent=i?'ORION':'ASTRA';d.appendChild(b);d.appendChild(document.createTextNode(text.replace(/^(ASTRA|ORION): /,' ')));$('debate').prepend(d);});while($('debate').children.length>8)$('debate').lastChild.remove();}
+function maybeTrade(){var ready=COINS.map(function(c){return c[0]}).filter(function(s){return prices[s]&&!positions[s]});if(!ready.length||Object.keys(positions).length>=3||cash<900)return;ready.sort(function(a,b){return Math.abs(changes[b]||0)-Math.abs(changes[a]||0)});var s=ready[0],amount=800,agent=(changes[s]||0)>=0?'ASTRA':'ORION';cash-=amount;positions[s]={qty:amount/prices[s],entry:prices[s],cost:amount,agent:agent};addLog('🧪 모의 매수 '+s+' '+money(amount)+' @ '+fmtPrice(prices[s])+' ('+agent+' 제안 · 실제 주문 없음)');save();renderPortfolio();}
+var phases=['시장 스캔','신호 검증','에이전트 토론','리스크 점검','모의 체결 대기'];
+setInterval(function(){tick++;var phase=phases[tick%phases.length];$('phase').textContent=phase;$('centerPhase').textContent=phase;$('checks').textContent=((tick%12)+1)+' / 12';if(tick%2===0)debate();if(tick%5===3)maybeTrade();},4000);
+$('reset').addEventListener('click',function(){cash=10000;positions={};save();renderPortfolio();addLog('↺ 모의자금 $10,000으로 초기화');});
+addLog('터미널 시작 · 모의자금 $10,000 · 실제 주문 없음');renderCoins();renderPortfolio();fetchPrices();setInterval(fetchPrices,10000);setTimeout(debate,1500);setTimeout(maybeTrade,5000);
+/* 중앙 입자 소용돌이 */
+var canvas=$('vortex'),ctx=canvas.getContext('2d'),particles=[];
+function resize(){var r=canvas.parentElement.getBoundingClientRect();canvas.width=r.width*devicePixelRatio;canvas.height=r.height*devicePixelRatio;}
+addEventListener('resize',resize);resize();
+for(var i=0;i<300;i++)particles.push({a:Math.random()*Math.PI*2,r:20+Math.random()*230,s:.002+Math.random()*.012,size:.6+Math.random()*2.2,off:Math.random()*Math.PI*2});
+function draw(t){var w=canvas.width,h=canvas.height,cx=w/2,cy=h/2,scale=Math.min(w,h)/560;ctx.fillStyle='rgba(0,0,0,.18)';ctx.fillRect(0,0,w,h);var sent=window._sentiment||0,hue=sent>=0?28:210;
+particles.forEach(function(p){p.a+=p.s*(1+Math.abs(sent)*.15);var rr=(p.r+Math.sin(t/900+p.off)*14)*scale,x=cx+Math.cos(p.a)*rr,y=cy+Math.sin(p.a)*rr*.72;ctx.beginPath();ctx.arc(x,y,p.size*devicePixelRatio,0,Math.PI*2);ctx.fillStyle='hsla('+(hue+p.r*.25)+',95%,'+(55+p.size*8)+'%,.85)';ctx.fill();});
+var g=ctx.createRadialGradient(cx,cy,0,cx,cy,90*scale);g.addColorStop(0,'rgba(249,115,22,.55)');g.addColorStop(1,'rgba(249,115,22,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,90*scale,0,Math.PI*2);ctx.fill();requestAnimationFrame(draw);}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>
