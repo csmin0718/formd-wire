@@ -372,3 +372,17 @@ setInterval(ensure,2500);ensure();
 var overlay=document.getElementById('detailOverlay');if(overlay){document.querySelectorAll('.content .panel').forEach(function(el){if(el.classList.contains('clickable'))return;el.classList.add('clickable');el.addEventListener('click',function(ev){if(ev.target.closest('a,button,input,details,summary,label'))return;var clone=el.cloneNode(true);clone.querySelectorAll('.detailHint').forEach(function(h){h.remove();});document.getElementById('detailBody').innerHTML=clone.innerHTML;overlay.classList.add('open');});});}
 });
 </script>
+<!-- Move coin price panel directly below dashboard, full width, no gaps -->
+<style>
+#priceSection{padding:12px 18px 0}#priceSection .panel{margin:0}#coins{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:0 22px}
+main{grid-template-columns:1fr 340px!important}@media(max-width:980px){main{grid-template-columns:1fr!important}#coins{grid-template-columns:1fr}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var main=document.querySelector('main');var dash=document.getElementById('dashFill');var coins=document.getElementById('coins');if(!main||!coins)return;
+var pricePanel=coins.closest('.panel');if(!pricePanel||document.getElementById('priceSection'))return;
+var sec=document.createElement('section');sec.id='priceSection';sec.appendChild(pricePanel);
+if(dash&&dash.parentNode)dash.parentNode.insertBefore(sec,dash.nextSibling);else main.parentNode.insertBefore(sec,main);
+window.dispatchEvent(new Event('resize'));
+});
+</script>
