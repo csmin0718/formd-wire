@@ -693,3 +693,94 @@ linkify(document.getElementById('crypto-nav'));
 <script>(function(){['crypto-btn','crypto-nav'].forEach(function(id){var el=document.getElementById(id);if(el){el.href='crypto.html?v=20261223portfolio2';el.removeAttribute('target');el.removeAttribute('rel');}});})();</script>
 
 <script>(function(){['crypto-btn','crypto-nav'].forEach(function(id){var el=document.getElementById(id);if(el){el.href='crypto.html?v=20261223desktop2';el.target='_blank';el.rel='noopener noreferrer';}});})();</script>
+
+<!-- US ETF Top 10: Threads @skluzy_zetech 목록을 사이트 디자인으로 재구성. 카드 클릭 시 상위 보유 종목 모달 -->
+<style>
+#etf10{margin:28px auto;padding:0 16px;max-width:1180px;box-sizing:border-box}
+#etf10 *{box-sizing:border-box}
+#etf10 .e10-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin:0 0 6px}
+#etf10 h2{font-size:clamp(22px,3.4vw,32px);margin:0;letter-spacing:-.02em}
+#etf10 .e10-sub{opacity:.75;font-size:14px;margin:0 0 16px;line-height:1.55}
+#etf10 .e10-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+#etf10 .e10-card{text-align:left;cursor:pointer;font:inherit;color:inherit;background:rgba(127,140,160,.08);border:1px solid rgba(127,140,160,.35);border-radius:16px;padding:16px 14px;min-height:168px;display:flex;flex-direction:column;gap:6px;transition:transform .15s,border-color .15s}
+#etf10 .e10-card:hover,#etf10 .e10-card:focus-visible{transform:translateY(-2px);border-color:#3b82f6;outline:none}
+#etf10 .e10-rank{font-size:12px;font-weight:700;opacity:.6}
+#etf10 .e10-tk{font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1}
+#etf10 .e10-name{font-size:13px;font-weight:600;line-height:1.35}
+#etf10 .e10-desc{font-size:12.5px;opacity:.75;line-height:1.5;flex:1}
+#etf10 .e10-cta{font-size:12.5px;font-weight:700;color:#3b82f6}
+#etf10 .e10-foot{font-size:12px;opacity:.65;margin:14px 0 0;line-height:1.6}
+#etf10 .e10-foot a{color:inherit}
+.e10-overlay{position:fixed;inset:0;background:rgba(4,8,18,.66);z-index:9999;display:none;align-items:center;justify-content:center;padding:16px}
+.e10-overlay.open{display:flex}
+.e10-modal{background:Canvas;color:CanvasText;width:min(680px,100%);max-height:88vh;overflow:auto;border-radius:20px;padding:22px;box-shadow:0 24px 70px rgba(0,0,0,.45)}
+.e10-modal h3{margin:0;font-size:26px;letter-spacing:-.02em}
+.e10-modal .e10-msub{opacity:.75;font-size:13.5px;line-height:1.6;margin:8px 0 14px}
+.e10-close{float:right;border:1px solid rgba(127,140,160,.45);background:transparent;color:inherit;border-radius:999px;width:38px;height:38px;font-size:18px;cursor:pointer}
+.e10-table{width:100%;border-collapse:collapse;font-size:14px}
+.e10-table th{text-align:left;opacity:.65;font-size:12px;padding:8px 6px;border-bottom:1px solid rgba(127,140,160,.4)}
+.e10-table td{padding:9px 6px;border-bottom:1px solid rgba(127,140,160,.22);vertical-align:top}
+.e10-table td:last-child,.e10-table th:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.e10-bar{height:5px;border-radius:99px;background:rgba(127,140,160,.25);margin-top:5px;overflow:hidden}
+.e10-bar i{display:block;height:100%;background:#3b82f6;border-radius:99px}
+.e10-src{font-size:12px;opacity:.7;line-height:1.65;margin:14px 0 0}
+@media(max-width:1020px){#etf10 .e10-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){#etf10{padding:0 12px;margin:22px auto}#etf10 .e10-grid{grid-template-columns:repeat(2,1fr);gap:10px}#etf10 .e10-card{min-height:158px;padding:14px 12px}#etf10 .e10-tk{font-size:23px}.e10-modal{padding:18px 14px}.e10-table{font-size:13px}}
+</style>
+<script>
+(function(){
+if(document.getElementById('etf10'))return;
+var ETFS=[
+{t:'VOO',n:'Vanguard S&P 500 ETF',tag:'S&P 500 · Large-cap core',tagKo:'S&P 500 · 미국 대형주 핵심',d:'Tracks the S&P 500 — about 500 leading U.S. large-cap companies in one fund.',dKo:'S&P 500을 추종합니다. 미국 대표 대형주 약 500개를 한 번에 담습니다.',asof:'Nov 30, 2026',total:'509',h:'NVDA|Nvidia|7.32;AAPL|Apple|6.74;MSFT|Microsoft|5.87;AMZN|Amazon|3.91;GOOGL|Alphabet (Class A)|3.19;AVGO|Broadcom|2.96;GOOG|Alphabet (Class C)|2.60;META|Meta Platforms|2.37;TSLA|Tesla|1.95;BRK.B|Berkshire Hathaway (Class B)|1.72;WMT|Walmart|1.63;JPM|JPMorgan Chase|1.57;LLY|Eli Lilly|1.48;XOM|Exxon Mobil|0.96;V|Visa|0.92'},
+{t:'QQQ',n:'Invesco QQQ Trust',tag:'Nasdaq-100 · Tech-heavy growth',tagKo:'나스닥100 · 기술주 중심 성장',d:'Tracks the Nasdaq-100 — 100 large non-financial Nasdaq companies, led by big tech.',dKo:'나스닥100을 추종합니다. 빅테크 중심의 대형 비금융 기업 100개입니다.',asof:'Dec 21, 2026',total:'101',h:'NVDA|Nvidia|8.47;AAPL|Apple|7.43;MSFT|Microsoft|6.41;AMZN|Amazon|4.47;MU|Micron Technology|4.12;GOOGL|Alphabet (Class A)|3.50;AVGO|Broadcom|3.48;GOOG|Alphabet (Class C)|3.08;META|Meta Platforms|3.03;TSLA|Tesla|2.80;WMT|Walmart|2.59;AMD|Advanced Micro Devices|1.83;ASML|ASML Holding|1.81;COST|Costco Wholesale|1.77;NFLX|Netflix|1.69'},
+{t:'VTI',n:'Vanguard Total Stock Market ETF',tag:'Total U.S. market',tagKo:'미국 주식시장 전체',d:'The whole U.S. stock market — large, mid, small and micro caps in one fund.',dKo:'대형주부터 소형주까지 미국 주식시장 전체를 한 번에 담습니다.',asof:'Nov 30, 2026',total:'3,354',h:'NVDA|Nvidia|6.56;AAPL|Apple|6.04;MSFT|Microsoft|5.25;AMZN|Amazon|3.50;GOOGL|Alphabet (Class A)|2.86;AVGO|Broadcom|2.65;GOOG|Alphabet (Class C)|2.33;META|Meta Platforms|2.12;TSLA|Tesla|1.75;BRK.B|Berkshire Hathaway (Class B)|1.54;WMT|Walmart|1.46;JPM|JPMorgan Chase|1.41;LLY|Eli Lilly|1.32;XOM|Exxon Mobil|0.86;V|Visa|0.82'},
+{t:'VIG',n:'Vanguard Dividend Appreciation ETF',tag:'Dividend growth',tagKo:'배당 성장주',d:'U.S. companies with a record of consistently growing their dividends.',dKo:'배당을 꾸준히 늘려 온 미국 기업들에 투자합니다.',asof:'Nov 30, 2026',total:'342',h:'AVGO|Broadcom|6.98;AAPL|Apple|5.92;MSFT|Microsoft|4.70;JPM|JPMorgan Chase|3.39;LLY|Eli Lilly|3.04;XOM|Exxon Mobil|2.57;WMT|Walmart|2.56;V|Visa|2.21;MA|Mastercard|2.20;JNJ|Johnson & Johnson|2.14;COST|Costco Wholesale|2.07;HD|Home Depot|1.95;PG|Procter & Gamble|1.91;UNH|UnitedHealth Group|1.67;BAC|Bank of America|1.61'},
+{t:'SCHD',n:'Schwab U.S. Dividend Equity ETF',tag:'High-quality dividend payers',tagKo:'우량 고배당주',d:'About 100 U.S. companies screened for dividend quality and sustainability.',dKo:'배당의 질과 지속 가능성을 따져 고른 미국 기업 약 100개입니다.',asof:'Dec 22, 2026',total:'102',h:'TXN|Texas Instruments|4.46;QCOM|Qualcomm|4.30;PEP|PepsiCo|4.19;UNH|UnitedHealth Group|4.13;HD|Home Depot|4.07;CVX|Chevron|4.06;KO|Coca-Cola|4.04;PG|Procter & Gamble|4.04;CSCO|Cisco Systems|3.93;MRK|Merck & Co.|3.91;ACN|Accenture|3.85;ABT|Abbott Laboratories|3.85;AMGN|Amgen|3.75;ADP|Automatic Data Processing|3.65;VZ|Verizon Communications|3.21'},
+{t:'SMH',n:'VanEck Semiconductor ETF',tag:'Semiconductors',tagKo:'반도체 산업',d:'A concentrated basket of leading semiconductor companies worldwide.',dKo:'세계 주요 반도체 기업들에 집중 투자합니다.',asof:'Dec 22, 2026',total:'26',h:'NVDA|Nvidia|18.14;TSM|Taiwan Semiconductor (TSMC)|10.37;AVGO|Broadcom|6.82;MU|Micron Technology|6.03;AMD|Advanced Micro Devices|5.26;INTC|Intel|5.04;ASML|ASML Holding|4.86;AMAT|Applied Materials|4.73;LRCX|Lam Research|4.47;TXN|Texas Instruments|4.38;ADI|Analog Devices|4.21;KLAC|KLA|4.13;QCOM|Qualcomm|3.87;MRVL|Marvell Technology|3.58;MPWR|Monolithic Power Systems|2.29;NXPI|NXP Semiconductors|2.09;MCHP|Microchip Technology|1.77;ON|ON Semiconductor|1.66;TER|Teradyne|1.52;ENTG|Entegris|1.33;ARM|Arm Holdings|1.20;STM|STMicroelectronics|0.86;SWKS|Skyworks Solutions|0.79;COHR|Coherent|0.58;SIMO|Silicon Motion Technology|0.50'},
+{t:'JEPI',n:'JPMorgan Equity Premium Income ETF',tag:'Covered-call income',tagKo:'커버드콜 월배당',d:'Defensive U.S. stocks plus options overlay designed for monthly income.',dKo:'방어적인 미국 주식에 옵션 전략을 더해 월 단위 인컴을 추구합니다.',asof:'Nov 30, 2026',total:'125',h:'GOOG|Alphabet (Class C)|1.95;GOOGL|Alphabet (Class A)|1.94;NVDA|Nvidia|1.69;ADP|Automatic Data Processing|1.67;MSFT|Microsoft|1.66;AMZN|Amazon|1.63;V|Visa|1.61;MA|Mastercard|1.58;ORCL|Oracle|1.49;AVGO|Broadcom|1.48;ABBV|AbbVie|1.45;META|Meta Platforms|1.43;PM|Philip Morris International|1.39;TMO|Thermo Fisher Scientific|1.37;DHR|Danaher|1.35'},
+{t:'BND',n:'Vanguard Total Bond Market ETF',tag:'U.S. investment-grade bonds',tagKo:'미국 투자등급 채권 전체',d:'Thousands of U.S. investment-grade bonds — Treasuries, agencies and corporates. Not stocks.',dKo:'국채·기관채·회사채 등 미국 투자등급 채권 수천 개입니다. 주식이 아닙니다.',asof:'Nov 30, 2026',total:'11,195',bond:1,h:'UST|U.S. Treasury Note 3.875% · matures 08/15/2034|0.76;UST|U.S. Treasury Note 3.500% · matures 11/15/2033|0.75;UST|U.S. Treasury Note 4.250% · matures 11/15/2034|0.73;UST|U.S. Treasury Note 4.625% · matures 02/15/2035|0.72;UST|U.S. Treasury Note 4.250% · matures 08/15/2035|0.72;UST|U.S. Treasury Note 3.625% · matures 05/15/2033|0.71;UST|U.S. Treasury Note 4.500% · matures 11/15/2033|0.71;UST|U.S. Treasury Note 4.375% · matures 08/15/2034|0.71;UST|U.S. Treasury Note 3.875% · matures 08/15/2033|0.69;UST|U.S. Treasury Note 4.250% · matures 05/15/2035|0.68'},
+{t:'SGOV',n:'iShares 0-3 Month Treasury Bond ETF',tag:'Short-term T-Bills · cash-like',tagKo:'초단기 국채 · 현금 대용',d:'U.S. Treasury bills maturing within about three months. Holds bills, not companies.',dKo:'만기 약 3개월 이내의 미국 단기 국채(T-Bill)입니다. 기업 주식이 아닙니다.',asof:'Dec 22, 2026',total:'32',bond:1,h:'UST|U.S. Treasury Bill · matures 01/15/2027|11.42;UST|U.S. Treasury Bill · matures 02/18/2027|10.53;CASH|Cash & Other|2.00;UST|U.S. Treasury Bill · matures 01/07/2027|1.83;UST|U.S. Treasury Bill · matures 02/04/2027|1.67;UST|U.S. Treasury Bill · matures 01/21/2027|1.53;UST|U.S. Treasury Bill · matures 01/28/2027|1.39;UST|U.S. Treasury Bill · matures 03/04/2027|1.37;UST|U.S. Treasury Bill · matures 02/11/2027|1.33;UST|U.S. Treasury Bill · matures 03/11/2027|1.28'},
+{t:'GLD',n:'SPDR Gold Shares',tag:'Physical gold',tagKo:'실물 금',d:'Backed by physical gold bullion held by the trust. It holds gold, not companies.',dKo:'신탁이 보관하는 실물 금으로 뒷받침됩니다. 기업 주식이 아닙니다.',asof:'Dec 23, 2026',total:'—',gold:1,h:'GOLD|Physical gold bullion held by the trust|—'}
+];
+function ko(){return (document.documentElement.lang||'').toLowerCase().indexOf('ko')===0;}
+var sec=document.createElement('section');sec.id='etf10';sec.setAttribute('aria-label','US ETF Top 10');
+var overlay=document.createElement('div');overlay.className='e10-overlay';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');
+overlay.innerHTML='<div class="e10-modal"><button class="e10-close" type="button" aria-label="Close">×</button><div class="e10-mbody"></div></div>';
+document.body.appendChild(overlay);
+function close(){overlay.classList.remove('open');document.body.style.overflow='';}
+overlay.addEventListener('click',function(e){if(e.target===overlay||e.target.classList.contains('e10-close'))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+function open(e){
+ var k=ko(),rows=e.h.split(';').map(function(s){return s.split('|');});
+ var max=Math.max.apply(null,rows.map(function(r){return parseFloat(r[2])||0;}))||1;
+ var head=e.gold?(k?'보유 자산':'What it holds'):(e.bond?(k?'상위 보유 채권':'Top bond holdings'):(k?'상위 보유 기업':'Top holdings'));
+ var shown=e.gold?'':(k?('상위 '+rows.length+'개 표시 · 전체 '+e.total+'개 종목'):(rows.length+' shown of '+e.total+' total holdings'));
+ var src='https://stockanalysis.com/etf/'+e.t.toLowerCase()+(e.gold?'/':'/holdings/');
+ var html='<h3>'+e.t+' — '+e.n+'</h3><p class="e10-msub">'+(k?e.dKo:e.d)+'<br><strong>'+head+'</strong>'+(shown?' · '+shown:'')+' · '+(k?'기준일 ':'As of ')+e.asof+'</p>';
+ html+='<table class="e10-table"><thead><tr><th>#</th><th>'+(e.bond||e.gold?(k?'보유 내역':'Holding'):(k?'기업':'Company'))+'</th><th>'+(k?'비중':'Weight')+'</th></tr></thead><tbody>';
+ rows.forEach(function(r,i){var w=parseFloat(r[2]);html+='<tr><td>'+(i+1)+'</td><td><strong>'+r[0]+'</strong> · '+r[1]+(isNaN(w)?'':'<div class="e10-bar"><i style="width:'+Math.max(3,w/max*100)+'%">'+'</i></div>')+'</td><td>'+(isNaN(w)?r[2]:w.toFixed(2)+'%')+'</td></tr>';});
+ html+='</tbody></table>';
+ html+='<p class="e10-src">'+(k?'보유 종목 출처: ':'Holdings source: ')+'<a href="'+src+'" target="_blank" rel="noopener noreferrer">StockAnalysis — '+e.t+'</a> ('+e.asof+'). '+(k?'전체 목록은 출처 링크에서 확인하세요. 비중은 수시로 바뀝니다.':'See the source link for the full list. Weights change over time.')+'<br>Not investment advice. '+(k?'투자 권유가 아닙니다.':'For information only.')+'</p>';
+ overlay.querySelector('.e10-mbody').innerHTML=html;
+ overlay.classList.add('open');document.body.style.overflow='hidden';
+ overlay.querySelector('.e10-close').focus();
+}
+function render(){
+ var k=ko();
+ var html='<div class="e10-head"><h2>US ETF Top 10</h2></div>';
+ html+='<p class="e10-sub">'+(k?'미국 ETF 10개를 한눈에. 카드를 클릭하면 그 ETF가 담고 있는 주요 기업(또는 채권·금) 전체 상위 목록이 열립니다.':'Ten U.S. ETFs at a glance. Click any card to see the full list of its top holdings — companies, bonds or gold.')+'</p>';
+ html+='<div class="e10-grid">';
+ ETFS.forEach(function(e,i){html+='<button type="button" class="e10-card" data-i="'+i+'" aria-haspopup="dialog"><span class="e10-rank">#'+(i+1)+' · '+(k?e.tagKo:e.tag)+'</span><span class="e10-tk">'+e.t+'</span><span class="e10-name">'+e.n+'</span><span class="e10-desc">'+(k?e.dKo:e.d)+'</span><span class="e10-cta">'+(k?'보유 종목 보기 →':'View holdings →')+'</span></button>';});
+ html+='</div>';
+ html+='<p class="e10-foot">Source: Threads <a href="https://www.threads.com/@skluzy_zetech/post/DhQGeuRktKo" target="_blank" rel="noopener noreferrer">@skluzy_zetech</a> (list) · Holdings: StockAnalysis (dates shown in each card view). Not investment advice.</p>';
+ sec.innerHTML=html;
+ sec.querySelectorAll('.e10-card').forEach(function(c){c.addEventListener('click',function(){open(ETFS[+c.getAttribute('data-i')]);});});
+}
+render();
+var anchor=document.getElementById('stats');
+var host=anchor?anchor.closest('section'):null;
+if(host&&host.parentNode){host.parentNode.insertBefore(sec,host.nextSibling);}
+else{var hero=document.querySelector('.hero');if(hero&&hero.parentNode){hero.parentNode.insertBefore(sec,hero.nextSibling);}else{document.body.appendChild(sec);}}
+new MutationObserver(function(){render();}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script>
