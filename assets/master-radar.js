@@ -33,7 +33,7 @@
      investment advice." No buy/sell %, no price forecasts, no recommendations.
    ========================================================================== */
 (function () {
-  'use strict';
+  'use strict';try{var fdwZoomStyle=document.createElement('style');fdwZoomStyle.textContent='html,body{touch-action:pan-x pan-y pinch-zoom}';document.head.appendChild(fdwZoomStyle);}catch(e){}
 
   var MASTER_HASH = '224bfbb4dc1a70afbac53ee0b19d5b1090fb9d73c85843df03011696aa6bbc5b';
   var K_MASTER = 'fdw:master';
