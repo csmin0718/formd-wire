@@ -558,7 +558,7 @@
 <script src="assets/report.js?v=20261219c"></script>
 <script src="assets/side-menu.js?v=20261219d"></script>
 <script src="assets/top20.js?v=20261219a"></script>
-<script src="assets/master-radar.js?v=20261222a"></script>
+<script src="assets/master-radar.js?v=20261223a"></script>
 </body>
 </html>
 
@@ -840,11 +840,11 @@ new MutationObserver(label).observe(document.documentElement,{attributes:true,at
 
 <!-- 모바일 스크롤 수정: 모달 오버레이/overflow 잠금이 터치 스크롤을 막지 않도록 -->
 <style>
-html,body{overflow-y:auto !important;touch-action:pan-y;overscroll-behavior-y:auto;-webkit-overflow-scrolling:touch}
+html,body{overflow-y:auto !important;touch-action:pan-x pan-y pinch-zoom;overscroll-behavior-y:auto;-webkit-overflow-scrolling:touch}
 .e10-overlay:not(.open){display:none !important;pointer-events:none !important;visibility:hidden !important}
 .e10-overlay.open{pointer-events:auto;visibility:visible}
-.e10-modal{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
-#etf10,#etf10 .e10-card{touch-action:pan-y}
+.e10-modal{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom}
+#etf10,#etf10 .e10-card{touch-action:pan-x pan-y pinch-zoom}
 </style>
 <script>
 (function(){
