@@ -998,3 +998,99 @@ document.addEventListener('click',function(e){
 },true);
 })();
 </script>
+
+<!-- Fill marked empty spaces: related news in hero right column + ETF grid -->
+<style>
+.fdw-hero-news{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-evenly;gap:10px;margin-top:14px;padding:14px 14px 10px;border:1px solid rgba(96,150,255,.30);border-radius:14px;background:rgba(11,42,91,.30);box-sizing:border-box;cursor:pointer}
+.fdw-hero-news h3{margin:0;font-size:14px;line-height:1.35}
+.fdw-hero-news .hn-item{border-top:1px solid rgba(148,163,184,.22);padding-top:9px}
+.fdw-hero-news .hn-item:first-of-type{border-top:0;padding-top:0}
+.fdw-hero-news .hn-head{font-size:13px;font-weight:700;line-height:1.45}
+.fdw-hero-news .hn-body{font-size:12.5px;line-height:1.55;opacity:.82;margin-top:3px}
+.fdw-hero-news .hn-src{font-size:11px;opacity:.65;margin-top:4px}
+.fdw-hero-news a{color:#7db4ff}
+.fdw-etf-news{grid-column:span 2;text-align:left;cursor:pointer;color:inherit;background:rgba(11,42,91,.38);border:1px solid rgba(96,150,255,.35);border-radius:16px;padding:16px 14px;min-height:168px;display:flex;flex-direction:column;justify-content:space-evenly;gap:8px;box-sizing:border-box}
+.fdw-etf-news h3{margin:0;font-size:15px;line-height:1.35}
+.fdw-etf-news .en-item{border-top:1px solid rgba(148,163,184,.22);padding-top:8px;font-size:12.5px;line-height:1.55}
+.fdw-etf-news .en-item b{font-size:13px}
+.fdw-etf-news .en-src{font-size:11px;opacity:.65}
+.fdw-etf-news a{color:#7db4ff}
+@media(min-width:1021px){.fdw-etf-news{grid-column:1/-1;min-height:0}}
+@media(max-width:640px){.fdw-etf-news{grid-column:span 2;padding:14px 12px}}
+</style>
+<script>
+(function(){
+function ko(){var l=(document.documentElement.getAttribute('data-lang')||document.documentElement.lang||'').toLowerCase();return l.indexOf('ko')===0;}
+var HERO={
+ title:['Related news · Private capital','관련 뉴스 · 사모자본'],
+ items:[
+  {h:['Perceptive Advisors closes $1.9B+ life-sciences credit fund','Perceptive Advisors, 생명과학 크레딧 펀드 19억 달러 이상 마감'],
+   b:['Fund V beat its $1.5B target and has begun investing in senior secured direct loans and royalty-backed financing.','목표 15억 달러를 넘겨 마감했고, 선순위 담보 직접대출과 로열티 담보 금융 투자를 시작했습니다.'],
+   s:'Connect Money · 2026-12-23',u:'https://www.connectmoney.com/stories/perceptive-advisors-raises-over-1-9b-for-life-sciences-credit-fund/'},
+  {h:['Private-placement issuance hits record $220B in Jan–Nov','사모 발행, 1~11월 사상 최대 2,200억 달러'],
+   b:['Global private-placement bond issuance more than doubled versus all of 2023 ($105.8B), driven by AI-related financing demand.','글로벌 사모채 발행이 2023년 전체(1,058억 달러)의 두 배를 넘었습니다. AI 관련 자금 수요가 배경으로 지목됩니다.'],
+   s:'Futunn / Bloomberg Intelligence · 2026-12-23',u:'https://news.futunn.com/en/post/1007967453/ai-funding-frenzy-ignites-the-century-old-private-debt-market?futusource=news_topic_page&lang=en-us&level=0&global_content=%7B%22promote_content%22%3A%22nn%3A1007967453%22%7D'},
+  {h:['Wall Street chatter: $232B lent against AI chips in 2026','월가 화제: 2026년 AI 칩 담보 대출 2,320억 달러'],
+   b:['A widely shared post citing the Financial Times says two borrowers hold 61% of GPU-backed debt, with Moody’s and Fitch flagging chip depreciation risk.','FT를 인용한 확산 글에 따르면 GPU 담보 부채의 61%를 두 차입자가 차지하고, Moody’s·Fitch는 칩 감가 리스크를 지적했습니다.'],
+   s:'Threads @stocksandcafe / FT · 2026-12-23',u:'https://www.threads.com/@stocksandcafe/post/DhS_3a6CqW5'}
+ ],
+ foot:['Public sources only. Not investment advice.','공개 출처 기준 · 투자 추천이 아닙니다. Not investment advice.']
+};
+var ETF={
+ title:['Related news · ETF flows','관련 뉴스 · ETF 자금 흐름'],
+ items:[
+  {h:['GLD drew $668.67M while SPY saw $5.5B outflows','GLD에 6.69억 달러 유입, SPY는 55억 달러 유출'],
+   b:['For the week ending Dec 18, SPY fell in flow terms even as its price rose 3.13%; gold led commodity ETF inflows.','12월 18일 종료 주간, SPY 가격은 3.13% 올랐지만 자금은 빠져나갔고 금 ETF가 원자재 유입을 이끌었습니다.'],
+   s:'Seeking Alpha · 2026-12-22',u:'https://seekingalpha.com/news/4685936-weekly-etf-flows-eight-of-11-sectors-record-outflows-gold-leads-inflows'},
+  {h:['8 of 11 sector ETFs saw outflows, -$2.47B total','섹터 ETF 11개 중 8개 유출, 합계 -24.7억 달러'],
+   b:['Energy (XLE) and financials (XLF) led outflows; health care (XLV, +$115.09M) and industrials (XLI, +$93.65M) led inflows.','에너지(XLE)·금융(XLF)이 유출을 이끌었고, 헬스케어(XLV +1.15억 달러)·산업재(XLI +0.94억 달러)가 유입 상위였습니다.'],
+   s:'Seeking Alpha / etfdb.com · 2026-12-22',u:'https://seekingalpha.com/news/4685936-weekly-etf-flows-eight-of-11-sectors-record-outflows-gold-leads-inflows'},
+  {h:['GLD holdings jumped 14.24 tonnes to 1,039.20t','GLD 보유량 14.24톤 급증, 1,039.20톤'],
+   b:['Reported as the largest single-day GLD inflow of 2026, even as spot gold traded near $3,600.','2026년 최대 일간 유입으로 보도됐습니다. 당시 현물 금은 온스당 3,600달러 부근이었습니다.'],
+   s:'TradingNews · 2026-12-23',u:'https://www.tradingnews.com/news/gold-xau-usd-reclaims-3600-eyes-3870-usd-target-5-percent-yields-test-3567-low'}
+ ],
+ foot:['Public sources only. Not investment advice.','공개 출처 기준 · 투자 추천이 아닙니다. Not investment advice.']
+};
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function itemsHtml(d,prefix){
+ var k=ko()?1:0;
+ return '<h3>'+esc(d.title[k])+'</h3>'+d.items.map(function(it){
+  return '<div class="'+prefix+'-item"><div class="'+prefix+'-head"><b>'+esc(it.h[k])+'</b></div>'
+   +'<div class="'+prefix+'-body">'+esc(it.b[k])+'</div>'
+   +'<div class="'+prefix+'-src">'+(k?'출처':'Source')+': <a href="'+esc(it.u)+'" target="_blank" rel="noopener noreferrer">'+esc(it.s)+'</a></div></div>';
+ }).join('')+'<div class="'+prefix+'-src">'+esc(d.foot[k])+'</div>';
+}
+function fillHero(){
+ var flows=document.getElementById('hero-flows');
+ if(!flows||flows.hidden)return;
+ var stats=flows.querySelector('.hero-flows-stats');
+ if(!stats)return;
+ var box=flows.querySelector('.fdw-hero-news');
+ if(!box){
+  box=document.createElement('div');
+  box.className='fdw-hero-news fdw-news-card';
+  flows.insertBefore(box,stats);
+ }
+ var html=itemsHtml(HERO,'hn');
+ if(box.innerHTML!==html)box.innerHTML=html;
+}
+function fillEtf(){
+ var grid=document.querySelector('#etf10 .e10-grid');
+ if(!grid)return;
+ var box=grid.querySelector('.fdw-etf-news');
+ if(!box){
+  box=document.createElement('div');
+  box.className='fdw-etf-news fdw-news-card';
+  grid.appendChild(box);
+ }
+ var html=itemsHtml(ETF,'en');
+ if(box.innerHTML!==html)box.innerHTML=html;
+}
+function fill(){fillHero();fillEtf();}
+fill();
+window.addEventListener('load',fill);
+var n=0,iv=setInterval(function(){fill();if(++n>30)clearInterval(iv);},1000);
+new MutationObserver(fill).observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-lang']});
+new MutationObserver(function(){fill();}).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
