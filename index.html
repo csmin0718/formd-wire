@@ -807,3 +807,33 @@ label();
 new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-lang']});
 })();
 </script>
+
+<script>
+/* ETF 목차 항목 보강: 우측 side-menu에 삽입, 언어 토글 연동 */
+(function(){
+function isKo(){var l=(document.documentElement.getAttribute('data-lang')||document.documentElement.lang||'').toLowerCase();return l.indexOf('ko')===0;}
+function go(e){var s=document.getElementById('etf10');if(s){e.preventDefault();s.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#etf10');}}
+function ensure(){
+ var nav=document.querySelector('header .nav');
+ if(nav&&!nav.querySelector('a.nav-etf')){var t=document.createElement('a');t.href='#etf10';t.className='nav-etf';t.addEventListener('click',go);nav.insertBefore(t,nav.firstChild);}
+ var toc=document.querySelector('#side-menu .sm-nav')||document.querySelector('aside[aria-label="Page sections"] nav');
+ if(toc&&!toc.querySelector('a.toc-etf')){
+  var first=toc.querySelector('a');
+  var a=document.createElement('a');a.href='#etf10';a.className=((first&&first.className)?first.className+' ':'')+'toc-etf';
+  a.innerHTML='<span class="sm-n">★</span><span class="sm-label"></span>';
+  a.addEventListener('click',go);
+  if(first&&first.nextSibling){toc.insertBefore(a,first.nextSibling);}else{toc.appendChild(a);}
+ }
+ label();
+}
+function label(){
+ var k=isKo();
+ document.querySelectorAll('a.nav-etf').forEach(function(a){a.textContent=k?'미국 ETF':'ETF';});
+ document.querySelectorAll('a.toc-etf .sm-label').forEach(function(s){s.textContent=k?'미국 ETF TOP10':'US ETF Top 10';});
+}
+ensure();
+window.addEventListener('load',ensure);
+var n=0;var iv=setInterval(function(){ensure();if(++n>10)clearInterval(iv);},1000);
+new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-lang']});
+})();
+</script>
