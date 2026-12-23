@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-24",
+  "session_date": "2026-12-23",
+  "label": {
+    "ko": "오늘 주식 빅뉴스",
+    "en": "Today's big market news"
+  },
+  "title": {
+    "ko": "나스닥 25,000선 회복, 엔비디아 반등이 반도체 상승 주도",
+    "en": "Nasdaq reclaims 25,000 as Nvidia rebound leads chip gains"
+  },
+  "summary": {
+    "ko": "12월 23일(현지시간) 뉴욕증시에서 나스닥종합지수는 1.14% 오른 25,028.96으로 25,000선을 회복했고, S&P 500은 0.82% 오른 7,378.44, 다우존스산업평균지수는 0.65% 오른 50,106.46으로 마감했습니다. 엔비디아는 약 4.4% 반등했습니다. 같은 날 발표된 11월 근원 PCE 물가는 전년 대비 3.4% 상승했습니다.",
+    "en": "On Dec 23, the Nasdaq Composite rose 1.14% to 25,028.96, reclaiming 25,000; the S&P 500 gained 0.82% to 7,378.44 and the Dow rose 0.65% to 50,106.46. Nvidia rebounded about 4.4%. November core PCE inflation was 3.4% year over year."
+  },
+  "metrics": [
+    {
+      "label": "Nasdaq",
+      "value": "25,028.96",
+      "change": "+1.14%"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,378.44",
+      "change": "+0.82%"
+    },
+    {
+      "label": "Dow",
+      "value": "50,106.46",
+      "change": "+0.65%"
+    },
+    {
+      "label": "NVIDIA",
+      "value": "$140.81",
+      "change": "+4.4%"
+    },
+    {
+      "label": {
+        "ko": "근원 PCE (11월, 전년비)",
+        "en": "Core PCE (Nov, YoY)"
+      },
+      "value": "3.4%",
+      "change": ""
+    }
+  ],
+  "sources": [
+    {
+      "label": "WSJ",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd"
+    },
+    {
+      "label": "mtimes",
+      "url": "https://mtimes.net/article/2007"
+    }
+  ],
+  "disclaimer": {
+    "ko": "사실 기반 시장 정보이며 투자 추천이 아닙니다.",
+    "en": "Factual market information. Not investment advice."
+  },
+  "update_note": "Daily ops: replace this file only; hero renders date/title/summary/metrics/sources automatically."
+}
