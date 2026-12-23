@@ -1,73 +1,73 @@
 {
  "meta": {
   "product": "FormD Wire",
-  "generated_at": "2026-12-23T07:07:08+00:00",
-  "window_start": "2026-12-16",
-  "window_end": "2026-12-22",
+  "generated_at": "2026-12-23T23:04:36+00:00",
+  "window_start": "2026-12-17",
+  "window_end": "2026-12-23",
   "days": 7,
-  "records": 1718,
+  "records": 1508,
   "failures": 0,
   "source": "SEC EDGAR Form D filings (efts.sec.gov, data.sec.gov, sec.gov/Archives)",
   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D",
   "disclaimer": "Form D is a notice of a private offering, not a closing or a performance record. Amounts are self-reported. Not investment advice."
  },
  "stats": {
-  "filings_total": 1718,
-  "new_filings": 1100,
-  "amendments": 618,
-  "pooled_new": 663,
-  "operating_new": 437,
-  "emerging_managers": 643,
-  "general_solicitation": 44,
-  "external_marketer": 31,
-  "stated_capital": 18737966156,
-  "pooled_capital": 12381153621,
-  "median_offering": 830760,
+  "filings_total": 1508,
+  "new_filings": 952,
+  "amendments": 556,
+  "pooled_new": 577,
+  "operating_new": 375,
+  "emerging_managers": 565,
+  "general_solicitation": 37,
+  "external_marketer": 27,
+  "stated_capital": 18210714339,
+  "pooled_capital": 14594416199,
+  "median_offering": 750000,
   "by_strategy": [
    {
     "label": "Venture capital",
-    "count": 226,
-    "capital": 6875690598
+    "count": 197,
+    "capital": 5297710300
+   },
+   {
+    "label": "Private credit",
+    "count": 26,
+    "capital": 5030000000
    },
    {
     "label": "Private equity",
-    "count": 196,
-    "capital": 2164370996
+    "count": 170,
+    "capital": 1558871717
    },
    {
     "label": "Real estate",
-    "count": 12,
+    "count": 9,
     "capital": 1500125000
    },
    {
     "label": "Other pooled",
-    "count": 89,
-    "capital": 1371248734
+    "count": 79,
+    "capital": 927990889
    },
    {
     "label": "Hedge fund",
-    "count": 49,
+    "count": 39,
     "capital": 200000000
    },
    {
-    "label": "Private credit",
-    "count": 29,
-    "capital": 180000000
-   },
-   {
     "label": "Co-investment",
-    "count": 39,
+    "count": 37,
     "capital": 76199280
    },
    {
-    "label": "Secondaries",
-    "count": 9,
-    "capital": 10000000
+    "label": "Infrastructure",
+    "count": 14,
+    "capital": 3519013
    },
    {
-    "label": "Infrastructure",
-    "count": 13,
-    "capital": 3519013
+    "label": "Secondaries",
+    "count": 5,
+    "capital": 0
    },
    {
     "label": "Fund of funds",
@@ -77,34 +77,34 @@
   ],
   "by_industry": [
    {
-    "label": "Other Technology",
-    "count": 97,
-    "capital": 1777646681
-   },
-   {
     "label": "Other",
-    "count": 66,
-    "capital": 1242810533
+    "count": 55,
+    "capital": 888694835
    },
    {
     "label": "Other Real Estate",
-    "count": 38,
-    "capital": 1044570635
+    "count": 27,
+    "capital": 572430635
    },
    {
     "label": "Commercial",
     "count": 34,
-    "capital": 548052054
+    "capital": 540051788
    },
    {
     "label": "Investing",
     "count": 10,
-    "capital": 528000023
+    "capital": 333000023
    },
    {
     "label": "Other Health Care",
-    "count": 23,
-    "capital": 426426549
+    "count": 19,
+    "capital": 267161680
+   },
+   {
+    "label": "Other Technology",
+    "count": 70,
+    "capital": 261660639
    },
    {
     "label": "Biotechnology",
@@ -113,128 +113,128 @@
    },
    {
     "label": "Residential",
-    "count": 25,
-    "capital": 152068117
+    "count": 26,
+    "capital": 155585334
    }
   ],
   "by_state": [
    {
-    "label": "CA",
-    "count": 161,
-    "capital": 4322735590
+    "label": "NY",
+    "count": 133,
+    "capital": 6265952069
    },
    {
     "label": "VA",
-    "count": 14,
-    "capital": 2334704600
+    "count": 15,
+    "capital": 2327904600
+   },
+   {
+    "label": "CA",
+    "count": 132,
+    "capital": 1847621587
    },
    {
     "label": "IL",
-    "count": 42,
-    "capital": 1635619996
-   },
-   {
-    "label": "NY",
-    "count": 142,
-    "capital": 1532706971
-   },
-   {
-    "label": "FL",
-    "count": 54,
-    "capital": 1116360269
-   },
-   {
-    "label": "CO",
-    "count": 27,
-    "capital": 745464778
-   },
-   {
-    "label": "TX",
-    "count": 88,
-    "capital": 736376930
+    "count": 39,
+    "capital": 1633513046
    },
    {
     "label": "L3",
-    "count": 5,
-    "capital": 735500000
-   },
-   {
-    "label": "NC",
-    "count": 13,
-    "capital": 713655798
+    "count": 3,
+    "capital": 735000000
    },
    {
     "label": "DE",
     "count": 107,
-    "capital": 621811400
+    "capital": 617280905
    },
    {
-    "label": "MA",
-    "count": 38,
-    "capital": 401290795
+    "label": "CO",
+    "count": 23,
+    "capital": 568384175
+   },
+   {
+    "label": "PA",
+    "count": 17,
+    "capital": 388575000
+   },
+   {
+    "label": "TX",
+    "count": 71,
+    "capital": 381928075
    },
    {
     "label": "2M",
     "count": 2,
     "capital": 380478000
+   },
+   {
+    "label": "FL",
+    "count": 40,
+    "capital": 322412302
+   },
+   {
+    "label": "OR",
+    "count": 4,
+    "capital": 313802602
    }
   ],
   "by_exemption": [
    {
     "label": "3(c) fund",
-    "count": 638
+    "count": 554
    },
    {
     "label": "Rule 506(b)",
-    "count": 619
+    "count": 539
    },
    {
     "label": "3(c)(1) fund",
-    "count": 367
+    "count": 326
    },
    {
     "label": "3(c)(7) fund",
-    "count": 366
+    "count": 306
    },
    {
     "label": "Rule 506(c) general solicitation",
-    "count": 44
+    "count": 37
    },
    {
     "label": "3C.5",
-    "count": 5
+    "count": 3
    }
   ],
   "size_mix": [
    {
     "label": "Under $1M",
-    "count": 158
+    "count": 152
    },
    {
     "label": "$1M-$5M",
-    "count": 50
+    "count": 44
    },
    {
     "label": "$5M-$25M",
-    "count": 36
+    "count": 35
    },
    {
     "label": "$25M-$100M",
-    "count": 26
+    "count": 22
    },
    {
     "label": "$100M+",
-    "count": 30
+    "count": 27
    },
    {
     "label": "Not stated",
-    "count": 363
+    "count": 297
    }
   ],
   "tiers": {
-   "A": 48,
-   "B": 218,
-   "C": 834
+   "A": 38,
+   "B": 193,
+   "C": 721
   }
  },
  "trend": [
@@ -244,124 +244,66 @@
   },
   {
    "date": "2026-12-03",
-   "filings": 285
+   "filings": 485
   },
   {
    "date": "2026-12-04",
-   "filings": 426
+   "filings": 421
   },
   {
    "date": "2026-12-07",
-   "filings": 274
+   "filings": 353
   },
   {
    "date": "2026-12-08",
-   "filings": 403
+   "filings": 235
   },
   {
    "date": "2026-12-09",
-   "filings": 372
+   "filings": 466
   },
   {
    "date": "2026-12-10",
-   "filings": 379
+   "filings": 279
   },
   {
    "date": "2026-12-11",
-   "filings": 350
+   "filings": 342
   },
   {
    "date": "2026-12-14",
-   "filings": 385
+   "filings": 399
   },
   {
    "date": "2026-12-15",
-   "filings": 390
+   "filings": 284
   },
   {
    "date": "2026-12-16",
-   "filings": 508
+   "filings": 564
   },
   {
    "date": "2026-12-17",
-   "filings": 473
+   "filings": 465
   },
   {
    "date": "2026-12-18",
-   "filings": 523
+   "filings": 588
   },
   {
    "date": "2026-12-21",
-   "filings": 405
+   "filings": 370
   },
   {
    "date": "2026-12-22",
-   "filings": 427
+   "filings": 534
+  },
+  {
+   "date": "2026-12-23",
+   "filings": 195
   }
  ],
  "preview": [
-  {
-   "accession": "0002170709-26-000001",
-   "cik": "0002170709",
-   "entity_name": "Multifamily Reset Fund I, LLC",
-   "entity_type": "Limited Liability Company",
-   "year_of_inc": "2026",
-   "city": "Palm Beach Gardens",
-   "state": "FL",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Other",
-   "fund_type": null,
-   "is_pooled": false,
-   "offering": 250000000,
-   "sold": 0,
-   "remaining": 250000000,
-   "investors": 0,
-   "min_investment": 250000,
-   "exemptions": [
-    "506C"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": false,
-   "strategy": "Other",
-   "strategy_source": "industry group",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "multifamily reset",
-   "principal": "Daniel Wallace",
-   "persons": [
-    {
-     "name": "Daniel Wallace",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Nate Armstrong",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Christopher Lavin",
-     "roles": [
-      "Executive Officer"
-     ]
-    }
-   ],
-   "signer_title": "Chief Investment Officer",
-   "score": 82,
-   "tier": "A",
-   "headline": "Other offering, targeting $250M, first Form D on record, first sale not yet made, 506(c) general solicitation",
-   "filed": "2026-12-16",
-   "form": "D",
-   "location": "Palm Beach Gardens, FL",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2170709/000217070926000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2170709/000217070926000001/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
   {
    "accession": "0002170761-26-000001",
    "cik": "0002170761",
@@ -739,9 +681,7 @@
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168326/000216832626000001/",
    "non_accredited": false,
    "sibling_filings": 0
-  }
- ],
- "latest": [
+  },
   {
    "accession": "0002171178-26-000001",
    "cik": "0002171178",
@@ -817,206 +757,307 @@
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171178/000217117826000001/",
    "non_accredited": false,
    "sibling_filings": 0
-  },
+  }
+ ],
+ "latest": [
   {
-   "accession": "0002169811-26-000001",
-   "cik": "0002169811",
-   "entity_name": "Tecum Essential Services Fund, L.P.",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2026",
-   "city": "Wexford",
-   "state": "PA",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Private Equity Fund",
-   "is_pooled": true,
-   "offering": 300000000,
-   "sold": 21909414,
-   "remaining": 278090586,
-   "investors": 35,
-   "min_investment": 15000,
-   "exemptions": [
-    "506B",
-    "3C",
-    "3C.1"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": false,
-   "has_external_marketer": true,
-   "strategy": "Private equity",
-   "strategy_source": "filing type",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "tecum essential services",
-   "principal": "- TECUM ESSENTIAL SERVICES GP, LLC",
-   "persons": [
-    {
-     "name": "- TECUM ESSENTIAL SERVICES GP, LLC",
-     "roles": [
-      "Executive Officer",
-      "Director"
-     ]
-    },
-    {
-     "name": "STEPHEN GURGOVITS, JR.",
-     "roles": [
-      "Executive Officer",
-      "Director"
-     ]
-    },
-    {
-     "name": "TYSON SMITH",
-     "roles": [
-      "Executive Officer",
-      "Director"
-     ]
-    },
-    {
-     "name": "MATTHEW HARNETT",
-     "roles": [
-      "Executive Officer",
-      "Director",
-      "Promoter"
-     ]
-    }
-   ],
-   "signer_title": "President of Manager of General Partner",
-   "score": 65,
-   "tier": "A",
-   "headline": "Private equity fund, targeting $300M, first Form D on record, $21.9M already sold",
-   "filed": "2026-12-22",
-   "form": "D",
-   "location": "Wexford, PA",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169811/000216981126000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2169811/000216981126000001/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
-   "accession": "0000945621-26-001628",
-   "cik": "0002171361",
-   "entity_name": "CSC CVR Holdings, L.P.",
+   "accession": "0002168546-26-000001",
+   "cik": "0002168546",
+   "entity_name": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P.",
    "entity_type": "Limited Partnership",
    "year_of_inc": "2026",
    "city": "New York",
    "state": "NY",
    "jurisdiction": "DELAWARE",
    "industry_group": "Pooled Investment Fund",
-   "fund_type": "Private Equity Fund",
+   "fund_type": "Hedge Fund",
    "is_pooled": true,
-   "offering": 275000000,
-   "sold": 0,
-   "remaining": 275000000,
-   "investors": 0,
-   "min_investment": 0,
+   "offering": 2500000000,
+   "sold": 198351100,
+   "remaining": 2301648900,
+   "investors": 21,
+   "min_investment": 10000000,
    "exemptions": [
     "506B",
     "3C",
-    "3C.1",
     "3C.7"
    ],
    "is_amendment": false,
-   "first_sale_pending": true,
-   "has_external_marketer": false,
-   "strategy": "Private equity",
-   "strategy_source": "filing type",
+   "first_sale_pending": false,
+   "has_external_marketer": true,
+   "strategy": "Private credit",
+   "strategy_source": "name",
    "first_time": true,
    "prior_form_d_count": 0,
    "last_prior_filing": null,
-   "manager_key": "csc cvr",
-   "principal": "N/A CSC CVR GP, LLC",
+   "manager_key": "anchorage credit te",
+   "principal": "n/a Anchorage Credit Opportunities Fund X GP, L.L.C.",
    "persons": [
     {
-     "name": "N/A CSC CVR GP, LLC",
+     "name": "n/a Anchorage Credit Opportunities Fund X GP, L.L.C.",
      "roles": [
       "Promoter"
      ]
     },
     {
-     "name": "N/A CSC GP V LLC",
-     "roles": [
-      "Promoter"
-     ]
-    },
-    {
-     "name": "David Thomas",
+     "name": "n/a Anchorage Opportunities Advisor, L.L.C.",
      "roles": [
       "Executive Officer"
      ]
     },
     {
-     "name": "Christopher Bloise",
+     "name": "Thibault Gournay",
      "roles": [
       "Executive Officer"
      ]
     },
     {
-     "name": "Michael Delaney",
+     "name": "Yale Baron",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Robert Dunleavy",
      "roles": [
       "Executive Officer"
      ]
     }
    ],
-   "signer_title": "Chief Compliance Officer",
-   "score": 67,
+   "signer_title": "Managing Director and CCO of the Investment Manager",
+   "score": 65,
    "tier": "A",
-   "headline": "Private equity fund, targeting $275M, first Form D on record, first sale not yet made",
-   "filed": "2026-12-22",
+   "headline": "Private credit fund, targeting $2.50B, first Form D on record, $198M already sold",
+   "filed": "2026-12-23",
    "form": "D",
    "location": "New York, NY",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2171361/000094562126001628/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171361/000094562126001628/",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168546/000216854626000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168546/000216854626000001/",
    "non_accredited": false,
    "sibling_filings": 0
   },
   {
-   "accession": "0002098905-26-000002",
-   "cik": "0002098905",
-   "entity_name": "Pemberton Direct Lending SCSp SICAV-RAIF - PEMBERTON MDF V (US-LEVERED)",
+   "accession": "0002168451-26-000001",
+   "cik": "0002168451",
+   "entity_name": "Anchorage Credit Opportunities Onshore Fund X, L.P.",
    "entity_type": "Limited Partnership",
-   "year_of_inc": "2025",
-   "city": "Senningerberg",
-   "state": "N4",
-   "jurisdiction": "LUXEMBOURG",
+   "year_of_inc": "2026",
+   "city": "New York",
+   "state": "NY",
+   "jurisdiction": "DELAWARE",
    "industry_group": "Pooled Investment Fund",
-   "fund_type": "Other Investment Fund",
+   "fund_type": "Hedge Fund",
    "is_pooled": true,
-   "offering": 250000000,
-   "sold": 0,
-   "remaining": 250000000,
-   "investors": 3,
+   "offering": 2500000000,
+   "sold": 251350000,
+   "remaining": 2248650000,
+   "investors": 36,
    "min_investment": 10000000,
    "exemptions": [
-    "506B"
+    "506B",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": true,
+   "strategy": "Private credit",
+   "strategy_source": "name",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "anchorage credit",
+   "principal": "n/a Anchorage Credit Opportunities Fund X GP, L.L.C.",
+   "persons": [
+    {
+     "name": "n/a Anchorage Credit Opportunities Fund X GP, L.L.C.",
+     "roles": [
+      "Promoter"
+     ]
+    },
+    {
+     "name": "n/a Anchorage Opportunities Advisor, L.L.C.",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Thibault Gournay",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Yale Baron",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Robert Dunleavy",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Managing Director and CCO of the Investment Manager",
+   "score": 65,
+   "tier": "A",
+   "headline": "Private credit fund, targeting $2.50B, first Form D on record, $251M already sold",
+   "filed": "2026-12-23",
+   "form": "D",
+   "location": "New York, NY",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168451/000216845126000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168451/000216845126000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002102627-26-000001",
+   "cik": "0002102627",
+   "entity_name": "CF Venture Partners XVI, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2025",
+   "city": "Norwalk",
+   "state": "CT",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Private Equity Fund",
+   "is_pooled": true,
+   "offering": 600000000,
+   "sold": 544015000,
+   "remaining": 55985000,
+   "investors": 162,
+   "min_investment": 0,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.7"
    ],
    "is_amendment": true,
    "first_sale_pending": false,
-   "has_external_marketer": false,
-   "strategy": "Private credit",
+   "has_external_marketer": true,
+   "strategy": "Venture capital",
    "strategy_source": "name",
    "first_time": false,
    "prior_form_d_count": 1,
-   "last_prior_filing": "2026-04-08",
-   "manager_key": "pemberton direct lending scsp sicav raif pemberton mdf us levered",
-   "principal": "Douglass Welch",
+   "last_prior_filing": "2025-12-23",
+   "manager_key": "cf venture xvi",
+   "principal": "N/A Fairfield Partners XVI L.P.",
    "persons": [
     {
-     "name": "Douglass Welch",
+     "name": "N/A Fairfield Partners XVI L.P.",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Mark Anson",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Mark Hoeing",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Sharad Samy",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Robert Pavey",
      "roles": [
       "Director"
      ]
     }
    ],
-   "signer_title": "Director of the General Partner",
-   "score": 28,
+   "signer_title": "President and CEO",
+   "score": 34,
    "tier": "C",
-   "headline": "Private credit fund, targeting $250M",
-   "filed": "2026-12-22",
+   "headline": "Venture capital fund, targeting $600M, $544M already sold",
+   "filed": "2026-12-23",
    "form": "D/A",
-   "location": "London",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2098905/000209890526000002/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2098905/000209890526000002/",
+   "location": "Norwalk, CT",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2102627/000210262726000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2102627/000210262726000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002099560-26-000002",
+   "cik": "0002099560",
+   "entity_name": "Horizon MH Communities Fund III, L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2025",
+   "city": "Crofton",
+   "state": "MD",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Other Real Estate",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 400000000,
+   "sold": 178936650,
+   "remaining": 221063350,
+   "investors": 17,
+   "min_investment": 0,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.5"
+   ],
+   "is_amendment": true,
+   "first_sale_pending": false,
+   "has_external_marketer": true,
+   "strategy": "Other Real Estate",
+   "strategy_source": "industry group",
+   "first_time": false,
+   "prior_form_d_count": 2,
+   "last_prior_filing": "2026-12-09",
+   "manager_key": "horizon mh communities",
+   "principal": ". Horizon MH Fund III GP, LLC",
+   "persons": [
+    {
+     "name": ". Horizon MH Fund III GP, LLC",
+     "roles": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Ryan Hotchkiss",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Drew Odabashian",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Cory Cregger",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Manager of the General Partner of the Issuer",
+   "score": 34,
+   "tier": "C",
+   "headline": "Other Real Estate offering, targeting $400M, $179M already sold",
+   "filed": "2026-12-23",
+   "form": "D/A",
+   "location": "Crofton, MD",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2099560/000209956026000002/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2099560/000209956026000002/",
    "non_accredited": false,
    "sibling_filings": 0
   }
