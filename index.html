@@ -72,7 +72,8 @@
     <div class="wrap hero-grid">
       <div>
         <div class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">SEC EDGAR · Form D filing parser &amp; structured data feed</span> · <span id="report-updated">updated every trading day</span></div>
-        <h1 data-i18n="hero.title">SEC Form D filings,<br><em>parsed &amp; structured</em></h1>
+        <h1 data-i18n="hero.title">SEC Form D filings</h1>
+        <article id="fdw-big-news" class="fdw-big-news" aria-live="polite"></article>
         <p class="hero-sub" data-i18n="hero.sub">
           FormD Wire downloads public SEC EDGAR Form D and D/A XML filings, parses every field, flags amendments and duplicates, and
           publishes a structured CSV/JSON feed you can filter, sort and export — plus a fact-based snapshot of index closes, sector
@@ -551,7 +552,7 @@
 
 <script src="assets/config.js?v=20261218l"></script>
 <script src="assets/util.js?v=20261218i"></script>
-<script src="assets/i18n-ko.js?v=20261219e"></script>
+<script src="assets/i18n-ko.js?v=20261224a"></script>
 <script src="assets/i18n.js?v=20261219d"></script>
 <script src="assets/billing.js?v=20261218l"></script>
 <script src="assets/landing.js?v=20261218l"></script>
@@ -559,6 +560,125 @@
 <script src="assets/side-menu.js?v=20261219d"></script>
 <script src="assets/top20.js?v=20261219a"></script>
 <script src="assets/master-radar.js?v=20261223a"></script>
+
+<!-- BIG NEWS + UNIVERSAL DETAIL (2026-12-24): hero news from data/big-news.json; every card/row/chip/stat opens a detail panel. Existing ETF/watch/sector modals preserved. -->
+<style>
+html,body{touch-action:pan-x pan-y pinch-zoom}
+.fdw-big-news{margin:2px 0 18px;padding:16px 18px;border:1px solid rgba(96,150,255,.45);border-radius:18px;background:linear-gradient(135deg,rgba(11,42,91,.72),rgba(13,20,38,.92));color:#eef4ff;box-sizing:border-box;cursor:pointer;touch-action:pan-x pan-y pinch-zoom}
+.fdw-big-news:hover,.fdw-big-news:focus-visible{border-color:#60a5fa;outline:none}
+.fdw-bn-label{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.06em;color:#93c5fd;text-transform:uppercase}
+.fdw-bn-label time{color:#cbd5e1;font-weight:600;letter-spacing:0;text-transform:none}
+.fdw-bn-title{margin:8px 0 8px;font-size:clamp(21px,3vw,30px);line-height:1.25;letter-spacing:-.02em;color:#fff}
+.fdw-bn-summary{margin:0;font-size:14.5px;line-height:1.65;color:#dbe7ff}
+.fdw-bn-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0 10px}
+.fdw-bn-metric{border:1px solid rgba(147,197,253,.35);border-radius:999px;padding:6px 11px;font-size:12.5px;background:rgba(15,23,42,.55);white-space:nowrap}
+.fdw-bn-metric b{color:#fff}.fdw-bn-metric .up{color:#4ade80;font-weight:800}
+.fdw-bn-foot{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;font-size:12px;color:#aebdd2}
+.fdw-bn-foot a{color:#bfdbfe}
+[data-fdw-detail]{cursor:pointer;touch-action:pan-x pan-y pinch-zoom}
+[data-fdw-detail]:focus-visible{outline:2px solid #60a5fa;outline-offset:2px}
+#fdw-detail-modal{position:fixed;inset:0;z-index:12000;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;background:rgba(2,6,23,.74);touch-action:pan-x pan-y pinch-zoom}
+#fdw-detail-modal[hidden]{display:none!important}
+.fdw-detail-card{position:relative;width:min(94vw,620px);max-height:88vh;overflow:auto;box-sizing:border-box;border:1px solid rgba(148,163,184,.35);border-radius:18px;background:#0d1426;color:#e6edf3;padding:24px 24px 18px;box-shadow:0 24px 70px rgba(0,0,0,.55);touch-action:pan-x pan-y pinch-zoom;overscroll-behavior:contain}
+.fdw-detail-close{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;border-radius:999px;background:rgba(148,163,184,.16);color:#e6edf3;font-size:22px;line-height:1;cursor:pointer}
+.fdw-detail-eyebrow{font-size:12px;font-weight:800;letter-spacing:.05em;color:#93c5fd;margin:0 42px 6px 0;text-transform:uppercase}
+.fdw-detail-title{font-size:23px;line-height:1.3;margin:0 42px 12px 0;word-break:break-word}
+.fdw-detail-body{font-size:14.5px;line-height:1.7;color:#dbe7ff}
+.fdw-detail-body p{margin:0 0 10px;word-break:break-word}
+.fdw-detail-body ul{margin:8px 0 12px;padding-left:20px}
+.fdw-detail-body li{margin:5px 0}
+.fdw-detail-meta{margin-top:14px;padding-top:12px;border-top:1px solid rgba(148,163,184,.22);font-size:12.5px;color:#94a3b8;line-height:1.6}
+@media(max-width:640px){.fdw-big-news{padding:14px 14px 12px;margin-bottom:14px}.fdw-bn-summary{font-size:13.5px}.fdw-detail-card{padding:20px 16px 16px}.fdw-detail-title{font-size:20px}}
+</style>
+<div id="fdw-detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="fdw-detail-title"><div class="fdw-detail-card"><button class="fdw-detail-close" id="fdw-detail-close" type="button" aria-label="Close">&times;</button><p class="fdw-detail-eyebrow" id="fdw-detail-eyebrow"></p><h3 class="fdw-detail-title" id="fdw-detail-title"></h3><div class="fdw-detail-body" id="fdw-detail-body"></div><div class="fdw-detail-meta" id="fdw-detail-meta"></div></div></div>
+<script>
+(function(){
+var news=null,lastFocus=null;
+function lang(){try{var s=localStorage.getItem('fdw:lang');if(s==='ko'||s==='en')return s;}catch(e){}return (document.documentElement.getAttribute('data-lang')||document.documentElement.lang||'en').toLowerCase().indexOf('ko')===0?'ko':'en';}
+function ko(){return lang()==='ko';}
+function pick(v){if(v==null)return'';if(typeof v==='string')return v;return v[lang()]||v.en||v.ko||'';}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function renderNews(){
+ var box=document.getElementById('fdw-big-news');if(!box||!news)return;
+ var metrics=(news.metrics||[]).map(function(m){return '<span class="fdw-bn-metric">'+esc(pick(m.label))+' <b>'+esc(m.value)+'</b>'+(m.change?' <span class="up">'+esc(m.change)+'</span>':'')+'</span>';}).join('');
+ var sources=(news.sources||[]).map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label||s.url)+'</a>';}).join(' · ');
+ box.innerHTML='<div class="fdw-bn-label"><span>📰 '+esc(pick(news.label)||(ko()?'오늘 주식 빅뉴스':"Today's big market news"))+'</span><time>'+esc(news.date||'')+(news.session_date?' · '+(ko()?'미국장 ':'US session ')+esc(news.session_date):'')+'</time></div>'
+  +'<h2 class="fdw-bn-title">'+esc(pick(news.title))+'</h2><p class="fdw-bn-summary">'+esc(pick(news.summary))+'</p>'
+  +(metrics?'<div class="fdw-bn-metrics">'+metrics+'</div>':'')
+  +'<div class="fdw-bn-foot"><span>'+esc(pick(news.disclaimer))+' Not investment advice.</span>'+(sources?'<span>'+(ko()?'출처':'Source')+': '+sources+'</span>':'')+'</div>';
+ box.setAttribute('data-fdw-detail','1');box.setAttribute('tabindex','0');box.setAttribute('role','button');box.setAttribute('aria-haspopup','dialog');
+}
+fetch('data/big-news.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){news=d;renderNews();}).catch(function(){});
+document.addEventListener('fdw:lang',renderNews);
+new MutationObserver(renderNews).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang','lang']});
+
+/* Universal detail panel */
+var modal=document.getElementById('fdw-detail-modal');
+var SEL='.fdw-big-news,.stat,.fdw-chip,.tape-row,.hero-flow-row,.hero-flows-stats>div,.fr-row,.fdw-row,.ticker-item,.plan,.feature,.problem-item,.who-item,.note-box,.section-head,.mod-card,.sample-grid>* ,#weekly-snapshot li,section li,table tbody tr,[class*="-card"],[class*="-row"],[class*="-item"],[class*="card"],[class*="stat"]';
+var SKIP='tr.mr-fcr,[data-top20-open],[data-filer-tab],a,button,input,select,textarea,summary,label,nav,header,.side-menu,.topbar,[role="dialog"],.e10-card,.e10-overlay,.fdw-sector-item,.fdw-watch-item,#fdw-alertbar,#fdw-alert-modal,#fdw-modal,.crypto-modal-overlay';
+function clean(s){return String(s||'').replace(/\s+/g,' ').trim();}
+function lines(el){
+ var clone=el.cloneNode(true);
+ clone.querySelectorAll('script,style,button,a.btn').forEach(function(n){n.remove();});
+ var raw=(clone.innerText||clone.textContent||'').split(/\n+/).map(clean).filter(Boolean);
+ var seen={},out=[];raw.forEach(function(x){if(!seen[x]){seen[x]=1;out.push(x);}});
+ return out;
+}
+function sectionTitle(el){
+ var sec=el.closest('section');if(!sec)return ko()?'상세 소개':'Details';
+ var h=sec.querySelector('.section-head h2,.section-head h3,h2,h3,.eyebrow');
+ return h?clean(h.innerText||h.textContent):(ko()?'상세 소개':'Details');
+}
+function openDetail(el){
+ var ls=lines(el);if(!ls.length)return;
+ var titleEl=el.querySelector('h1,h2,h3,h4,.fdw-bn-title,.stat-value,.tape-name,.e10-tk,strong,b');
+ var title=titleEl?clean(titleEl.innerText||titleEl.textContent):ls[0];
+ if(!title)title=ls[0];
+ var body=ls.filter(function(x){return x!==title;});
+ lastFocus=document.activeElement;
+ document.getElementById('fdw-detail-eyebrow').textContent=sectionTitle(el);
+ document.getElementById('fdw-detail-title').textContent=title;
+ var html='';
+ if(body.length===1)html='<p>'+esc(body[0])+'</p>';
+ else if(body.length>1)html=body.slice(0,3).map(function(x){return '<p>'+esc(x)+'</p>';}).join('')+(body.length>3?'<ul>'+body.slice(3,24).map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':'');
+ else html='<p>'+esc(ko()?'이 항목의 공개 데이터 상세입니다. 화면에 표시된 수치와 설명을 기준으로 확인하세요.':'Public-data detail for this item, based on the figures and description shown on the page.')+'</p>';
+ document.getElementById('fdw-detail-body').innerHTML=html;
+ document.getElementById('fdw-detail-meta').textContent=(ko()?'공개 데이터 기준 · 투자 추천이 아닙니다. ':'Based on public data. Not investment advice. ')+'Not investment advice.';
+ modal.hidden=false;
+ document.getElementById('fdw-detail-close').focus();
+}
+function closeDetail(){modal.hidden=true;if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+document.getElementById('fdw-detail-close').addEventListener('click',closeDetail);
+modal.addEventListener('click',function(e){if(e.target===modal)closeDetail();});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'&&!modal.hidden){closeDetail();return;}
+ if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.hasAttribute&&e.target.hasAttribute('data-fdw-detail')){e.preventDefault();openDetail(e.target);}
+});
+document.addEventListener('click',function(e){
+ if(!modal.hidden&&e.target.closest&&e.target.closest('#fdw-detail-modal'))return;
+ if(e.target.closest&&e.target.closest(SKIP))return;
+ var el=e.target.closest?e.target.closest(SEL):null;
+ if(!el||el.closest(SKIP))return;
+ if(el.tagName==='A'||el.tagName==='BUTTON')return;
+ openDetail(el);
+});
+function enhance(){
+ document.querySelectorAll(SEL).forEach(function(el){
+  if(el.closest(SKIP)||el.tagName==='A'||el.tagName==='BUTTON')return;
+  if(!clean(el.innerText||el.textContent))return;
+  el.setAttribute('data-fdw-detail','1');
+  if(!el.hasAttribute('tabindex'))el.setAttribute('tabindex','0');
+  if(!el.hasAttribute('role'))el.setAttribute('role','button');
+  el.setAttribute('aria-haspopup','dialog');
+ });
+}
+enhance();
+window.addEventListener('load',enhance);
+var n=0,iv=setInterval(function(){enhance();if(++n>20)clearInterval(iv);},1000);
+new MutationObserver(function(){enhance();}).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+
 </body>
 </html>
 
