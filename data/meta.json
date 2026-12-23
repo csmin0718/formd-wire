@@ -1,62 +1,62 @@
 {
  "meta": {
   "product": "FormD Wire",
-  "generated_at": "2026-12-22T23:12:22+00:00",
+  "generated_at": "2026-12-23T07:07:08+00:00",
   "window_start": "2026-12-16",
   "window_end": "2026-12-22",
   "days": 7,
-  "records": 1572,
+  "records": 1718,
   "failures": 0,
   "source": "SEC EDGAR Form D filings (efts.sec.gov, data.sec.gov, sec.gov/Archives)",
   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D",
   "disclaimer": "Form D is a notice of a private offering, not a closing or a performance record. Amounts are self-reported. Not investment advice."
  },
  "stats": {
-  "filings_total": 1572,
-  "new_filings": 954,
+  "filings_total": 1718,
+  "new_filings": 1100,
   "amendments": 618,
-  "pooled_new": 571,
-  "operating_new": 383,
-  "emerging_managers": 556,
-  "general_solicitation": 43,
-  "external_marketer": 26,
-  "stated_capital": 17638137952,
-  "pooled_capital": 12026111442,
-  "median_offering": 976500,
+  "pooled_new": 663,
+  "operating_new": 437,
+  "emerging_managers": 643,
+  "general_solicitation": 44,
+  "external_marketer": 31,
+  "stated_capital": 18737966156,
+  "pooled_capital": 12381153621,
+  "median_offering": 830760,
   "by_strategy": [
    {
     "label": "Venture capital",
-    "count": 205,
-    "capital": 6682909687
+    "count": 226,
+    "capital": 6875690598
    },
    {
     "label": "Private equity",
-    "count": 163,
-    "capital": 2159899947
+    "count": 196,
+    "capital": 2164370996
    },
    {
     "label": "Real estate",
-    "count": 7,
+    "count": 12,
     "capital": 1500125000
    },
    {
     "label": "Other pooled",
-    "count": 84,
-    "capital": 1243935565
+    "count": 89,
+    "capital": 1371248734
    },
    {
     "label": "Hedge fund",
-    "count": 42,
+    "count": 49,
     "capital": 200000000
    },
    {
     "label": "Private credit",
-    "count": 18,
-    "capital": 150000000
+    "count": 29,
+    "capital": 180000000
    },
    {
     "label": "Co-investment",
-    "count": 31,
+    "count": 39,
     "capital": 76199280
    },
    {
@@ -66,8 +66,8 @@
    },
    {
     "label": "Infrastructure",
-    "count": 11,
-    "capital": 3041963
+    "count": 13,
+    "capital": 3519013
    },
    {
     "label": "Fund of funds",
@@ -78,50 +78,50 @@
   "by_industry": [
    {
     "label": "Other Technology",
-    "count": 86,
-    "capital": 1653035686
+    "count": 97,
+    "capital": 1777646681
    },
    {
     "label": "Other",
-    "count": 62,
-    "capital": 1179310933
+    "count": 66,
+    "capital": 1242810533
    },
    {
     "label": "Other Real Estate",
-    "count": 34,
-    "capital": 808603808
+    "count": 38,
+    "capital": 1044570635
    },
    {
     "label": "Commercial",
-    "count": 33,
-    "capital": 515632054
-   },
-   {
-    "label": "Other Health Care",
-    "count": 22,
-    "capital": 424426549
+    "count": 34,
+    "capital": 548052054
    },
    {
     "label": "Investing",
-    "count": 8,
-    "capital": 420000023
+    "count": 10,
+    "capital": 528000023
+   },
+   {
+    "label": "Other Health Care",
+    "count": 23,
+    "capital": 426426549
    },
    {
     "label": "Biotechnology",
-    "count": 11,
-    "capital": 155757787
+    "count": 16,
+    "capital": 159683509
    },
    {
     "label": "Residential",
-    "count": 23,
-    "capital": 139503117
+    "count": 25,
+    "capital": 152068117
    }
   ],
   "by_state": [
    {
     "label": "CA",
-    "count": 144,
-    "capital": 4126638090
+    "count": 161,
+    "capital": 4322735590
    },
    {
     "label": "VA",
@@ -130,18 +130,28 @@
    },
    {
     "label": "IL",
-    "count": 37,
-    "capital": 1515619996
+    "count": 42,
+    "capital": 1635619996
    },
    {
     "label": "NY",
-    "count": 115,
-    "capital": 1430956971
+    "count": 142,
+    "capital": 1532706971
    },
    {
     "label": "FL",
-    "count": 48,
-    "capital": 1099735269
+    "count": 54,
+    "capital": 1116360269
+   },
+   {
+    "label": "CO",
+    "count": 27,
+    "capital": 745464778
+   },
+   {
+    "label": "TX",
+    "count": 88,
+    "capital": 736376930
    },
    {
     "label": "L3",
@@ -149,56 +159,46 @@
     "capital": 735500000
    },
    {
-    "label": "CO",
-    "count": 25,
-    "capital": 731171962
-   },
-   {
     "label": "NC",
-    "count": 12,
+    "count": 13,
     "capital": 713655798
    },
    {
     "label": "DE",
-    "count": 90,
-    "capital": 612295301
-   },
-   {
-    "label": "TX",
-    "count": 79,
-    "capital": 610376930
+    "count": 107,
+    "capital": 621811400
    },
    {
     "label": "MA",
-    "count": 35,
-    "capital": 397290795
+    "count": 38,
+    "capital": 401290795
    },
    {
     "label": "2M",
-    "count": 1,
+    "count": 2,
     "capital": 380478000
    }
   ],
   "by_exemption": [
    {
     "label": "3(c) fund",
-    "count": 547
+    "count": 638
    },
    {
     "label": "Rule 506(b)",
-    "count": 528
+    "count": 619
    },
    {
     "label": "3(c)(1) fund",
-    "count": 318
+    "count": 367
    },
    {
     "label": "3(c)(7) fund",
-    "count": 308
+    "count": 366
    },
    {
     "label": "Rule 506(c) general solicitation",
-    "count": 43
+    "count": 44
    },
    {
     "label": "3C.5",
@@ -208,40 +208,36 @@
   "size_mix": [
    {
     "label": "Under $1M",
-    "count": 134
+    "count": 158
    },
    {
     "label": "$1M-$5M",
-    "count": 46
+    "count": 50
    },
    {
     "label": "$5M-$25M",
-    "count": 35
+    "count": 36
    },
    {
     "label": "$25M-$100M",
-    "count": 23
+    "count": 26
    },
    {
     "label": "$100M+",
-    "count": 29
+    "count": 30
    },
    {
     "label": "Not stated",
-    "count": 304
+    "count": 363
    }
   ],
   "tiers": {
-   "A": 44,
-   "B": 204,
-   "C": 706
+   "A": 48,
+   "B": 218,
+   "C": 834
   }
  },
  "trend": [
-  {
-   "date": "2026-12-01",
-   "filings": 355
-  },
   {
    "date": "2026-12-02",
    "filings": 338
@@ -260,15 +256,15 @@
   },
   {
    "date": "2026-12-08",
-   "filings": 426
+   "filings": 403
   },
   {
    "date": "2026-12-09",
-   "filings": 365
+   "filings": 372
   },
   {
    "date": "2026-12-10",
-   "filings": 363
+   "filings": 379
   },
   {
    "date": "2026-12-11",
@@ -296,11 +292,11 @@
   },
   {
    "date": "2026-12-21",
-   "filings": 496
+   "filings": 405
   },
   {
    "date": "2026-12-22",
-   "filings": 336
+   "filings": 427
   }
  ],
  "preview": [
@@ -478,6 +474,56 @@
    "location": "New York, NY",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/2171240/000217124026000001/primary_doc.xml",
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171240/000217124026000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002164696-26-000003",
+   "cik": "0002164696",
+   "entity_name": "METASPEAR LTD.",
+   "entity_type": "Limited Liability Company",
+   "year_of_inc": "2025",
+   "city": "New York",
+   "state": "NY",
+   "jurisdiction": "NEW YORK",
+   "industry_group": "Investing",
+   "fund_type": null,
+   "is_pooled": false,
+   "offering": 100000000,
+   "sold": 0,
+   "remaining": 100000000,
+   "investors": 0,
+   "min_investment": 100,
+   "exemptions": [
+    "506C"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": true,
+   "strategy": "Investing",
+   "strategy_source": "industry group",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "metaspear",
+   "principal": "JOSHUA MC GREG WASHINGTON",
+   "persons": [
+    {
+     "name": "JOSHUA MC GREG WASHINGTON",
+     "roles": [
+      "Director"
+     ]
+    }
+   ],
+   "signer_title": "Director",
+   "score": 80,
+   "tier": "A",
+   "headline": "Investing offering, targeting $100M, first Form D on record, 506(c) general solicitation",
+   "filed": "2026-12-17",
+   "form": "D",
+   "location": "New York, NY",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2164696/000216469626000003/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2164696/000216469626000003/",
    "non_accredited": false,
    "sibling_filings": 0
   },
@@ -691,82 +737,6 @@
    "location": "Mikhmoret",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/2168326/000216832626000001/primary_doc.xml",
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168326/000216832626000001/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
-   "accession": "0002171178-26-000001",
-   "cik": "0002171178",
-   "entity_name": "Venus Energy Holdings LP",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2026",
-   "city": "Lewes",
-   "state": "DE",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Private Equity Fund",
-   "is_pooled": true,
-   "offering": 500000000,
-   "sold": 211000000,
-   "remaining": 289000000,
-   "investors": 7,
-   "min_investment": 10000000,
-   "exemptions": [
-    "506C",
-    "3C",
-    "3C.7"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": false,
-   "has_external_marketer": false,
-   "strategy": "Private equity",
-   "strategy_source": "filing type",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "venus energy",
-   "principal": "- Venus Energy LLC",
-   "persons": [
-    {
-     "name": "- Venus Energy LLC",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "- Venus Energy GP LLC",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Daniel Rottenberg",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Elisabeth Eljuri",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Ivan Sandrea",
-     "roles": [
-      "Executive Officer"
-     ]
-    }
-   ],
-   "signer_title": "Manager of the General Partner of the Issuer",
-   "score": 74,
-   "tier": "A",
-   "headline": "Private equity fund, targeting $500M, first Form D on record, $211M already sold, 506(c) general solicitation",
-   "filed": "2026-12-22",
-   "form": "D",
-   "location": "Lewes, DE",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2171178/000217117826000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171178/000217117826000001/",
    "non_accredited": false,
    "sibling_filings": 0
   }
