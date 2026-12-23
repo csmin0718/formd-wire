@@ -784,3 +784,26 @@ else{var hero=document.querySelector('.hero');if(hero&&hero.parentNode){hero.par
 new MutationObserver(function(){render();}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
 </script>
+
+<!-- ETF 항목: 상단 메뉴 + 우측 목차(섹션 내비게이션) -->
+<style>#etf10{scroll-margin-top:84px}.nav a.nav-etf{white-space:nowrap}</style>
+<script>
+(function(){
+function isKo(){var l=(document.documentElement.getAttribute('data-lang')||document.documentElement.lang||'').toLowerCase();return l.indexOf('ko')===0;}
+function makeLink(cls,en,ko){
+ var a=document.createElement('a');a.href='#etf10';a.className=cls;
+ a.setAttribute('data-en',en);a.setAttribute('data-ko',ko);
+ a.addEventListener('click',function(e){var s=document.getElementById('etf10');if(s){e.preventDefault();s.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#etf10');}});
+ return a;
+}
+var links=[];
+var nav=document.querySelector('header .nav')||document.querySelector('.nav');
+if(nav&&!nav.querySelector('a.nav-etf')){var top=makeLink('nav-etf','ETF','미국 ETF');nav.insertBefore(top,nav.firstChild);links.push(top);}
+var snap=document.querySelector('a[href="#snapshot"]');
+var toc=snap?snap.closest('nav,aside,div'):null;
+if(snap&&toc&&!toc.querySelector('a.toc-etf')){var item=makeLink('toc-etf','US ETF Top 10','미국 ETF TOP10');if(snap.className)item.className+=' '+snap.className;toc.insertBefore(item,snap);links.push(item);}
+function label(){var k=isKo();links.forEach(function(a){a.textContent=k?a.getAttribute('data-ko'):a.getAttribute('data-en');});}
+label();
+new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-lang']});
+})();
+</script>
