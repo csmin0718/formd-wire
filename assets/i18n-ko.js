@@ -16,7 +16,7 @@ window.FDW_STATIC_KO = {
   "nav.openFeed": "피드 열기",
   "nav.startFree": "무료로 시작",
   "hero.eyebrow": "미국 SEC EDGAR · Form D 공시 파서·구조화 데이터 피드",
-  "hero.title": "SEC Form D 공시,<br><em>파싱하고 구조화합니다</em>",
+  "hero.title": "SEC Form D 공시",
   "hero.sub": "FormD Wire는 미국 SEC EDGAR에 공개된 Form D·D/A XML 공시를 내려받아 모든 필드를 파싱하고, 정정·중복 공시를 표시해 필터·정렬·내보내기가 되는 구조화 CSV/JSON 피드로 제공합니다. 미국·한국의 지수 마감, 업종 등락, 정책 일정을 담은 사실 기반 시장 스냅샷도 함께 싣습니다.",
   "hero.cta1": "시장 데이터 스냅샷 읽기 →",
   "hero.cta2": "실시간 SEC Form D 피드 보기",
