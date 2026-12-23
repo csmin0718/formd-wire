@@ -837,3 +837,44 @@ var n=0;var iv=setInterval(function(){ensure();if(++n>10)clearInterval(iv);},100
 new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-lang']});
 })();
 </script>
+
+<!-- 모바일 스크롤 수정: 모달 오버레이/overflow 잠금이 터치 스크롤을 막지 않도록 -->
+<style>
+html,body{overflow-y:auto !important;touch-action:pan-y;overscroll-behavior-y:auto;-webkit-overflow-scrolling:touch}
+.e10-overlay:not(.open){display:none !important;pointer-events:none !important;visibility:hidden !important}
+.e10-overlay.open{pointer-events:auto;visibility:visible}
+.e10-modal{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+#etf10,#etf10 .e10-card{touch-action:pan-y}
+</style>
+<script>
+(function(){
+function unlock(){
+ var ov=document.querySelector('.e10-overlay');
+ if(!ov||!ov.classList.contains('open')){
+  if(document.body&&document.body.style.overflow==='hidden')document.body.style.overflow='';
+  if(document.documentElement.style.overflow==='hidden')document.documentElement.style.overflow='';
+ }
+}
+/* 모달이 열려도 body 스크롤을 잠그지 않음: 잠금이 남는 경로 자체를 제거 */
+function watch(){
+ var ov=document.querySelector('.e10-overlay');
+ if(ov&&!ov.__e10watch){ov.__e10watch=1;new MutationObserver(function(){if(document.body)document.body.style.overflow='';unlock();}).observe(ov,{attributes:true,attributeFilter:['class']});}
+ unlock();
+}
+watch();window.addEventListener('load',watch);
+var n=0;var iv=setInterval(function(){watch();if(++n>12)clearInterval(iv);},1000);
+document.addEventListener('touchstart',unlock,{passive:true});
+/* 목차/메뉴 클릭: 부드러운 스크롤 + 안 움직이면 즉시 이동으로 폴백 */
+document.addEventListener('click',function(e){
+ var a=e.target.closest?e.target.closest('a.toc-etf,a.nav-etf'):null;
+ if(!a)return;
+ var s=document.getElementById('etf10');if(!s)return;
+ e.preventDefault();
+ var y=s.getBoundingClientRect().top+window.pageYOffset-84;
+ var before=window.pageYOffset;
+ try{window.scrollTo({top:y,behavior:'smooth'});}catch(err){window.scrollTo(0,y);}
+ setTimeout(function(){if(Math.abs(window.pageYOffset-before)<4&&Math.abs(window.pageYOffset-y)>40)window.scrollTo(0,y);},650);
+ history.replaceState(null,'','#etf10');
+},true);
+})();
+</script>
