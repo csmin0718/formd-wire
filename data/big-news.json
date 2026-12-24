@@ -1,48 +1,23 @@
 {
-  "date": "2026-12-24 09:50 KST",
-  "session_date": "2026-12-23",
-  "updated_at": "2026-12-24T09:50:00+09:00",
-  "label": {
-    "ko": "오늘 주식 빅뉴스",
-    "en": "Today's big market news"
-  },
-  "title": {
-    "ko": "미·중 무역 휴전 2027년 7월까지 연장, 반도체 반등 뒤 선물도 상승",
-    "en": "U.S.–China trade truce extended to July 2027; futures edge higher after chip-led rally"
-  },
-  "summary": {
-    "ko": "12월 23일(현지시간) 미 재무장관 스콧 베센트와 무역대표 제이미슨 그리어는 미·중 무역 휴전(부산 합의)을 6개월 연장해 2027년 7월 10일까지 유지한다고 발표했습니다. 당초 만료일은 2027년 1월 10일이었습니다. 보도 시점 중국 측 확인은 아직 나오지 않았습니다. 장 마감 뒤 다우·S&P 500 선물은 각각 0.3%, 나스닥100 선물은 0.4% 올랐고, 엔비디아는 정규장에서 4.4% 오른 140.81달러로 마감했습니다. 미국 증시는 12월 24일 오후 1시(동부시간) 조기 마감하고 25일은 휴장합니다.",
-    "en": "On Dec 23, Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced a six-month extension of the U.S.–China trade truce (the Busan Agreement) to July 10, 2027, from a Jan 10, 2027 expiry. Beijing had not yet confirmed the extension at the time of reporting. After the close, Dow and S&P 500 futures each rose 0.3% and Nasdaq-100 futures gained 0.4%; Nvidia closed the regular session up 4.4% at $140.81. U.S. markets close early at 1 p.m. ET on Dec 24 and are closed Dec 25."
-  },
-  "detail": {
-    "ko": [
-      "무엇이 발표됐나: 미·중 무역 휴전(부산 합의)이 2027년 1월 10일 만료 예정에서 2027년 7월 10일까지 6개월 연장된다고 미국 측이 12월 23일(현지시간) 발표했습니다.",
-      "시장 반응: 발표는 장 마감 무렵 나왔고, 마감 뒤 다우·S&P 500 선물 +0.3%, 나스닥100 선물 +0.4%로 소폭 올랐습니다. 정규장에서는 엔비디아가 4.4% 반등해 반도체 상승을 이끌었습니다.",
-      "확인할 점: 보도 시점 중국 측의 공식 확인은 아직 없었고, 의회를 통과한 반도체 수출 규제 법안에 대한 트럼프 대통령의 서명 여부도 남아 있습니다.",
-      "일정: 미국 증시는 12월 24일 오후 1시(동부시간) 조기 마감, 12월 25일 크리스마스 휴장입니다."
-    ],
-    "en": [
-      "What was announced: The U.S. said on Dec 23 that the U.S.–China trade truce (the Busan Agreement) will be extended six months, from a Jan 10, 2027 expiry to July 10, 2027.",
-      "Market reaction: The announcement came near the close; after hours, Dow and S&P 500 futures rose 0.3% each and Nasdaq-100 futures gained 0.4%. In the regular session Nvidia rebounded 4.4%, leading chip gains.",
-      "Still to confirm: Beijing had not officially confirmed the extension at the time of reporting, and President Trump's decision on the chip export-control bill passed by Congress remains pending.",
-      "Schedule: U.S. markets close early at 1 p.m. ET on Dec 24 and are closed Dec 25 for Christmas."
-    ]
-  },
+  "date": "2026-12-24 13:49 KST",
+  "session_date": "2026-12-24",
+  "updated_at": "2026-12-24T13:49:00+09:00",
+  "label": {"ko": "오늘 주식 빅뉴스", "en": "Today's big market news"},
+  "title": {"ko": "크리스마스 이브 선물 소폭 상승, 월가 '산타랠리' 구간 진입", "en": "Futures inch higher on Christmas Eve as Wall Street enters Santa Claus rally window"},
+  "summary": {"ko": "12월 24일 아시아 시간 미국 주가지수 선물은 다우 +0.2%(50,571), S&P 500 +0.12%(7,450.50), 나스닥100 +0.05%(28,156.50)로 소폭 올랐습니다. 미·중 무역 휴전 6개월 연장과 전날 반도체 반등이 이어졌고, MSCI 아시아태평양지수는 0.8% 상승했습니다. 다만 11월 근원 PCE 물가 3.4%(전년비)로 금리 인상 경계도 남아 있습니다. 미국 증시는 24일 오후 1시(동부시간) 조기 마감하고 25일 휴장합니다.", "en": "In Asia trading on Dec 24, U.S. equity futures edged higher: Dow +0.2% to 50,571, S&P 500 +0.12% to 7,450.50 and Nasdaq-100 +0.05% to 28,156.50. The six-month U.S.–China trade-truce extension and Wednesday's chip rebound carried into Asia, where the MSCI Asia Pacific Index rose 0.8%. Caution remains after November core PCE inflation of 3.4% year over year. U.S. markets close early at 1 p.m. ET on Dec 24 and are closed Dec 25."},
+  "detail": {"ko": ["무엇이 화제인가: 월가 트레이더들 사이에서는 연말 마지막 5거래일과 새해 첫 2거래일을 가리키는 '산타클로스 랠리' 구간이 12월 24일 시작된다는 글이 퍼지고 있습니다. 이는 계절적 경향을 부르는 말일 뿐 상승을 보장하지 않습니다.", "시장 반응: 아시아 시간 선물은 다우 +0.2%, S&P 500 +0.12%, 나스닥100 +0.05%로 소폭 상승했고, MSCI 아시아태평양지수는 반도체주 강세에 0.8% 올랐습니다.", "배경: 전날 미·중 무역 휴전이 2027년 7월 10일까지 연장된다고 발표됐고, 엔비디아 +4.4% 등 반도체 반등으로 나스닥은 1.14% 오른 25,028.96에 마감했습니다.", "확인할 점: 11월 근원 PCE 물가는 전년 대비 3.4%로 높아 금리 인상 경계가 남아 있고, 중국의 희토류 수출 제한 검토 보도와 미 반도체 수출 규제 법안 서명 여부도 변수입니다.", "일정: 미국 증시는 12월 24일 오후 1시(동부시간) 조기 마감, 12월 25일 크리스마스 휴장입니다."], "en": ["What traders are sharing: Wall Street posts are marking Dec 24 as the start of the 'Santa Claus rally' window — the last five trading days of the year plus the first two of January. It is a seasonal label, not a guarantee of gains.", "Market reaction: In Asia hours, Dow futures rose 0.2%, S&P 500 futures 0.12% and Nasdaq-100 futures 0.05%; the MSCI Asia Pacific Index gained 0.8% on chip strength.", "Backdrop: The U.S.–China trade truce was extended to July 10, 2027, and a chip rebound led by Nvidia (+4.4%) lifted the Nasdaq 1.14% to 25,028.96 on Wednesday.", "Still to watch: November core PCE inflation was 3.4% year over year, keeping rate-hike caution alive; reports of possible Chinese rare-earth restrictions and the pending U.S. chip export-control bill also remain in focus.", "Schedule: U.S. markets close early at 1 p.m. ET on Dec 24 and are closed Dec 25 for Christmas."]},
   "metrics": [
-    {"label": {"ko": "다우 선물", "en": "Dow futures"}, "value": "+0.3%", "change": ""},
-    {"label": {"ko": "S&P 500 선물", "en": "S&P 500 futures"}, "value": "+0.3%", "change": ""},
-    {"label": {"ko": "나스닥100 선물", "en": "Nasdaq-100 futures"}, "value": "+0.4%", "change": ""},
-    {"label": "NVIDIA", "value": "$140.81", "change": "+4.4%"},
-    {"label": {"ko": "휴전 연장 기한", "en": "Truce extended to"}, "value": "2027-07-10", "change": ""}
+    {"label": {"ko": "다우 선물", "en": "Dow futures"}, "value": "50,571", "change": "+0.2%"},
+    {"label": {"ko": "S&P 500 선물", "en": "S&P 500 futures"}, "value": "7,450.50", "change": "+0.12%"},
+    {"label": {"ko": "나스닥100 선물", "en": "Nasdaq-100 futures"}, "value": "28,156.50", "change": "+0.05%"},
+    {"label": {"ko": "MSCI 아시아태평양", "en": "MSCI Asia Pacific"}, "value": "+0.8%", "change": ""},
+    {"label": {"ko": "근원 PCE (11월, 전년비)", "en": "Core PCE (Nov, YoY)"}, "value": "3.4%", "change": ""}
   ],
   "sources": [
-    {"label": "CNN · Dec 23, 2026", "url": "https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce?cid=external-feeds_iluminar_meta"},
-    {"label": "Al Jazeera · Dec 24, 2026", "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"},
-    {"label": "The Straits Times (Reuters) · Dec 24, 2026", "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact?ref=latest"}
+    {"label": "Goodreturns · Dec 24, 2026 09:16 IST", "url": "https://www.goodreturns.in/news/us-stock-markets-early-close-timings-on-christmas-eve-us-stock-futures-rise-dow-jones-nasdaq-sp500-1556233.html"},
+    {"label": "Bloomberg via SWI · Dec 24, 2026 04:43 UTC", "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-tech-rebound,-trade-truce:-markets-wrap/92591270"},
+    {"label": "Reuters · Dec 24, 2026", "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"}
   ],
-  "disclaimer": {
-    "ko": "사실 기반 시장 정보이며 투자 추천이 아닙니다.",
-    "en": "Factual market information. Not investment advice."
-  },
+  "disclaimer": {"ko": "사실 기반 시장 정보이며 투자 추천이 아닙니다.", "en": "Factual market information. Not investment advice."},
   "update_note": "Updated every 4 hours: replace this file only; hero card and click-detail render date/title/summary/metrics/sources automatically. English default, Korean toggle. Not investment advice."
 }
