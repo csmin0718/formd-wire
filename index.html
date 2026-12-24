@@ -630,6 +630,7 @@ function sectionTitle(el){
  return h?clean(h.innerText||h.textContent):(ko()?'상세 소개':'Details');
 }
 function openDetail(el){
+  if(el.id==='fdw-big-news'&&news&&news.detail){var paras=news.detail[lang()]||news.detail.en||[];lastFocus=document.activeElement;document.getElementById('fdw-detail-eyebrow').textContent=pick(news.label)+' · '+(news.date||'');document.getElementById('fdw-detail-title').textContent=pick(news.title);document.getElementById('fdw-detail-body').innerHTML='<p>'+esc(pick(news.summary))+'</p>'+paras.map(function(p){return '<p>'+esc(p)+'</p>';}).join('');document.getElementById('fdw-detail-meta').textContent=(ko()?'출처: ':'Source: ')+(news.sources||[]).map(function(s){return s.label;}).join(' · ')+' · '+pick(news.disclaimer)+' Not investment advice.';modal.hidden=false;document.getElementById('fdw-detail-close').focus();return;}
  var ls=lines(el);if(!ls.length)return;
  var titleEl=el.querySelector('h1,h2,h3,h4,.fdw-bn-title,.stat-value,.tape-name,.e10-tk,strong,b');
  var title=titleEl?clean(titleEl.innerText||titleEl.textContent):ls[0];
