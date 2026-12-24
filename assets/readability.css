@@ -1,0 +1,79 @@
+/* FormD Wire readability layer — 2026-12-24
+   Long glued paragraphs -> spaced lines and paragraphs.
+   No content is removed; this only changes presentation.
+   Load AFTER assets/styles.css. */
+
+:root { --fdw-read-lh: 1.85; }
+
+/* --- body text blocks (report + notes) --- */
+.lede,
+.note-box,
+.chart-note,
+.dc-body,
+.dc-points li,
+.plain-list li,
+.takeaways li,
+.hero-note,
+.sub-note,
+.driver-card p,
+.mod-card p {
+  line-height: var(--fdw-read-lh);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  letter-spacing: -0.01em;
+}
+
+.lede      { font-size: 16.5px; max-width: 72ch; }
+.note-box  { font-size: 15px;   padding: 18px 20px; }
+.chart-note{ font-size: 14px;   color: var(--text, inherit); margin-top: 14px; }
+.dc-body   { font-size: 15px; }
+.plain-list{ gap: 12px; }
+.plain-list li,
+.takeaways li { font-size: 15px; }
+.takeaways ol { gap: 14px; }
+
+/* paragraphs created by readability.js */
+p.fdw-rp { margin: 0 0 0.95em; line-height: var(--fdw-read-lh); }
+p.fdw-rp:last-child { margin-bottom: 0; }
+li > p.fdw-rp { margin-bottom: 0.7em; }
+li > p.fdw-rp:last-child { margin-bottom: 0; }
+
+/* table note cells: same treatment, slightly smaller */
+table td .small,
+.table-shell td .small {
+  display: block;
+  font-size: 13.5px;
+  line-height: 1.75;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+table td, table th { line-height: 1.6; vertical-align: top; }
+
+/* --- sources: one source per line instead of a glued wall --- */
+.src-inline { font-size: 13.5px; line-height: 1.8; margin-top: 16px; }
+.src-inline-h { display: block; margin-bottom: 8px; font-size: 12px; }
+ul.fdw-src-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+ul.fdw-src-list li {
+  padding: 7px 10px;
+  border: 1px solid rgba(148, 163, 184, .22);
+  border-radius: 8px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.sources-list, .sources-grid { line-height: 1.8; }
+.sources-list li, .sources-grid li { margin-bottom: 8px; overflow-wrap: anywhere; }
+
+/* headings get breathing room above long text */
+.tbl-title, .chart-title { margin-top: 26px; margin-bottom: 12px; }
+.subhead { margin-top: 34px; }
+
+/* --- mobile --- */
+@media (max-width: 640px) {
+  .lede       { font-size: 16px; }
+  .note-box   { font-size: 15px; padding: 16px; }
+  .chart-note { font-size: 14px; }
+  .plain-list li, .takeaways li, .dc-body { font-size: 15px; }
+  p.fdw-rp { margin-bottom: 1.05em; }
+  table td .small, .table-shell td .small { font-size: 13px; line-height: 1.7; }
+  .src-inline { font-size: 13px; }
+}
