@@ -1,7 +1,7 @@
 {
  "meta": {
   "product": "FormD Wire",
-  "generated_at": "2026-12-24T07:06:34+00:00",
+  "generated_at": "2026-12-24T23:13:00+00:00",
   "window_start": "2026-12-17",
   "window_end": "2026-12-23",
   "days": 7,
@@ -757,82 +757,6 @@
  ],
  "latest": [
   {
-   "accession": "0002168546-26-000001",
-   "cik": "0002168546",
-   "entity_name": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P.",
-   "entity_type": "Limited Partnership",
-   "year_of_inc": "2026",
-   "city": "New York",
-   "state": "NY",
-   "jurisdiction": "DELAWARE",
-   "industry_group": "Pooled Investment Fund",
-   "fund_type": "Hedge Fund",
-   "is_pooled": true,
-   "offering": 2500000000,
-   "sold": 198351100,
-   "remaining": 2301648900,
-   "investors": 21,
-   "min_investment": 10000000,
-   "exemptions": [
-    "506B",
-    "3C",
-    "3C.7"
-   ],
-   "is_amendment": false,
-   "first_sale_pending": false,
-   "has_external_marketer": true,
-   "strategy": "Private credit",
-   "strategy_source": "name",
-   "first_time": true,
-   "prior_form_d_count": 0,
-   "last_prior_filing": null,
-   "manager_key": "anchorage credit te",
-   "principal": "n/a Anchorage Credit Opportunities Fund X GP, L.L.C.",
-   "persons": [
-    {
-     "name": "n/a Anchorage Credit Opportunities Fund X GP, L.L.C.",
-     "roles": [
-      "Promoter"
-     ]
-    },
-    {
-     "name": "n/a Anchorage Opportunities Advisor, L.L.C.",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Thibault Gournay",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Yale Baron",
-     "roles": [
-      "Executive Officer"
-     ]
-    },
-    {
-     "name": "Robert Dunleavy",
-     "roles": [
-      "Executive Officer"
-     ]
-    }
-   ],
-   "signer_title": "Managing Director and CCO of the Investment Manager",
-   "score": 65,
-   "tier": "A",
-   "headline": "Private credit fund, targeting $2.50B, first Form D on record, $198M already sold",
-   "filed": "2026-12-23",
-   "form": "D",
-   "location": "New York, NY",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168546/000216854626000001/primary_doc.xml",
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168546/000216854626000001/",
-   "non_accredited": false,
-   "sibling_filings": 0
-  },
-  {
    "accession": "0002168451-26-000001",
    "cik": "0002168451",
    "entity_name": "Anchorage Credit Opportunities Onshore Fund X, L.P.",
@@ -905,6 +829,82 @@
    "location": "New York, NY",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/2168451/000216845126000001/primary_doc.xml",
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168451/000216845126000001/",
+   "non_accredited": false,
+   "sibling_filings": 0
+  },
+  {
+   "accession": "0002168546-26-000001",
+   "cik": "0002168546",
+   "entity_name": "Anchorage Credit Opportunities Onshore Fund X (TE), L.P.",
+   "entity_type": "Limited Partnership",
+   "year_of_inc": "2026",
+   "city": "New York",
+   "state": "NY",
+   "jurisdiction": "DELAWARE",
+   "industry_group": "Pooled Investment Fund",
+   "fund_type": "Hedge Fund",
+   "is_pooled": true,
+   "offering": 2500000000,
+   "sold": 198351100,
+   "remaining": 2301648900,
+   "investors": 21,
+   "min_investment": 10000000,
+   "exemptions": [
+    "506B",
+    "3C",
+    "3C.7"
+   ],
+   "is_amendment": false,
+   "first_sale_pending": false,
+   "has_external_marketer": true,
+   "strategy": "Private credit",
+   "strategy_source": "name",
+   "first_time": true,
+   "prior_form_d_count": 0,
+   "last_prior_filing": null,
+   "manager_key": "anchorage credit te",
+   "principal": "n/a Anchorage Credit Opportunities Fund X GP, L.L.C.",
+   "persons": [
+    {
+     "name": "n/a Anchorage Credit Opportunities Fund X GP, L.L.C.",
+     "roles": [
+      "Promoter"
+     ]
+    },
+    {
+     "name": "n/a Anchorage Opportunities Advisor, L.L.C.",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Thibault Gournay",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Yale Baron",
+     "roles": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Robert Dunleavy",
+     "roles": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "signer_title": "Managing Director and CCO of the Investment Manager",
+   "score": 65,
+   "tier": "A",
+   "headline": "Private credit fund, targeting $2.50B, first Form D on record, $198M already sold",
+   "filed": "2026-12-23",
+   "form": "D",
+   "location": "New York, NY",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168546/000216854626000001/primary_doc.xml",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168546/000216854626000001/",
    "non_accredited": false,
    "sibling_filings": 0
   },
