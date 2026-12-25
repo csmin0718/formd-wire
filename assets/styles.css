@@ -1427,3 +1427,5 @@ html,body.landing-body{overflow-x:clip}
 
 .hero-flows{box-sizing:border-box;max-width:100%;padding:16px;background:var(--card);border-radius:0 0 20px 20px;box-shadow:var(--shadow)}
 .landing-body .tape{overflow:hidden;border-radius:20px 20px 0 0}
+
+@media (min-width:1100px){html,body.landing-body{overflow-y:visible!important}}
