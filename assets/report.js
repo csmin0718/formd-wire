@@ -139,7 +139,7 @@
       otherAssets: "금리·환율·원자재·가상자산 (종가)",
       asset: "자산", close: "종가", change: "변동", note: "메모",
       breadth: "상승 폭과 업종",
-      sectorsChart: "S&P 500 업종 — 구성종목 평균 수익률(12월 17일)",
+      sectorsChart: "S&P 500 업종 — 구성종목 평균 수익률(12월 24일)",
       leaders: "가격 상승 폭 상위 종목 — 정규장 데이터", decliners: "가격 하락 폭 상위 종목 — 정규장 데이터", afterHours: "시간외 가격 변동",
       ticker: "종목", company: "회사", price: "가격", what: "보도된 사유",
       calendar: "앞으로 48시간·주요 일정",
