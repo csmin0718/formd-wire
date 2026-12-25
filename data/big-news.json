@@ -1,1 +1,104 @@
-{"date":"2026-12-25 15:40 KST","detail":{"en":["Holiday schedule: Korean and U.S. markets are closed Dec 25 for Christmas and both reopen Monday, Dec 28. In Korea, Dec 28 is the last buying day for year-end dividends whose record date is Dec 31 (ex-dividend Dec 29; last trading day of 2026 is Dec 30, Dec 31 is the year-end holiday, and the first 2027 session opens at 10:00 a.m. on Jan 4).","Last closes (Dec 24): KOSPI 5,246.43 (+0.44%) as institutions net bought about 1.54 trillion won while foreigners and individuals net sold; KOSDAQ 737.23 (-0.45%), a third straight decline; USD/KRW 1,335.4 in daytime trading. In the shortened U.S. Christmas Eve session the Dow closed at 50,539.15 (+0.86%), the S&P 500 at 7,430.93 (+0.71%) and the Nasdaq Composite at 25,187.15 (+0.63%), opening the Santa Claus rally window — a historical tendency, not a guarantee.","Live market at midday: Bitcoin traded near $49,728 at 3:40 p.m. KST (Binance BTC/USDT, via Finnhub), up about 3.9% on the UTC day after an intraday high near $49,965. About $10.83 billion of Bitcoin and Ether options expire at 5:00 p.m. KST today (08:00 UTC), the final quarterly expiry of 2026; Bitcoin accounts for about $9.49 billion with a put/call ratio of 0.58 and max pain at $60,000, well above the current price. Thin holiday trading can amplify moves around the expiry; this is a factual schedule note, not a forecast.","Policy item still open: President Trump said he will sign S.6088, the Export Controls Modernization Act tightening AI-chip and equipment export controls to China, and will not veto it. China's embassy warned of a firm response, and Reuters reported Beijing is weighing further rare-earth export restrictions. The Philadelphia Semiconductor Index fell 0.90% on Dec 24 even as the broader indexes rose. The U.S.–China trade truce itself was extended six months to July 10, 2027, and a U.S. official said that extension does not cover export controls.","Form D snapshot on this site (SEC EDGAR, Dec 17–23, 2026 window): 1,652 filings — 1,096 new notices and 556 amendments — with $23.07 billion of stated offering amounts. Amounts are as filed and self-reported."],"ko":["휴장 일정: 한국과 미국 증시는 25일 성탄절로 휴장하고 두 시장 모두 월요일인 28일에 다시 열립니다. 한국에서는 28일이 배당기준일 12월 31일인 결산배당의 마지막 매수일입니다(배당락 29일, 2026년 마지막 거래일 30일, 31일 연말 휴장, 2027년 첫 거래일은 1월 4일 오전 10시 개장).","직전 종가(12월 24일): 코스피는 기관 약 1조5,442억원 순매수에 5,246.43(+0.44%)으로 마감했고 외국인과 개인은 순매도했습니다. 코스닥은 737.23(-0.45%)으로 3거래일 연속 하락했고 원·달러 환율은 주간 거래 1,335.4원이었습니다. 미국 크리스마스이브 단축 세션에서는 다우 50,539.15(+0.86%), S&P 500 7,430.93(+0.71%), 나스닥종합 25,187.15(+0.63%)로 마감해 산타클로스 랠리 구간이 시작됐습니다. 과거 경향일 뿐 상승을 보장하지 않습니다.","한낮 실시간 시장: 비트코인은 한국시간 오후 3시 40분 기준 49,728달러 부근(바이낸스 BTC/USDT, Finnhub 집계)에서 장중 고점 49,965달러 부근을 거친 뒤 UTC 기준 하루 약 3.9% 오른 채 거래됐습니다. 오늘 오후 5시(08:00 UTC)에는 비트코인과 이더리움 옵션 약 108억3천만 달러가 만기를 맞으며, 2026년 마지막 분기 만기입니다. 이 중 비트코인이 약 94억9천만 달러, 풋/콜 비율은 0.58, 맥스페인은 현재 가격을 크게 웃도는 60,000달러입니다. 연휴로 거래가 얇아 만기 전후 움직임이 커질 수 있다는 일정 안내이며 전망이 아닙니다.","남아 있는 정책 변수: 트럼프 대통령은 중국의 첨단 AI 칩·장비 접근을 제한하는 S.6088 수출통제 현대화법에 서명하고 거부권은 쓰지 않겠다고 밝혔습니다. 중국 대사관은 단호한 대응을 경고했고, 로이터는 중국이 희토류 수출 제한 확대를 검토 중이라고 보도했습니다. 필라델피아 반도체지수는 24일 주요 지수 상승에도 0.90% 내렸습니다. 미·중 무역 휴전 자체는 2027년 7월 10일까지 6개월 연장됐고, 미국 당국자는 이번 연장이 수출통제를 포함하지 않는다고 밝혔습니다.","이 사이트의 Form D 스냅샷(SEC EDGAR, 2026년 12월 17–23일 집계): 공시 1,652건 — 신규 1,096건, 수정 556건 — 모집 예정 금액 합계 230억7천만 달러입니다. 금액은 공시된 자기신고 값입니다."]},"disclaimer":{"en":"Factual market information. Not investment advice.","ko":"사실 기반 시장 정보이며 투자 추천이 아닙니다."},"label":{"en":"Today's big market news","ko":"오늘 주식 빅뉴스"},"metrics":[{"change":"+0.44%","label":{"en":"KOSPI close (Dec 24)","ko":"코스피 종가 (12/24)"},"value":"5,246.43"},{"change":"-0.45%","label":{"en":"KOSDAQ close (Dec 24)","ko":"코스닥 종가 (12/24)"},"value":"737.23"},{"change":"+0.71%","label":{"en":"S&P 500 close (Dec 24)","ko":"S&P 500 종가 (12/24)"},"value":"7,430.93"},{"change":"+3.9% (UTC day)","label":{"en":"Bitcoin (3:40 p.m. KST, Binance)","ko":"비트코인 (오후 3:40 KST, 바이낸스)"},"value":"$49,728"},{"change":"","label":{"en":"BTC+ETH options expiry (5 p.m. KST today)","ko":"BTC·ETH 옵션 만기 (오늘 오후 5시 KST)"},"value":"$10.83B"},{"change":"-0.90%","label":{"en":"Philadelphia Semiconductor Index (Dec 24)","ko":"필라델피아 반도체지수 (12/24)"},"value":"9,743.25"}],"session_date":"2026-12-24","sources":[{"label":"Finnhub (Binance BTC/USDT) · Dec 25, 2026 15:40 KST","url":"https://finnhub.io/?q=%22BTC%22"},{"label":"BACOOR NEWS Market in 24h · Dec 25, 2026","url":"https://news.bacoor.io/market/2026-12-24/"},{"label":"The Edge Singapore (Bloomberg) · Dec 25, 2026","url":"https://www.theedgesingapore.com/news/us-stocks/us-stocks-close-higher-tech-recovery-rolls"},{"label":"Yonhap News · Dec 24, 2026","url":"https://www.yna.co.kr/view/AKR20261224123251008"}],"summary":{"en":"Korean and U.S. stock markets are closed today, Dec 25, for Christmas and reopen Monday, Dec 28, so there is no Korean midday session. The last closes (Dec 24) were KOSPI 5,246.43 (+0.44%), KOSDAQ 737.23 (-0.45%), Dow 50,539.15 (+0.86%), S&P 500 7,430.93 (+0.71%) and Nasdaq 25,187.15 (+0.63%). With equities shut, crypto is the live market: Bitcoin traded near $49,728 at 3:40 p.m. KST, up about 3.9% on the UTC day, ahead of roughly $10.83 billion of Bitcoin and Ether options expiring at 5:00 p.m. KST today. President Trump has said he will sign the S.6088 chip export-controls bill and will not veto it; the Philadelphia Semiconductor Index fell 0.90% on Dec 24. In Korea, Dec 28 is the last buying day for year-end dividends with a Dec 31 record date (ex-dividend Dec 29).","ko":"오늘 12월 25일 한국과 미국 증시는 성탄절로 휴장하며 월요일인 28일에 다시 열립니다. 한국장 한낮 세션은 없습니다. 직전 거래일인 24일 종가는 코스피 5,246.43(+0.44%), 코스닥 737.23(-0.45%), 다우 50,539.15(+0.86%), S&P 500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%)였습니다. 주식시장이 닫힌 사이 실시간으로 움직이는 시장은 암호화폐입니다. 비트코인은 한국시간 오후 3시 40분 기준 49,728달러 부근에서 UTC 기준 하루 약 3.9% 오른 채 거래됐고, 오늘 오후 5시에는 비트코인과 이더리움 옵션 약 108억3천만 달러 규모가 만기를 맞습니다. 트럼프 대통령은 S.6088 반도체 수출통제 법안에 서명하고 거부권은 쓰지 않겠다고 밝혔으며, 필라델피아 반도체지수는 24일 0.90% 내렸습니다. 한국에서는 28일이 12월 31일 기준 결산배당의 마지막 매수일입니다(배당락 29일)."},"title":{"en":"Christmas holiday close slot: Korea and U.S. closed, Bitcoin near $49,700 ahead of 5 p.m. options expiry","ko":"성탄절 휴장 마감 슬롯: 한·미 증시 휴장, 비트코인 4만9,700달러 부근·오후 5시 옵션 만기 앞둬"},"update_note":"Updated 15:40 KST (Korean close slot; Dec 25 is a Christmas holiday in Korea and the U.S., so no new equity close): full-site check — section dates (Dec 24), weekly Form D snapshot (Dec 17–23 window), guide, FAQ and pricing already current from the 13:00 refresh; live Bitcoin figure refreshed. English default, Korean toggle. Not investment advice.","updated_at":"2026-12-25T15:40:00+09:00"}
+{
+ "date": "2026-12-25 22:30 KST",
+ "detail": {
+  "en": [
+   "Holiday schedule: U.S. and Korean markets are closed Friday, Dec 25 for Christmas. U.S. stock-index futures reopen Sunday, Dec 27 at 6:00 p.m. ET (Monday Dec 28, 8:00 a.m. KST); U.S. stocks reopen Monday, Dec 28 at 9:30 a.m. ET (11:30 p.m. KST). In Korea, Dec 28 is the last buying day for year-end dividends with a Dec 31 record date (ex-dividend Dec 29; last trading day of 2026 is Dec 30).",
+   "Last closes (Dec 24): Dow 50,539.15 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq Composite 25,187.15 (+0.63%) in the shortened Christmas Eve session; KOSPI 5,246.43 (+0.44%) and KOSDAQ 737.23 (-0.45%). For the holiday-shortened week the Dow rose about 1.9%, the S&P 500 about 1.8% and the Nasdaq about 1.2%.",
+   "Santa Claus rally window: Dec 24 was the first of the seven sessions (last five trading days of December plus the first two of January, through Jan 5). The S&P 500 has averaged a gain of about 1.2–1.3% in that stretch in past decades, but it has also fallen in each of the past three years. A historical pattern, not a forecast.",
+   "Policy items still open at the reopening: President Trump said he will sign S.6088, tightening AI-chip export controls to China, and will not veto it; China warned of a firm response and is reported to be weighing rare-earth restrictions. Separately, the U.S.–China trade truce was extended six months to July 10, 2027. The Philadelphia Semiconductor Index fell 0.90% on Dec 24 even as the broader indexes rose.",
+   "Calendar ahead: Federal Reserve minutes from the Dec 8–9 meeting are due Wednesday, Dec 30 at 2:00 p.m. ET (Dec 31, 4:00 a.m. KST). U.S. markets are closed Friday, Jan 1, 2027 for New Year’s Day.",
+   "Form D snapshot on this site (SEC EDGAR, Dec 17–23, 2026 window, refreshed Dec 25 22:37 KST): 1,652 filings — 1,096 new notices and 556 amendments — with $23.07 billion of stated offering amounts. The latest filing date in the EDGAR index at refresh time was Dec 23. Amounts are as filed and self-reported."
+  ],
+  "ko": [
+   "휴장 일정: 한국과 미국 증시는 금요일인 12월 25일 성탄절로 휴장합니다. 미국 주가지수 선물은 일요일인 27일 오후 6시(ET, 한국시간 28일 오전 8시)에 재개되고, 미국 주식은 월요일인 28일 오전 9시 30분(ET, 한국시간 밤 11시 30분)에 다시 열립니다. 한국에서는 28일이 배당기준일 12월 31일인 결산배당의 마지막 매수일입니다(배당락 29일, 2026년 마지막 거래일 30일).",
+   "직전 종가(12월 24일): 미국 크리스마스이브 단축 세션에서 다우 50,539.15(+0.86%), S&P 500 7,430.93(+0.71%), 나스닥종합 25,187.15(+0.63%)로 마감했고, 코스피는 5,246.43(+0.44%), 코스닥은 737.23(-0.45%)이었습니다. 휴장으로 짧았던 한 주 동안 다우는 약 1.9%, S&P 500은 약 1.8%, 나스닥은 약 1.2% 올랐습니다.",
+   "산타클로스 랠리 구간: 24일은 7개 세션(12월 마지막 5거래일+1월 첫 2거래일, 1월 5일까지)의 첫날이었습니다. S&P 500은 과거 수십 년간 이 구간에서 평균 약 1.2~1.3% 올랐지만, 최근 3년 연속으로는 하락했습니다. 과거 경향일 뿐 전망이 아닙니다.",
+   "재개장 때 남아 있는 정책 사안: 트럼프 대통령은 중국에 대한 AI칩 수출통제를 강화하는 S.6088에 서명하고 거부권은 쓰지 않겠다고 밝혔고, 중국은 단호한 대응을 경고하며 희토류 제한 확대를 검토 중인 것으로 보도됐습니다. 이와 별도로 미·중 무역휴전은 2027년 7월 10일까지 6개월 연장됐습니다. 필라델피아 반도체지수는 주요 지수 상승에도 24일 0.90% 내렸습니다.",
+   "앞으로의 일정: 12월 8~9일 연방준비제도 회의 의사록은 수요일인 30일 오후 2시(ET, 한국시간 31일 오전 4시)에 공개됩니다. 미국 증시는 2027년 1월 1일 금요일 신정으로 휴장합니다.",
+   "이 사이트의 Form D 스냅샷(SEC EDGAR, 2026년 12월 17~23일 집계, 12월 25일 밤 10시 37분 KST 갱신): 공시 1,652건 — 신규 1,096건, 수정 556건 — 모집 예정 금액 합계 230억7천만 달러입니다. 갱신 시점 EDGAR 인덱스의 최신 공시일은 12월 23일이었습니다. 금액은 공시된 자기신고 값입니다."
+  ]
+ },
+ "disclaimer": {
+  "en": "Factual market information. Not investment advice.",
+  "ko": "사실 기반 시장 정보이며 투자 추천이 아닙니다."
+ },
+ "label": {
+  "en": "Today's big market news",
+  "ko": "오늘 주식 빅뉴스"
+ },
+ "metrics": [
+  {
+   "label": {
+    "en": "S&P 500 close (Dec 24)",
+    "ko": "S&P 500 종가 (12/24)"
+   },
+   "value": "7,430.93",
+   "change": "+0.71%"
+  },
+  {
+   "label": {
+    "en": "Dow close (Dec 24)",
+    "ko": "다우 종가 (12/24)"
+   },
+   "value": "50,539.15",
+   "change": "+0.86%"
+  },
+  {
+   "label": {
+    "en": "Nasdaq Composite close (Dec 24)",
+    "ko": "나스닥종합 종가 (12/24)"
+   },
+   "value": "25,187.15",
+   "change": "+0.63%"
+  },
+  {
+   "label": {
+    "en": "KOSPI close (Dec 24)",
+    "ko": "코스피 종가 (12/24)"
+   },
+   "value": "5,246.43",
+   "change": "+0.44%"
+  },
+  {
+   "label": {
+    "en": "U.S. futures reopen",
+    "ko": "미국 선물 재개"
+   },
+   "value": "Dec 27, 6:00 p.m. ET",
+   "change": "Dec 28, 8:00 a.m. KST"
+  },
+  {
+   "label": {
+    "en": "U.S. stocks reopen",
+    "ko": "미국 주식 재개장"
+   },
+   "value": "Dec 28, 9:30 a.m. ET",
+   "change": "Dec 28, 11:30 p.m. KST"
+  }
+ ],
+ "session_date": "2026-12-24",
+ "sources": [
+  {
+   "label": "BBN Times · Dec 25, 2026 (futures reopening schedule)",
+   "url": "https://www.bbntimes.com/financial/s-p-500-futures-rise-0-66-to-7-490-25-as-china-truce-lifts-wall-street-what-to-expect-when-markets-reopen-after-christmas"
+  },
+  {
+   "label": "Chosun Biz · Dec 25, 2026 (Dec 24 closes)",
+   "url": "https://biz.chosun.com/en/en-international/2026/12/25/3T7FVDZ5ENA7BON5YENV5KKP5Q/"
+  },
+  {
+   "label": "SEC EDGAR Form D filings · Dec 17–23, 2026 window",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D"
+  }
+ ],
+ "summary": {
+  "en": "There is no U.S. pre-open session tonight: U.S. and Korean markets are closed Dec 25 for Christmas. U.S. stock-index futures reopen Sunday, Dec 27 at 6:00 p.m. ET (Monday Dec 28, 8:00 a.m. KST), and U.S. stocks reopen Monday, Dec 28 at 9:30 a.m. ET (11:30 p.m. KST). The last closes (Dec 24, shortened session) were Dow 50,539.15 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq Composite 25,187.15 (+0.63%), KOSPI 5,246.43 (+0.44%) and KOSDAQ 737.23 (-0.45%). The Santa Claus rally window (last five trading days of December plus the first two of January) opened Dec 24 and runs through Jan 5 — a historical tendency, not a guarantee. Open items for the reopening: President Trump has said he will sign the S.6088 AI-chip export-controls bill, China has warned of a response, the U.S.–China trade truce was extended to July 10, 2027, and the Federal Reserve minutes are due Wednesday, Dec 30 at 2:00 p.m. ET.",
+  "ko": "오늘 밤 미국장 개장 전 세션은 없습니다. 한국과 미국 증시는 12월 25일 성탄절로 휴장합니다. 미국 주가지수 선물은 일요일인 12월 27일 오후 6시(ET, 한국시간 28일 오전 8시)에 재개되고, 미국 주식은 월요일인 28일 오전 9시 30분(ET, 한국시간 밤 11시 30분)에 다시 열립니다. 직전 거래일인 24일 단축 세션 종가는 다우 50,539.15(+0.86%), S&P 500 7,430.93(+0.71%), 나스닥종합 25,187.15(+0.63%), 코스피 5,246.43(+0.44%), 코스닥 737.23(-0.45%)이었습니다. 산타클로스 랠리 구간(12월 마지막 5거래일+1월 첫 2거래일)은 24일에 시작해 1월 5일까지 이어지며, 과거 경향일 뿐 상승을 보장하지 않습니다. 재개장 때 확인할 사안은 트럼프 대통령의 S.6088 AI칩 수출통제 법안 서명 의사, 중국의 대응 경고, 2027년 7월 10일까지 연장된 미·중 무역휴전, 그리고 30일 오후 2시(ET) 연방준비제도 의사록 공개입니다."
+ },
+ "title": {
+  "en": "Christmas Day: U.S. and Korean markets closed — futures reopen Sunday evening ET, stocks Monday Dec 28",
+  "ko": "성탄절 휴장: 한·미 증시 휴장 — 미국 선물 일요일 저녁(ET) 재개, 주식은 월요일 28일 재개장"
+ },
+ "update_note": "Updated 22:30 KST (U.S. pre-open slot; Dec 25 is a Christmas holiday in the U.S. and Korea, so no pre-open session): full-site check — Form D feed re-collected from SEC EDGAR at 22:37 KST (latest filing date in index Dec 23; Dec 17–23 window unchanged, 1,652 filings, $23.07B stated), section dates remain the Dec 24 session, guide/FAQ/pricing current. English default, Korean toggle. Not investment advice.",
+ "updated_at": "2026-12-25T22:30:00+09:00"
+}
