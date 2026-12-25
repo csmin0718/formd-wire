@@ -1421,3 +1421,6 @@ html.mr-open, html.mr-open body { overflow: hidden !important; }
 table{width:100%;max-width:100%}
 table th,table td{overflow-wrap:anywhere}
 .plan .tagline,.plan .price-note{min-height:0}
+
+@media (min-width:1100px){.landing-body .hero-grid{align-items:start}.landing-body .tape{height:auto;overflow:visible}}
+html,body.landing-body{overflow-x:clip}
