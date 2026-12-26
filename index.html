@@ -1045,3 +1045,25 @@ var n=0,iv=setInterval(function(){add();if(++n>10)clearInterval(iv);},1000);
 })();
 </script>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+
+<!-- 카드 위치: This week by strategy 바로 아래, 통계(1,652/1,096/$23.07B) 위 -->
+<style>
+.hero-grid>.tape{display:flex;flex-direction:column}
+.hero-grid .hero-flows{flex:none!important}
+.fdw-tomorrow{margin-top:14px;border:1px solid var(--track);border-radius:14px}
+.hero-flows-stats{margin-top:14px}
+</style>
+<script>
+(function(){
+function move(){
+ var card=document.querySelector('.fdw-tomorrow');
+ var flows=document.querySelector('.hero-grid .hero-flows');
+ if(!card||!flows)return;
+ var stats=flows.querySelector('.hero-flows-stats');
+ if(stats){if(card.nextElementSibling!==stats)flows.insertBefore(card,stats);}
+ else if(card.parentNode!==flows){flows.appendChild(card);}
+}
+move();window.addEventListener('load',move);
+var n=0,iv=setInterval(function(){move();if(++n>15)clearInterval(iv);},700);
+})();
+</script>
