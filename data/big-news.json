@@ -1,8 +1,8 @@
 {
- "date": "2026-12-26 15:40 KST",
+ "date": "2026-12-26 22:30 KST",
  "detail": {
   "en": [
-   "Weekend afternoon check (15:40 KST, Dec 26): no Korean or U.S. stock session today or overnight. Crypto trades 24/7: Bitcoin was about $48,953 at 3:46 p.m. KST on Binance BTC/USDT (-1.53% in that snapshot; Dec 25 UTC range $49,100–$50,704.68). Reports on Dec 26 put the Crypto Fear & Greed Index at 15, in extreme-fear territory.",
+   "Weekend night check (22:30 KST, Dec 26): no Korean or U.S. stock session today or overnight. Crypto trades 24/7: Bitcoin was about $49,414 at 10:22 p.m. KST on Binance BTC/USDT (-0.29% in that snapshot; Dec 26 UTC range $48,688–$50,299, after Dec 25's $49,100–$50,704.68 range). Reports on Dec 26 put the Crypto Fear & Greed Index at 15, in extreme-fear territory. U.S. spot Bitcoin ETFs took in $281.7 million net on Dec 24 (IBIT +$135.7 million, FBTC +$140.8 million), the largest inflow since Dec 8, turning the holiday-shortened week slightly positive; spot ether ETFs added $36.4 million that session.",
    "Options expiry already settled: Deribit's Christmas quarterly options settled Dec 25 at 08:00 UTC (5:00 p.m. KST) with a Bitcoin delivery price of $49,697.15 and an Ether delivery price of $1,572.20, below the $50,000 Bitcoin strike after Bitcoin had briefly traded above $50,000 earlier that day.",
    "Coinbase deposit-bug theft (confirmed Dec 25): Coinbase said attackers exploited a deposit-processing bug to take a small amount of its corporate cash, that the bug is patched, and that customer funds and operations were not affected. On-chain analysts estimated $80–86 million in related outflows, mostly USDC with some cbBTC, swapped into ether and DAI; Coinbase has not disclosed the amount or confirmed that estimate.",
    "Korea Monday deadline, in detail: for companies with a Dec 31 record date, buying on Monday, Dec 28 settles Wednesday, Dec 30 under T+2 and puts the buyer on the Dec 31 register; buying on the Dec 29 ex-dividend date settles Jan 4, 2027 because Dec 31 is a year-end holiday excluded from settlement, so it does not qualify for that dividend. Dec 30 is the last Korean trading day of 2026 and Jan 4, 2027 is the first trading day of the new year. Record dates differ by company — check each company's DART disclosure.",
@@ -14,7 +14,7 @@
    "Form D snapshot on this site (SEC EDGAR, Dec 17–23, 2026 window, refreshed Dec 25 22:37 KST): 1,652 filings — 1,096 new notices and 556 amendments — with $23.07 billion of stated offering amounts. The latest filing date in the EDGAR index at refresh time was Dec 23. Amounts are as filed and self-reported."
   ],
   "ko": [
-   "주말 오후 점검(12월 26일 15:40 KST): 오늘과 간밤 한국·미국 주식 세션은 없습니다. 24시간 거래되는 암호화폐에서 비트코인은 한국시간 오후 3시 46분 기준 Binance BTC/USDT 약 48,953달러(스냅샷 기준 -1.53%, 12월 25일 UTC 범위 49,100~50,704.68달러)였습니다. 26일 보도에서 암호화폐 공포·탐욕 지수는 극단적 공포 구간인 15였습니다.",
+   "주말 밤 점검(12월 26일 22:30 KST): 오늘과 간밤 한국·미국 주식 세션은 없습니다. 24시간 거래되는 암호화폐에서 비트코인은 한국시간 밤 10시 22분 기준 Binance BTC/USDT 약 49,414달러(스냅샷 기준 -0.29%, 26일 UTC 범위 48,688~50,299달러, 25일 범위 49,100~50,704.68달러 이후)였습니다. 26일 보도에서 암호화폐 공포·탐욕 지수는 극단적 공포 구간인 15였습니다. 미국 현물 비트코인 ETF에는 24일 2억8,170만 달러가 순유입돼(IBIT +1억3,570만, FBTC +1억4,080만 달러) 12월 8일 이후 최대 유입을 기록했고, 휴장으로 짧았던 한 주는 소폭 순유입으로 돌아섰습니다. 같은 날 현물 이더 ETF에는 3,640만 달러가 들어왔습니다.",
    "이미 정산된 옵션 만기: Deribit 성탄 분기 옵션은 12월 25일 08:00 UTC(한국시간 오후 5시)에 비트코인 인도 가격 49,697.15달러, 이더 인도 가격 1,572.20달러로 정산됐습니다. 비트코인이 그날 앞서 5만 달러 위에서 잠시 거래된 뒤 5만 달러 행사가 아래에서 정산된 것입니다.",
    "코인베이스 입금 처리 버그 도난(12월 25일 확인): 코인베이스는 공격자가 입금 처리 버그를 이용해 회사 자금 일부를 가져갔고 버그는 수정됐으며 고객 자금과 운영에는 영향이 없다고 밝혔습니다. 온체인 분석가들은 관련 유출을 8,000만~8,600만 달러(대부분 USDC, 일부 cbBTC, 이더·DAI로 교환)로 추정했지만, 코인베이스는 금액을 공개하거나 그 추정을 확인하지 않았습니다.",
    "한국 월요일 마감의 세부: 배당기준일이 12월 31일인 회사는 월요일인 28일에 사면 T+2 결제로 30일에 결제돼 31일 주주명부에 오릅니다. 배당락일인 29일에 사면 31일이 결제일에서 빠지는 연말 휴장이라 결제가 2027년 1월 4일로 넘어가 그 배당 대상이 아닙니다. 30일은 2026년 마지막 거래일, 2027년 1월 4일은 새해 첫 거래일입니다. 기준일은 회사마다 다르니 각 회사의 DART 공시를 확인하세요.",
@@ -36,12 +36,12 @@
  },
  "metrics": [
   {
-   "change": "-1.53% snapshot",
+   "change": "-0.29% snapshot",
    "label": {
-    "en": "Bitcoin (Dec 26, 3:46 p.m. KST)",
-    "ko": "비트코인 (12/26 오후 3:46 KST)"
+    "en": "Bitcoin (Dec 26, 10:22 p.m. KST)",
+    "ko": "비트코인 (12/26 밤 10:22 KST)"
    },
-   "value": "$48,953"
+   "value": "$49,414"
   },
   {
    "change": "+0.71%",
@@ -87,7 +87,7 @@
  "session_date": "2026-12-24",
  "sources": [
   {
-   "label": "Finnhub / Binance BTC-USDT · Dec 26, 2026 06:46 UTC (Bitcoin $48,953.46 snapshot)",
+   "label": "Finnhub / Binance BTC-USDT · Dec 26, 2026 13:22 UTC (Bitcoin $49,413.77 snapshot)",
    "url": "https://finnhub.io/?q=%22BTC%22"
   },
   {
@@ -120,13 +120,13 @@
   }
  ],
  "summary": {
-  "en": "Saturday, Dec 26 is a weekend, so there was no Korean session today and there was no U.S. close overnight: both markets were closed Friday, Dec 25 for Christmas. The only major market trading through the weekend is crypto. Bitcoin was about $48,953 at 3:46 p.m. KST (Binance BTC/USDT, -1.53% in the snapshot), after reaching $50,704.68 during Christmas trading on Dec 25 and after Deribit's Christmas quarterly options settled at $49,697.15 at 5:00 p.m. KST on Dec 25; the Crypto Fear & Greed Index read 15 (extreme fear) in Dec 26 reports. Last stock closes (Dec 24, shortened session): Dow 50,539.15 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq Composite 25,187.15 (+0.63%), KOSPI 5,246.43 (+0.44%), KOSDAQ 737.23 (-0.45%). Next sessions: Korea reopens Monday, Dec 28 — the last buying day for year-end dividends with a Dec 31 record date (ex-dividend Dec 29, last trading day Dec 30, Dec 31 a holiday excluded from settlement) and, in Dec 26 Korean reports, also the settlement-based deadline for large-shareholder capital-gains timing. U.S. stock-index futures reopen Sunday, Dec 27 at 6:00 p.m. ET (Monday 8:00 a.m. KST); Monday's U.S. Census Bureau November advance indicators are due 8:30 a.m. ET (10:30 p.m. KST) before stocks reopen 9:30 a.m. ET (11:30 p.m. KST). Federal Reserve minutes are due Wednesday, Dec 30 at 2:00 p.m. ET, and the Santa Claus rally window that opened Dec 24 runs through Jan 5 — a historical tendency, not a guarantee.",
-  "ko": "12월 26일 토요일은 주말이라 오늘 한국장 세션은 없었고, 25일 금요일 성탄절로 한·미 증시가 모두 휴장해 간밤 미국장 마감도 없었습니다. 주말에도 거래되는 주요 시장은 암호화폐입니다. 비트코인은 한국시간 오후 3시 46분 기준 약 48,953달러(Binance BTC/USDT, 스냅샷 기준 -1.53%)로, 25일 성탄절 거래에서 50,704.68달러까지 올랐다가 Deribit 성탄 분기 옵션이 25일 오후 5시(KST) 49,697.15달러에 정산된 뒤의 수준입니다. 26일 보도에서 암호화폐 공포·탐욕 지수는 15(극단적 공포)였습니다. 직전 주식 종가(12월 24일 단축 세션)는 다우 50,539.15(+0.86%), S&P 500 7,430.93(+0.71%), 나스닥종합 25,187.15(+0.63%), 코스피 5,246.43(+0.44%), 코스닥 737.23(-0.45%)입니다. 다음 거래일인 월요일 28일은 배당기준일 12월 31일인 결산배당의 마지막 매수일(배당락 29일, 마지막 거래일 30일, 31일은 결제일에서도 빠지는 연말 휴장)이며, 26일 국내 보도에서는 대주주 양도소득세의 결제일 기준 연내 조정 마감일로도 정리됐습니다. 미국 주가지수 선물은 일요일인 27일 오후 6시(ET, 한국시간 28일 오전 8시)에 재개되고, 월요일 미국 인구조사국 11월 선행지표가 오전 8시 30분(ET, 한국시간 밤 10시 30분)에 나온 뒤 미국 주식이 오전 9시 30분(ET, 한국시간 밤 11시 30분)에 다시 열립니다. 연방준비제도 의사록은 30일 오후 2시(ET)에 공개되며, 24일에 시작된 산타클로스 랠리 구간은 1월 5일까지 이어집니다. 과거 경향일 뿐 상승을 보장하지 않습니다."
+  "en": "Saturday, Dec 26 is a weekend, so there was no Korean session today and there was no U.S. close overnight: both markets were closed Friday, Dec 25 for Christmas. The only major market trading through the weekend is crypto. Bitcoin was about $49,414 at 10:22 p.m. KST (Binance BTC/USDT, -0.29% in the snapshot; Dec 26 UTC range $48,688–$50,299), after reaching $50,704.68 during Christmas trading on Dec 25 and after Deribit's Christmas quarterly options settled at $49,697.15 at 5:00 p.m. KST on Dec 25; the Crypto Fear & Greed Index read 15 (extreme fear) in Dec 26 reports. Last stock closes (Dec 24, shortened session): Dow 50,539.15 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq Composite 25,187.15 (+0.63%), KOSPI 5,246.43 (+0.44%), KOSDAQ 737.23 (-0.45%). Next sessions: Korea reopens Monday, Dec 28 — the last buying day for year-end dividends with a Dec 31 record date (ex-dividend Dec 29, last trading day Dec 30, Dec 31 a holiday excluded from settlement) and, in Dec 26 Korean reports, also the settlement-based deadline for large-shareholder capital-gains timing. U.S. stock-index futures reopen Sunday, Dec 27 at 6:00 p.m. ET (Monday 8:00 a.m. KST); Monday's U.S. Census Bureau November advance indicators are due 8:30 a.m. ET (10:30 p.m. KST) before stocks reopen 9:30 a.m. ET (11:30 p.m. KST). Federal Reserve minutes are due Wednesday, Dec 30 at 2:00 p.m. ET, and the Santa Claus rally window that opened Dec 24 runs through Jan 5 — a historical tendency, not a guarantee.",
+  "ko": "12월 26일 토요일은 주말이라 오늘 한국장 세션은 없었고, 25일 금요일 성탄절로 한·미 증시가 모두 휴장해 간밤 미국장 마감도 없었습니다. 주말에도 거래되는 주요 시장은 암호화폐입니다. 비트코인은 한국시간 밤 10시 22분 기준 약 49,414달러(Binance BTC/USDT, 스냅샷 기준 -0.29%, 26일 UTC 범위 48,688~50,299달러)로, 25일 성탄절 거래에서 50,704.68달러까지 올랐다가 Deribit 성탄 분기 옵션이 25일 오후 5시(KST) 49,697.15달러에 정산된 뒤의 수준입니다. 26일 보도에서 암호화폐 공포·탐욕 지수는 15(극단적 공포)였습니다. 직전 주식 종가(12월 24일 단축 세션)는 다우 50,539.15(+0.86%), S&P 500 7,430.93(+0.71%), 나스닥종합 25,187.15(+0.63%), 코스피 5,246.43(+0.44%), 코스닥 737.23(-0.45%)입니다. 다음 거래일인 월요일 28일은 배당기준일 12월 31일인 결산배당의 마지막 매수일(배당락 29일, 마지막 거래일 30일, 31일은 결제일에서도 빠지는 연말 휴장)이며, 26일 국내 보도에서는 대주주 양도소득세의 결제일 기준 연내 조정 마감일로도 정리됐습니다. 미국 주가지수 선물은 일요일인 27일 오후 6시(ET, 한국시간 28일 오전 8시)에 재개되고, 월요일 미국 인구조사국 11월 선행지표가 오전 8시 30분(ET, 한국시간 밤 10시 30분)에 나온 뒤 미국 주식이 오전 9시 30분(ET, 한국시간 밤 11시 30분)에 다시 열립니다. 연방준비제도 의사록은 30일 오후 2시(ET)에 공개되며, 24일에 시작된 산타클로스 랠리 구간은 1월 5일까지 이어집니다. 과거 경향일 뿐 상승을 보장하지 않습니다."
  },
  "title": {
-  "en": "Saturday afternoon, Dec 26: markets closed for the weekend — Bitcoin near $48,950 after touching $50,705, Korea's Dec 28 dividend deadline ahead",
-  "ko": "12월 26일 토요일 오후: 증시 주말 휴장 — 비트코인 5만705달러 찍은 뒤 4만8,950달러 부근, 한국은 28일 배당 매수 마감 앞둬"
+  "en": "Saturday night, Dec 26: markets closed for the weekend — Bitcoin near $49,414, U.S. futures reopen Monday 8:00 a.m. KST, Korea's Dec 28 dividend deadline ahead",
+  "ko": "12월 26일 토요일 밤: 증시 주말 휴장 — 비트코인 4만9,414달러 부근, 미국 선물은 한국시간 월요일 오전 8시 재개, 한국은 28일 배당 매수 마감 앞둬"
  },
- "update_note": "Updated 15:40 KST Dec 26 (Korean close slot; Dec 26 is a Saturday and Dec 25 was a Christmas holiday in Korea and the U.S., so there was no Korean session today and no U.S. close overnight): full-site check — big-news card rolled to Saturday afternoon with Bitcoin about $48,953 at 3:46 p.m. KST (-1.53% snapshot) after a $50,704.68 Christmas high and Deribit expiry settlement at $49,697.15, Fear & Greed 15, Coinbase Dec 25 deposit-bug theft added (company-confirmed corporate-cash loss, $80–86M analyst estimate unconfirmed, customer funds unaffected), Korea Dec 28 dividend/settlement deadline detail (ex-dividend Dec 29, last trading day Dec 30, Dec 31 excluded from settlement), U.S. futures reopening Sunday Dec 27 6:00 p.m. ET and Monday Dec 28 Census/U.S. reopening times; Dec 24 closes unchanged; section dates remain the Dec 24 session (futures/catalysts/private-market deals), Form D window remains Dec 17–23, 2026 (1,652 filings, $23.07B stated, latest EDGAR filing date in index Dec 23), guide/FAQ/pricing current. English default, Korean toggle. Not investment advice.",
- "updated_at": "2026-12-26T15:40:00+09:00"
+ "update_note": "Updated 22:30 KST Dec 26 (U.S. pre-open slot; Dec 26 is a Saturday, U.S. and Korean markets closed for the weekend after the Dec 25 Christmas holiday, so there is no U.S. session tonight — futures reopen Sunday Dec 27 6:00 p.m. ET / Monday 8:00 a.m. KST): full-site check — big-news card rolled to Saturday night with Bitcoin about $49,414 at 10:22 p.m. KST (-0.29% snapshot, Dec 26 UTC range $48,688–$50,299), Dec 24 spot Bitcoin ETF inflow $281.7M added, Fear & Greed 15, Coinbase Dec 25 deposit-bug theft, Korea Dec 28 dividend deadline and Monday Census/U.S. reopening times; Dec 24 closes unchanged; section dates remain the Dec 24 session (futures/catalysts/private-market deals), Form D window remains Dec 17–23, 2026 (1,652 filings, $23.07B stated), guide/FAQ/pricing current. English default, Korean toggle. Not investment advice.",
+ "updated_at": "2026-12-26T22:30:00+09:00"
 }
