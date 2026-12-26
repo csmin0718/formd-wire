@@ -1006,3 +1006,40 @@ document.addEventListener('click',function(e){
 </script>
 
 </body>
+
+<!-- 오른쪽 히어로 열 자동 채움: 다음 미국 세션 주의 포인트 (사실 기반) -->
+<style>
+.fdw-tomorrow{padding:16px;border-top:1px solid var(--track);background:var(--card)}
+.fdw-tomorrow h3{margin:0 0 4px;font-size:16px;line-height:1.35}
+.fdw-tomorrow .fdw-tm-sub{font-size:11.5px;opacity:.7;margin:0 0 10px;line-height:1.5}
+.fdw-tomorrow ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.fdw-tomorrow li{font-size:13px;line-height:1.55;padding-left:14px;position:relative}
+.fdw-tomorrow li::before{content:'•';position:absolute;left:0;opacity:.6}
+.fdw-tomorrow b{font-weight:700}
+.fdw-tomorrow .fdw-tm-src{font-size:11.5px;opacity:.75;margin:12px 0 0;line-height:1.6}
+@media (min-width:1100px){.landing-body .hero-grid>.tape{position:sticky;top:86px;align-self:start}}
+</style>
+<script>
+(function(){
+function add(){
+ var tape=document.querySelector('.hero-grid>.tape');
+ if(!tape||tape.querySelector('.fdw-tomorrow'))return;
+ var s=document.createElement('section');s.className='fdw-tomorrow';s.setAttribute('aria-label','조심해야 할 내일 미국주식');
+ s.innerHTML='<h3>⚠️ 조심해야 할 내일 미국주식</h3>'
+ +'<p class="fdw-tm-sub">다음 미국 세션 주의 포인트 · 2026-12-26 기준 · 사실 일정만 정리</p>'
+ +'<ul>'
+ +'<li><b>선물 재개:</b> CME 주식선물 12/28(월) 08:00 KST 재개, 미국 정규장 12/28 23:30 KST 개장. 3일 휴장 뒤 첫 가격 발견 구간입니다.</li>'
+ +'<li><b>지표:</b> 12/28 미 도매재고·댈러스 연은 제조업, 12/29 FHFA·케이스실러 주택가격과 소비자신뢰지수 발표 예정.</li>'
+ +'<li><b>국채 입찰:</b> 12/28~29 2년·5년·7년물 총 $183B 입찰이 예정돼 금리 변동 구간과 겹칩니다.</li>'
+ +'<li><b>연준 의사록:</b> FOMC 의사록 12/31 04:00 KST 공개 예정. 금리 경로 관련 문구 확인 구간입니다.</li>'
+ +'<li><b>정책 기한:</b> S.6088(수출통제 법안) 최종 조치 기한 2027-01-01. 서명·미서명 헤드라인이 나올 수 있는 기간입니다.</li>'
+ +'<li><b>배당락(한국):</b> 12/28 배당 기준일 매수 마지막 날, 12/29 배당락 예정으로 가격 조정 구간입니다.</li>'
+ +'<li><b>옵션 만기:</b> 12/28 옵션 만기와 연말 포지션 정리가 겹치는 주간입니다.</li>'
+ +'</ul>'
+ +'<p class="fdw-tm-src">출처: <a href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener">NYSE 휴장·거래시간</a> · <a href="https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-dec-28-2026jan-1-2027.html" target="_blank" rel="noopener">CNBC 주간 전망</a> · 본 페이지 시장 스냅샷(2026-12-26).<br>Not investment advice. 매수·매도 방향을 제시하지 않습니다.</p>';
+ tape.appendChild(s);
+}
+add();window.addEventListener('load',add);
+var n=0,iv=setInterval(function(){add();if(++n>10)clearInterval(iv);},1000);
+})();
+</script>
