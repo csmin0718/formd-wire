@@ -8,7 +8,7 @@
   var TARGETS = [
     ".lede", ".note-box", ".chart-note", ".dc-body",
     ".plain-list li", ".takeaways li", ".dc-points li",
-    ".hero-note", ".sub-note", "table td .small"
+    ".hero-note", ".sub-note", "table td .small", ".fdw-bn-summary", ".fdw-detail-body p", ".fdw-tm-body", ".e10-detail-body p"
   ].join(",");
   var MIN_LEN = 260;      // only split blocks longer than this
   var PARA_TARGET = 200;  // aim for ~200 chars per paragraph
@@ -39,6 +39,7 @@
   }
 
   function paragraphs(text) {
+  if (/\n\s*\n/.test(text)) return text.split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean);
     var out = [], cur = "";
     sentences(text).forEach(function (s) {
       var numbered = /^(\(\d+\)|[①-⑩]|\d+[.)]\s)/.test(s);
@@ -76,7 +77,7 @@
     if (links.length < 3) return;
     el.dataset.fdwReadable = "1";
     var head = el.querySelector(".src-inline-h");
-    var headText = head ? head.textContent : "";
+    var headText = head ? head.textContent : (el.firstChild && el.firstChild.nodeType === 3 ? el.firstChild.textContent : "");
     var ul = document.createElement("ul");
     ul.className = "fdw-src-list";
     links.forEach(function (a) {
@@ -100,7 +101,7 @@
     busy = true;
     try {
       document.querySelectorAll(TARGETS).forEach(splitBlock);
-      document.querySelectorAll(".src-inline").forEach(splitSources);
+      document.querySelectorAll(".src-inline,.fdw-bn-foot span,.mr-foot,.fdw-tm-src,.e10-src").forEach(splitSources);
     } finally { busy = false; }
   }
 
