@@ -575,7 +575,7 @@ html,body{touch-action:pan-x pan-y pinch-zoom}
 .fdw-bn-label{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.06em;color:#93c5fd;text-transform:uppercase}
 .fdw-bn-label time{color:#cbd5e1;font-weight:600;letter-spacing:0;text-transform:none}
 .fdw-bn-title{margin:8px 0 8px;font-size:clamp(21px,3vw,30px);line-height:1.25;letter-spacing:-.02em;color:#fff}
-.fdw-bn-summary{margin:0;font-size:14.5px;line-height:1.65;color:#dbe7ff}
+.fdw-bn-summary{white-space:pre-line;margin:0;font-size:14.5px;line-height:1.65;color:#dbe7ff}
 .fdw-bn-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0 10px}
 .fdw-bn-metric{border:1px solid rgba(147,197,253,.35);border-radius:999px;padding:6px 11px;font-size:12.5px;background:rgba(15,23,42,.55);white-space:nowrap}
 .fdw-bn-metric b{color:#fff}.fdw-bn-metric .up{color:#4ade80;font-weight:800}
@@ -590,10 +590,10 @@ html,body{touch-action:pan-x pan-y pinch-zoom}
 .fdw-detail-eyebrow{font-size:12px;font-weight:800;letter-spacing:.05em;color:#93c5fd;margin:0 42px 6px 0;text-transform:uppercase}
 .fdw-detail-title{font-size:23px;line-height:1.3;margin:0 42px 12px 0;word-break:break-word}
 .fdw-detail-body{font-size:14.5px;line-height:1.7;color:#dbe7ff}
-.fdw-detail-body p{margin:0 0 10px;word-break:break-word}
+.fdw-detail-body p{white-space:pre-line;margin:0 0 10px;word-break:break-word}
 .fdw-detail-body ul{margin:8px 0 12px;padding-left:20px}
 .fdw-detail-body li{margin:5px 0}
-.fdw-detail-meta{margin-top:14px;padding-top:12px;border-top:1px solid rgba(148,163,184,.22);font-size:12.5px;color:#94a3b8;line-height:1.6}
+.fdw-detail-meta{white-space:pre-line;margin-top:14px;padding-top:12px;border-top:1px solid rgba(148,163,184,.22);font-size:12.5px;color:#94a3b8;line-height:1.6}
 @media(max-width:640px){.fdw-big-news{padding:14px 14px 12px;margin-bottom:14px}.fdw-bn-summary{font-size:13.5px}.fdw-detail-card{padding:20px 16px 16px}.fdw-detail-title{font-size:20px}}
 </style>
 <div id="fdw-detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="fdw-detail-title"><div class="fdw-detail-card"><button class="fdw-detail-close" id="fdw-detail-close" type="button" aria-label="Close">&times;</button><p class="fdw-detail-eyebrow" id="fdw-detail-eyebrow"></p><h3 class="fdw-detail-title" id="fdw-detail-title"></h3><div class="fdw-detail-body" id="fdw-detail-body"></div><div class="fdw-detail-meta" id="fdw-detail-meta"></div></div></div>
@@ -636,7 +636,7 @@ function sectionTitle(el){
  return h?clean(h.innerText||h.textContent):(ko()?'상세 소개':'Details');
 }
 function openDetail(el){
-  if(el.id==='fdw-big-news'&&news&&news.detail){var paras=news.detail[lang()]||news.detail.en||[];lastFocus=document.activeElement;document.getElementById('fdw-detail-eyebrow').textContent=pick(news.label)+' · '+(news.date||'');document.getElementById('fdw-detail-title').textContent=pick(news.title);document.getElementById('fdw-detail-body').innerHTML='<p>'+esc(pick(news.summary))+'</p>'+paras.map(function(p){return '<p>'+esc(p)+'</p>';}).join('');document.getElementById('fdw-detail-meta').textContent=(ko()?'출처: ':'Source: ')+(news.sources||[]).map(function(s){return s.label;}).join(' · ')+' · '+pick(news.disclaimer)+' Not investment advice.';modal.hidden=false;document.getElementById('fdw-detail-close').focus();return;}
+  if(el.id==='fdw-big-news'&&news&&news.detail){var paras=news.detail[lang()]||news.detail.en||[];lastFocus=document.activeElement;document.getElementById('fdw-detail-eyebrow').textContent=pick(news.label)+' · '+(news.date||'');document.getElementById('fdw-detail-title').textContent=pick(news.title);document.getElementById('fdw-detail-body').innerHTML='<p>'+esc(pick(news.summary))+'</p>'+paras.map(function(p){return '<p>'+esc(p)+'</p>';}).join('');document.getElementById('fdw-detail-meta').textContent=(ko()?'출처: ':'Source: ')+(news.sources||[]).map(function(s){return s.label;}).join('\n')+'\n'+pick(news.disclaimer)+' Not investment advice.';modal.hidden=false;document.getElementById('fdw-detail-close').focus();return;}
  var ls=lines(el);if(!ls.length)return;
  var titleEl=el.querySelector('h1,h2,h3,h4,.fdw-bn-title,.stat-value,.tape-name,.e10-tk,strong,b');
  var title=titleEl?clean(titleEl.innerText||titleEl.textContent):ls[0];
