@@ -77,3 +77,8 @@ ul.fdw-src-list li {
   table td .small, .table-shell td .small { font-size: 13px; line-height: 1.7; }
   .src-inline { font-size: 13px; }
 }
+
+/* big-news card sources: one item per line, scrollable */
+.fdw-bn-foot{flex-direction:column;align-items:stretch;gap:8px;}
+.fdw-bn-foot ul.fdw-src-list,.mr-foot ul.fdw-src-list{max-height:220px;overflow:auto;padding-right:4px;}
+.mr-foot{display:block;}
